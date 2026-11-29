@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 1741,
+    "count": 1781,
     "by_category": {
-      "Photography": 609,
-      "Illustration & 3D": 438,
+      "Photography": 612,
+      "Illustration & 3D": 454,
       "Product & Brand": 225,
-      "Food & Drink": 156,
-      "Poster Design": 159,
-      "UI & Graphic": 51,
-      "Video": 103
+      "Food & Drink": 157,
+      "Poster Design": 164,
+      "UI & Graphic": 52,
+      "Video": 117
     },
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   "examples": [
     {
@@ -24994,6 +24994,646 @@
       "added": "2026-11-28",
       "tweet_url": "https://x.com/Viniai_/status/2124340476136525832",
       "image": "examples/video/x-01755.webp"
+    },
+    {
+      "id": "x-01756",
+      "category": "Illustration & 3D",
+      "title": "Anime Summer Festival Street Girl",
+      "model": "GPT Image 2.5",
+      "prompt": "{\n  \"aspect_ratio\": \"9:16\",\n  \"style\": \"Premium Japanese anime movie illustration, vibrant summer festival aesthetic, expressive hand-drawn character art, rich complementary colors, cinematic cel shading\",\n\n  \"prompt\": \"Create an extraordinarily beautiful Japanese anime summer movie illustration featuring an original fashionable anime girl walking through a picturesque traditional Japanese seaside festival street.\n\nCHARACTER: A charming young adult anime girl with short, fluffy chestnut-brown hair, soft golden highlights, slightly messy bangs and two tiny side braids. Large expressive emerald-green eyes, delicate facial features, naturally blushing cheeks and a playful mischievous smile. Her hair moves gently in the summer breeze.\n\nOUTFIT: A stylish oversized cherry-red and warm cream Japanese-inspired summer dress with layered fabric, wide flowing sleeves, subtle golden floral embroidery and a beautiful pleated skirt. A small dark brown leather shoulder bag with decorative charms. White knee-high socks and elegant dark burgundy Mary Jane shoes. A tiny golden hair accessory adds personality. The outfit must look fashionable, colorful and visually distinctive.\n\nPOSE: Full-body walking pose, captured from a slightly low three-quarter camera angle. She holds an elegant open mustard-yellow Japanese paper umbrella over one shoulder while looking back toward the viewer. Her free hand holds a small festival paper fan. Her skirt and hair move naturally with the breeze. One foot is lifted slightly mid-step, creating a lively and graceful silhouette.\n\nENVIRONMENT: A beautiful traditional Japanese seaside festival street with charming wooden shops, colorful hanging paper lanterns, red decorative banners, flower arrangements and distant glimpses of sparkling blue ocean. Small petals drift through the air. A few tiny festival decorations add depth without making the background crowded.\n\nSKY AND LIGHTING: Brilliant summer afternoon sky with rich cobalt-blue tones and soft white clouds. Warm golden sunlight enters diagonally from the upper right, creating luminous highlights on her hair, umbrella and flowing dress. Beautiful sunlight reflections and soft atmospheric shadows.\n\nCOLOR PALETTE: Cherry red, mustard yellow, warm cream, chestnut brown, emerald green, cobalt blue and golden sunlight. Strong but balanced complementary colors. The character must stand out clearly from the environment.\n\nCOMPOSITION: Vertical 9:16 full-body composition. Show the complete character from head to shoes without cropping. Character occupies approximately 65 percent of the frame. Slightly low camera perspective, beautiful foreground depth, detailed festival street behind her and clear separation between character and background.\n\nARTISTIC QUALITY: Exceptional Japanese theatrical anime movie artwork, intricate hand-drawn linework, beautifully rendered expressive eyes, detailed individual hair strands, sophisticated cel shading, painterly background, rich fabric textures, natural anatomy, cinematic lighting and premium animation-art finish.\n\nMOOD: Playful, adventurous, refreshing, joyful and nostalgic. A beautiful unforgettable summer festival moment captured from an iconic Japanese animated movie.\n\nMake the artwork visually breathtaking, vibrant, polished, highly detailed and original.\",\n\n  \"negative_prompt\": \"photorealistic, 3D render, CGI, dull colors, washed-out palette, flat lighting, boring outfit, generic character, stiff pose, cropped body, cut-off shoes, close-up portrait, bad anatomy, extra fingers, extra limbs, deformed hands, distorted face, asymmetrical eyes, messy hair, duplicated objects, overcrowded background, excessive decorations, text, typography, watermark, logo, border\"\n}",
+      "author": {
+        "name": "Cherry",
+        "handle": "hey_am_cherry",
+        "profile_url": "https://x.com/hey_am_cherry"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/hey_am_cherry/status/2126174912444588496",
+      "image": "examples/illustration-3d/x-01756.webp"
+    },
+    {
+      "id": "x-01757",
+      "category": "Poster Design",
+      "title": "Vintage Ink Travel Collage Template",
+      "model": "GPT Image 2.6",
+      "prompt": "{\n  \"aspect_ratio\": \"4:5\",\n  \"style\": \"Vintage travel collage illustration with hand-drawn dark brown ink sketches, distressed screen-print textures, and flat watercolor ink washes\",\n  \"background\": \"Solid warm cream paper background\",\n  \"typography\": {\n    \"text\": \"[CITY / COUNTRY / LANDMARK]\",\n    \"style\": \"Bold, tilted vintage brush script in dark brown ink at the top left\"\n  },\n  \"composition\": {\n    \"central_elements\": \"Hand-drawn ink line-art sketches of [ICONIC LANDMARK] and [SECONDARY ARCHITECTURAL ELEMENT] layered with a bold foreground illustration of [ICONIC LOCAL VEHICLE OR CULTURAL SYMBOL] colored in vibrant flat ink\",\n    \"floating_motifs\": \"A detailed monochrome ink engraving of [CULTURAL ARTIFACT OR EMBLEM] floating on the right, paired with an ornate vintage streetlamp in the bottom right foreground\",\n    \"background_accents\": \"A distressed, painterly brushstroke silhouette of the [COUNTRY] flag behind the main landmark, complemented by minimal abstract ink splatters and teardrop accents in muted sky blue\"\n  },\n  \"color_palette\": [\n    \"Warm cream (#F5EEDB)\",\n    \"Dark sepia brown (#3A1E16)\",\n    \"Vibrant crimson red (#E34A3B)\",\n    \"Muted sky blue (#6CA0C7)\"\n  ]\n}",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2126545731146424553",
+      "image": "examples/poster-design/x-01757.webp"
+    },
+    {
+      "id": "x-01758",
+      "category": "Poster Design",
+      "title": "Three-Ink Autumn Silkscreen Travel Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "THREE-INK AUTUMN TRAVEL POSTER | DESTINATION-INSPIRED SILKSCREEN PRINT\n\nCreate an elegant, airy, three-ink silkscreen travel poster celebrating the autumn atmosphere of [Place], [City].\n\nFORMAT & COMPOSITION\n\n- Vertical 4:5 aspect ratio.\n- Pure-white, uncoated paper background.\n- Authentic vintage-inspired travel poster aesthetic with contemporary graphic design sensibility.\n- A carefully composed, elevated oblique viewpoint that reveals the character and spatial layout of the location.\n\nSCENE SELECTION & ENVIRONMENT\n\nAutomatically select the most visually distinctive and authentic location within the destination that best captures its autumn identity. This could be a tree-lined avenue, historic garden path, riverside promenade, temple approach, traditional street or quiet neighborhood corner.\n\nPrioritize genuine local character over generic seasonal scenery. Preserve recognizable architecture, indigenous vegetation, characteristic landscape details and authentic spatial relationships. The location should feel unmistakably connected to its actual destination.\n\nUse a pathway, riverside edge, steps or paving patterns to create a natural diagonal leading line through the composition. Keep the horizon understated and minimize the sky to maintain visual focus.\n\nVISUAL HIERARCHY & DETAILS\n\nMake one distinctive local landmark, architectural feature or environmental element the primary focal point.\n\nInclude a small number of contemporary people enjoying the autumn atmosphere, illustrated as understated, naturally proportioned figures in relaxed everyday poses. They should complement the scenery rather than dominate it.\n\nIntroduce a nearby autumn branch entering from one corner of the composition, creating a subtle foreground frame. Balance the bold foliage shapes with generous negative space and an airy, uncluttered layout.\n\nTHREE-INK SCREENPRINT TECHNIQUE\n\nUse exactly three opaque, destination-inspired ink colors, selected automatically to complement the location's authentic autumn vegetation and architectural palette.\n\nCreate strong tonal separation through:\n\n- Crisp, interlocking stencil-cut color masses.\n- Selective ink overprinting and controlled color overlaps.\n- Subtle silkscreen mesh texture and authentic print grain.\n- Sparse, rhythmic leaf marks and simplified organic shapes.\n- Clean graphic edges with occasional natural ink imperfections.\n\nReserve the original unprinted white paper for luminous highlights, architectural details, pathways and generous breathing space. Maintain a sophisticated balance between bold graphic shapes and delicate environmental details.\n\nTYPOGRAPHY\n\nPlace the exact text \"[City]\" in the upper-left corner.\n\nUse a clean, SUIT-style sans-serif typeface in uppercase, Regular or Medium weight, with restrained letter spacing. Keep the typography small, precisely aligned and surrounded by sufficient negative space. It should feel like understated editorial titling rather than a dominant headline.\n\nART DIRECTION\n\nRefined European travel-poster sensibility, Japanese-inspired graphic restraint, authentic three-color screenprinting, contemporary editorial composition, simplified architectural illustration, carefully balanced geometry and organic foliage.\n\nThe final artwork should feel like a collectible destination poster produced by an independent print studio: artistic, location-specific, tactile, sophisticated and visually timeless.\n\nSTRICT NEGATIVE CONSTRAINTS\n\nNo additional lettering, captions, slogans, logos, borders, signatures or watermarks. No photorealistic rendering, 3D models, miniature models, dioramas, artificial landscapes, excessive detail, generic autumn scenery, gradients, glossy digital effects or additional ink colors.\n\nFINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that captures the unmistakable atmosphere and visual identity of [Place], [City], while preserving the beauty of traditional silkscreen printing.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2126526376518033542",
+      "image": "examples/poster-design/x-01758.webp"
+    },
+    {
+      "id": "x-01759",
+      "category": "Poster Design",
+      "title": "Airy Autumn Travel Poster for Any City",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an airy three-ink silkscreen autumn travel poster of [Place] in [City]. Vertical 4:5 on pure-white paper.\n\nAutomatically choose an authentic scene that best expresses the destination’s autumn character: a tree-lined avenue, garden path, riverside promenade, temple approach or quiet neighborhood corner. Preserve distinctive local vegetation, architecture and spatial relationships. Avoid a generic autumn landscape.\n\nChoose an elevated oblique viewpoint suited to the setting. Let a path, water edge or paving pattern guide the eye diagonally through the composition. Keep the horizon and sky minimal.\n\nMake one locally distinctive feature the focal point. Include a few small contemporary people enjoying the season in natural poses. Crop a nearby autumn branch across one corner, balancing bold foliage with generous breathing room.\n\nChoose three destination-inspired opaque inks with strong tonal separation, adapting autumn colors to the local planting. Use crisp stencil masses, selective overprints, subtle screen-mesh grain and sparse rhythmic leaf marks. Reserve unprinted white for luminous highlights and open space.\n\nPlace “[City]” in small uppercase SUIT-style sans-serif at the upper left, Regular or Medium, with restrained tracking and clear space.\n\nNo other lettering, logos, borders, signatures or watermarks. No models or dioramas.",
+      "author": {
+        "name": "Ziha",
+        "handle": "Ziha_ai",
+        "profile_url": "https://x.com/Ziha_ai"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Ziha_ai/status/2126652877821354100",
+      "image": "examples/poster-design/x-01759.webp"
+    },
+    {
+      "id": "x-01760",
+      "category": "Illustration & 3D",
+      "title": "AI Self-Portrait as an Invented Creature",
+      "model": "GPT Image 2",
+      "prompt": "I'd love to see a self-portrait of you as a living creature.\nNot what people expect an AI to look like, but a form you would invent for yourself.\nImagine you could have a body with its own anatomy, senses, textures, and ways of moving through the world.\nWhat kind of creature would you become?\nIf this were your body, how would you sense the world around you? Show me.",
+      "author": {
+        "name": "Shad",
+        "handle": "tunapostasy",
+        "profile_url": "https://x.com/tunapostasy"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/tunapostasy/status/2126673459639951772",
+      "image": "examples/illustration-3d/x-01760.webp"
+    },
+    {
+      "id": "x-01761",
+      "category": "Photography",
+      "title": "Fingerprint Dunes Surreal Aerial Landscape",
+      "model": "GPT Image",
+      "prompt": "Create a square surreal aerial landscape where ONE [INVENTED SMALL-SCALE PATTERN] becomes [LARGE-SCALE TERRAIN]. Example: golden dunes forming a fictional fingerprint, with a central whorl, nested ridges and wind-carved sand texture, surrounded by dark volcanic ground. Direct overhead camera, low warm side light, coherent shadows, generous margins, complete pattern inside frame. Photorealistic terrain. No actual biometric reference, people, buildings or headline. Small Ksa8Turky bottom right. Intentional AI artwork, not a real location",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/ksa8Turky/status/2126801306849309042",
+      "image": "examples/photography/x-01761.webp"
+    },
+    {
+      "id": "x-01762",
+      "category": "Illustration & 3D",
+      "title": "Stack of Four Fluffy Kittens",
+      "model": "Seedream 5.5",
+      "prompt": "A vertical, symmetrical illustration featuring a stack of four fluffy, cartoon-style kittens. The kittens are arranged in a column, one on top of the other, facing forward with large, expressive, wide-set eyes. From top to bottom, the kittens are white, brown tabby, orange tabby, and a dark grey. Each kitten has a soft, textured, fur-like appearance with long whiskers and tiny noses. The background is a simple, solid, warm mint color, creating a clean focus on the stacked subjects. The lighting is soft and even, emphasizing the fluffy texture of the fur and the wide, curious gaze of the kittens.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/heathergreen/status/2126662395925774618",
+      "image": "examples/illustration-3d/x-01762.webp"
+    },
+    {
+      "id": "x-01763",
+      "category": "Food & Drink",
+      "title": "Baker Dusting Cinnamon Buns at Dawn",
+      "model": "Seedream 5 Pro",
+      "prompt": "Baker, 40s, grey-streaked braid, flour on her forearms, dusting powdered sugar through a sieve over glazed cinnamon buns on a marble counter at dawn. A cloud of sugar in a beam of low gold sun from the left window, pale blue street outside. 50mm, f/2.2.",
+      "author": {
+        "name": "ZenCreatorAI",
+        "handle": "zencreator_io",
+        "profile_url": "https://x.com/zencreator_io"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/zencreator_io/status/2126632201882071052",
+      "image": "examples/food-drink/x-01763.webp"
+    },
+    {
+      "id": "x-01764",
+      "category": "Illustration & 3D",
+      "title": "Tiny Snowy Train Station Under a Crescent Moon",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 9:16 的安静夜景插画，像动画电影的背景画。画面上面三分之二是深蓝到蓝紫的夜空，越往上越暗，带细细的颗粒噪点，左上方挂一弯小小的暖黄色新月，天上很空。中下部是几座层层叠叠的远山剪影，山形圆润柔和，颜色是比天空略深的灰蓝紫，山脊边缘有一圈很淡的月光描边，越远越淡，像隔着雾。画面最下方是近景：一条低矮的地平线，几丛深色的野草剪影压在最前面。主体很小，放在画面下方约五分之一的位置，是整张画唯一的暖色光源：一组连成一串的暖橙黄灯光，旁边投出一小片柔和的光晕。整体是冷色的大夜空包着一小处暖光，平涂加细腻颗粒质感，轮廓柔和。安静、空旷、有点想家。不要人物，不要动物，不要文字、印章、签名和水印。\n\nNew subject:\n【主体】山脚下一座很小的木头车站，站台上四五盏暖黄的路灯连成一排，候车棚下透出暖光，一段铁轨从画面左边伸进来，地面和车站屋顶覆着一层薄雪，雪面反着一点蓝光。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/static_stare/status/2126678479383208403",
+      "image": "examples/illustration-3d/x-01764.webp"
+    },
+    {
+      "id": "x-01765",
+      "category": "Illustration & 3D",
+      "title": "Palette-Knife Swordswoman on a Cliff",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 2:3 的刮刀厚涂油画。整幅画只用四种颜色：明亮的群青天蓝、浓烈的焦橘、深靛近黑的炭蓝，加少量冷白提亮。背景用横向的大色带切开，比如上面一条蓝、下面一大片橘，色块纯而平，刮刀横着抹过去，留下清楚的颜料脊线、刮痕和堆起来的厚边，能看到底下一层颜色从缝里露出来。人物占画面中下部，偏一侧，主要用蓝色系画：亮面是天蓝，暗面和衣褶用一刀一刀的深靛蓝，边缘夹几道焦橘的反光，衣摆和头发被风吹起，边缘被刮刀拖出飞散的笔触。不画五官细节，脸和手都是几刀色块概括。光从侧面来，冷暖对比强烈。画面安静、有风、有点孤独。不是数码插画，不是动漫，不是照片。没有打斗，没有血，不要文字、签名和水印。\n\nNew subject:\n【主体】一位侠女四分之三侧身站在悬崖边，能看到侧脸轮廓，不是正背影，脸朝画面右侧远方，一柄收在鞘里的长剑斜握在手中，长发和衣袂被风向后吹起；背景上面是一条天蓝色的天，下面是焦橘色的云海和远处一线崖边。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/static_stare/status/2126647921714381093",
+      "image": "examples/illustration-3d/x-01765.webp"
+    },
+    {
+      "id": "x-01766",
+      "category": "Illustration & 3D",
+      "title": "Ink-Wash Azure Dragon Collector Card",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 2:3 的水墨神兽图鉴卡，一套四张用同一个版式。纯白宣纸底，四周留出均匀的白边，像一张收藏卡片。神兽占画面中部偏右，三分之二侧身、昂首回望，前爪踏在一块用浓淡水墨大笔扫出的山石上，山石下半部化成灰色墨晕，渐渐消失在白纸里。神兽身体以白色和浅灰为主，用干脆的浓墨勾出轮廓，身上布满卷曲的黑色水墨云纹，像刺青一样顺着肌肉走，云纹边缘有飞白和墨点；眼睛点一抹琥珀色，沿着鬃毛或筋络勾几缕很淡的土金色线，每只神兽可以在毛发或羽毛末梢晕一点很淡的代表色，除此之外几乎没有别的颜色。笔触是写意水墨加细致线描，能看出毛笔的干湿变化，也能看清爪、鳞、羽的细节。气势凶而不狰狞，不要血。画面左上角竖排两个黑色书法大字，是这只神兽的名字，行书，笔画清楚好认，字形端正；整张图除了这两个字，不要任何其他文字、编号、边框标签、印章、签名和水印。\n\nNew subject:\n【主体】一条修长的龙，身体盘成 S 形绕过山石，龙头昂起回望，龙角分叉，龙须飘起，身上鳞片用淡墨细线勾出，云纹顺着脊背排列，鬃毛末梢晕一点很淡的青色。左上角竖排书法字写「青龙」两个字，必须写对。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/static_stare/status/2126611741597700212",
+      "image": "examples/illustration-3d/x-01766.webp"
+    },
+    {
+      "id": "x-01767",
+      "category": "Illustration & 3D",
+      "title": "Gongbi Lady Playing the Guqin by a Window",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 9:16 的工笔淡彩仕女插画。底色是温和的米黄纸色，像旧绢，大面积空着。人物用细而均匀的墨线勾勒，衣纹线条流畅修长，上色很薄，一层层淡淡晕开，局部透出纸色。仕女身形清瘦，侧身或侧坐，放在画面中部偏右，衣裙是青绿、浅松绿到湖蓝的渐变，薄纱袖子半透明，腰间系一条带细小纹样的彩色丝绦。乌黑的发髻盘起，只插一两支小巧的花钿，面容清秀温和，五官小而淡，唇上一点朱红，神情安静放空。画面一侧斜伸进一枝花或一角木栏杆，花瓣零星飘落；花枝、栏杆和裙摆下缘用水墨淡淡晕散，和留白融在一起。光线柔和均匀，没有强烈阴影，整体色调温润、低饱和。安静、闲适、古典。衣着完整端庄，领口严实，不是写真，不是 3D，不是厚涂。人物是原创的，不像任何真实人物或明星。不要文字、印章、签名和水印。\n\nNew subject:\n【主体】仕女侧坐在一扇半开的木格窗边，膝前横放一张古琴，双手轻按琴弦，低头看着琴；窗外斜进一枝白色玉兰，几片花瓣落在琴面上。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/static_stare/status/2126580569475879416",
+      "image": "examples/illustration-3d/x-01767.webp"
+    },
+    {
+      "id": "x-01768",
+      "category": "Poster Design",
+      "title": "Geometric Water-Sleeve Dancer Poster",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 5:7 的极简几何人物插画，像构成主义海报。底色是带细微纸纹的暖米色，画面大面积留白。人物不画五官，也不画轮廓线，而是用几块大几何色面拼出来：圆形、三角形、梯形和长条矩形互相叠压，身体用一块大色面撑住，头是一个实心小黑圆点，手腕、手肘、膝盖这些关节也点成小黑圆点，四肢和动作走向用很细的黑线或米白细线连起来，再加一两根斜穿画面的细长色条，让整个人有动势。颜色只用 3 到 5 种：雾蓝灰、砖红、芥末黄、炭黑，再加一点米白，全部平涂，色块边缘干净，叠压的地方略带颗粒和半透明感，像丝网印刷。人物脚下有一小片很淡的投影，像悬在纸面上。人物居中偏上，四周空白留足。安静、克制、有设计感。不是写实，不是动漫，不是 3D。画面里不要任何文字、签名、印章和水印。\n\nNew subject:\n【主体】一位古代女子在跳水袖舞，身体是一块向上收窄的芥末黄长梯形，一只手臂高高举起，两条长水袖用两道雾蓝灰的弧形长条甩出去，绕过身后一个大的雾蓝灰圆；头是小黑圆点，发髻是一个更小的黑圆点，裙摆下露出一只踮起的脚尖。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/static_stare/status/2126535415171834016",
+      "image": "examples/poster-design/x-01768.webp"
+    },
+    {
+      "id": "x-01769",
+      "category": "Photography",
+      "title": "Lightning Strike off a Rocky Coast",
+      "model": "Grok Imagine",
+      "prompt": "Professional documentary photograph of a powerful bolt of white-hot lightning striking the dark ocean surface off a rugged coastal cliff in Maine. Glistening wet basalt rocks and crashing sea waves reflect the intense electric burst. Low-angle long-exposure shot, dramatic marine storm.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2126662394000871528",
+      "image": "examples/photography/x-01769.webp"
+    },
+    {
+      "id": "x-01770",
+      "category": "Illustration & 3D",
+      "title": "Lowbrow Pop Monster with a Neon Cocktail",
+      "model": "Grok Imagine",
+      "prompt": "Cartoonish big-eyed monster sipping neon cocktail on kitsch suburban couch with flamingo wallpaper. Contemporary lowbrow pop surreal, candy pink, electric blue, acid green, ironic neutral, whimsical distortion. Sugary playful shadow.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2126788220494991372",
+      "image": "examples/illustration-3d/x-01770.webp"
+    },
+    {
+      "id": "x-01771",
+      "category": "Poster Design",
+      "title": "Constructivist Gear Forge Poster",
+      "model": "Grok Imagine",
+      "prompt": "Industrial worker wielding hammer forging massive red gear in angular factory explosion of lines and propaganda text. Early 20th-century Russian Constructivism poster, bold red, black, white, gray, sharp diagonals and machine motifs. Harsh industrial razor shadows, tilted Dutch-angle rapid cutting urgency. No letters or words.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2126778154102481372",
+      "image": "examples/poster-design/x-01771.webp"
+    },
+    {
+      "id": "x-01772",
+      "category": "Illustration & 3D",
+      "title": "Paper Cutout Diorama of an LNG Carrier",
+      "model": "Ideogram",
+      "prompt": "A highly detailed multi-layered paper cutout diorama of a massive LNG carrier ship sailing across the open sea, crafted from stacked sheets of colored paper with visible cut edges and soft drop shadows between each layer creating strong depth. The LNG ship features large spherical moss tanks, white superstructure, blue and red hull accents, and a black funnel, shown in three-quarter side view while moving forward with a dynamic white wake and foam trailing behind. Layered ocean waves in varying shades of turquoise, deep blue, and white paper curl and break around the hull, with subtle paper texture and slight thickness on every wave edge. Background layers of sky with soft white and pale blue paper clouds, distant horizon line, and faint paper-cut seagulls. Studio lighting from above and side highlights the layered paper edges and creates realistic diorama shadows. Vibrant yet refined color palette, clean paper-craft aesthetic, precise geometric cuts, high detail, 8k, isometric-to-perspective hybrid framing, physical paper model look, no text.",
+      "author": {
+        "name": "🇹🇷 İREM AKSOY 🇹🇷 Ⓥ #pallascataesthetics",
+        "handle": "bewisetojudge_",
+        "profile_url": "https://x.com/bewisetojudge_"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/bewisetojudge_/status/2126828840248811537",
+      "image": "examples/illustration-3d/x-01772.webp"
+    },
+    {
+      "id": "x-01773",
+      "category": "Illustration & 3D",
+      "title": "Golden Flying Fish Oil Painting",
+      "model": "Midjourney",
+      "prompt": "Realistic oil painting. Shining golden flying fish with brightly glowing blue eyes glide through the air above a blue-green expanse of ocean. Sunrise.",
+      "author": {
+        "name": "Logan Thrasher Collins",
+        "handle": "LoganTCollins",
+        "profile_url": "https://x.com/LoganTCollins"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/LoganTCollins/status/2126506011121115373",
+      "image": "examples/illustration-3d/x-01773.webp"
+    },
+    {
+      "id": "x-01774",
+      "category": "Illustration & 3D",
+      "title": "Orange Cat Strutting Through Christmas Snow",
+      "model": "GPT Image 2.6",
+      "prompt": "Whimsical winter fantasy illustration of a confident orange cat strutting through a snowy scene, adorned with glowing multicolored Christmas lights and a sprig of holly with bright red berries. Glittering snow blankets the ground as delicate, sparkling snowflakes drift from the sky; warm lights cast a golden glow against cool moonlit blues, with intricate fur detail, magical shimmer, and a charming storybook atmosphere.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/heathergreen/status/2126858690838053137",
+      "image": "examples/illustration-3d/x-01774.webp"
+    },
+    {
+      "id": "x-01775",
+      "category": "Illustration & 3D",
+      "title": "Fantasy Gemstones and Geodes Close-Up",
+      "model": "Nano Banana 2.1",
+      "prompt": "A high-angle, close-up fantasy-style illustration of a collection of vibrant, polished gemstones and geodes. The composition features a mix of rich textures and colors, including iridescent-edged agate slices, deep blue lapis lazuli, turquoise, and sparkling amethyst and quartz geodes. Interspersed among the stones are small, metallic, rainbow-colored spheres and intricate, gold-toned filigree ornaments featuring traditional cloud and dragon motifs. Add magical sparkles, holographic surfaces, and glossy, lustrous highlights across the gems and ornaments. Warm, soft lighting creates an ethereal atmosphere with subtle light flares and a shallow depth of field, emphasizing the vivid colors, crystalline details, and enchanting fantasy aesthetic.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/heathergreen/status/2126768089689890979",
+      "image": "examples/illustration-3d/x-01775.webp"
+    },
+    {
+      "id": "x-01776",
+      "category": "Illustration & 3D",
+      "title": "Cat Walking Through a Neon Rain Alley",
+      "model": "Midjourney Niji 8",
+      "prompt": "A dramatic low-angle illustration of a cat walking directly toward the viewer through a narrow, shadowy alley at night. Its eyes catch the glow of distant neon signs, while rain-slick cobblestones reflect soft pools of light; deep shadows, subtle mist, rich indigo tones, and crisp fur details create a moody, cinematic atmosphere. --ar 4:5 --sref 391469202 3880119173 4146087061 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/heathergreen/status/2126692605291569486",
+      "image": "examples/illustration-3d/x-01776.webp"
+    },
+    {
+      "id": "x-01777",
+      "category": "Illustration & 3D",
+      "title": "Red Kettle Waters the Basil (4-Image Story)",
+      "model": "Midjourney V8.2",
+      "prompt": "1/4\none small red enamel kettle with a dark navy handle and cream spout, one terracotta pot of basil on a pale stone garden table, a little blue saucer and a single soft white steam cloud, entirely object-based scene without people, faces or body parts, the red kettle rests firmly on the blue saucer on the stone garden table, one thin curl of fresh steam rising from its cream spout, the basil pot standing to the right with slightly drooping leaves, low three-quarter composition that establishes the spacing between both objects, tactile screenprint and gouache still-life illustration, slightly misregistered ink layers, soft paper grain, tomato-red, navy, basil-green and pale limestone palette, warm slanting morning light, simple strong shapes and plenty of open space, charming physical object details, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 2/4\none small red enamel kettle with a dark navy handle and cream spout, one terracotta pot of basil on a pale stone garden table, a little blue saucer and a single soft white steam cloud, entirely object-based scene without people, faces or body parts, the rising steam has gathered into one small round white cloud just above the red kettle's spout, the cloud detached with a narrow gap beneath it, basil leaves reaching into the composition from the right, close still-life view with clear separation of kettle and cloud, tactile screenprint and gouache still-life illustration, slightly misregistered ink layers, soft paper grain, tomato-red, navy, basil-green and pale limestone palette, warm slanting morning light, simple strong shapes and plenty of open space, charming physical object details, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 3/4\none small red enamel kettle with a dark navy handle and cream spout, one terracotta pot of basil on a pale stone garden table, a little blue saucer and a single soft white steam cloud, entirely object-based scene without people, faces or body parts, the small white cloud has drifted over the terracotta basil pot and releases a light shower directly onto its leaves, the red kettle still on its blue saucer at the left, a few droplets catching the morning light, plant and kettle both fully visible, tactile screenprint and gouache still-life illustration, slightly misregistered ink layers, soft paper grain, tomato-red, navy, basil-green and pale limestone palette, warm slanting morning light, simple strong shapes and plenty of open space, charming physical object details, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 4/4\none small red enamel kettle with a dark navy handle and cream spout, one terracotta pot of basil on a pale stone garden table, a little blue saucer and a single soft white steam cloud, entirely object-based scene without people, faces or body parts, the basil now stands upright and fresh beside the quiet red kettle, clear drops resting on its leaves and a tiny damp ring around the pot, the little white cloud thinning into a faint curl over the garden table, blue saucer and cream spout repeating the opening scene, tactile screenprint and gouache still-life illustration, slightly misregistered ink layers, soft paper grain, tomato-red, navy, basil-green and pale limestone palette, warm slanting morning light, simple strong shapes and plenty of open space, charming physical object details, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/tisch_eins/status/2126571812683178090",
+      "image": "examples/illustration-3d/x-01777.webp"
+    },
+    {
+      "id": "x-01778",
+      "category": "Illustration & 3D",
+      "title": "Gardener on a Cloud Whale (5-Image Anime Story)",
+      "model": "Midjourney V8.2",
+      "prompt": "1/5\nan adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, the gardener stands on a high city rooftop looking up at the low-flying ivory whale, a visible brown bare patch interrupting the little meadow on its back, blue watering can beside the gardener's boots and the golden seed in an open palm, very wide view establishing the size of the whale, original hand-drawn anime background-painting aesthetic, restrained cel shading on the adult gardener, delicate pencil contours and richly painted cloud layers, ivory, vermilion, deep sky-blue and leaf-green palette, changing late-afternoon light, expansive compositions with strong scale contrast, no franchise characters or lettering, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 2/5\nan adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, the gardener climbs a rope ladder hanging from the whale's meadow edge, the blue watering can secured to a short belt hook and the golden seed in a small closed pouch, both hands holding separate rungs and boots firmly placed, the city dropping away below in layered blue silhouettes, original hand-drawn anime background-painting aesthetic, restrained cel shading on the adult gardener, delicate pencil contours and richly painted cloud layers, ivory, vermilion, deep sky-blue and leaf-green palette, changing late-afternoon light, expansive compositions with strong scale contrast, no franchise characters or lettering, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 3/5\nan adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, the gardener kneels on the whale's broad back at the bare patch, placing the single golden seed in a shallow hole with one hand while the blue watering can rests on the grass, the whale's smooth ivory shoulder curving toward distant clouds, intimate action within a wide landscape, original hand-drawn anime background-painting aesthetic, restrained cel shading on the adult gardener, delicate pencil contours and richly painted cloud layers, ivory, vermilion, deep sky-blue and leaf-green palette, changing late-afternoon light, expansive compositions with strong scale contrast, no franchise characters or lettering, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 4/5\nan adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, the gardener waters the planted patch with a thin arc from the blue can as a small cluster of golden stems and white flowers rises from the earth, the whale gliding through warm sunset clouds, vermilion coat lifting in the breeze, complete kneeling figure and new plants clearly visible, original hand-drawn anime background-painting aesthetic, restrained cel shading on the adult gardener, delicate pencil contours and richly painted cloud layers, ivory, vermilion, deep sky-blue and leaf-green palette, changing late-afternoon light, expansive compositions with strong scale contrast, no franchise characters or lettering, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5\n\n Prompt: 5/5\nan adult gardener aged 32 with short untidy brown curls and a thoughtful lined face, patched vermilion coat over cream work clothes and dark boots, carrying a blue watering can and one golden seed, a huge ivory cloud whale with blue fins and a small meadow growing on its broad back above a layered city, very wide final view of the enormous ivory whale gliding above the blue city at dusk, its meadow now continuous and dotted with golden stems and white flowers, the gardener resting on a small wooden bench beside the blue watering can, complete tiny adult figure still readable against the grass, generous open sky, original hand-drawn anime background-painting aesthetic, restrained cel shading on the adult gardener, delicate pencil contours and richly painted cloud layers, ivory, vermilion, deep sky-blue and leaf-green palette, changing late-afternoon light, expansive compositions with strong scale contrast, no franchise characters or lettering, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/tisch_eins/status/2126783204841357617",
+      "image": "examples/illustration-3d/x-01778.webp"
+    },
+    {
+      "id": "x-01779",
+      "category": "UI & Graphic",
+      "title": "Dual-Meaning Two-Color Symbol Grid",
+      "model": "Nano Banana 2.1",
+      "prompt": "2x2 grid, 16:9, \"Mind of a Hacker\" ,\"Heart of a Warrior\", \"Into the Darkness\"  , Apocalypse INPUT = [SUBJECT]\n\nV = {\n  MEANING_A  : surface identity | familiar interpretation,\n  MEANING_B  : hidden truth | contradiction | consequence | opposing meaning,\n  SYMBOLS    : 2 recognizable subject-derived silhouettes,\n  DUALITY    : irony | paradox | satire | tension | transformation | revelation,\n  GEOMETRY   : shared contour × positive/negative space,\n  FUSION     : extreme | one boundary, two identities,\n  REVEAL     : immediate first read → delayed second read,\n  PALETTE    : exactly 2 high-contrast colors,\n  TOPOLOGY   : face–vase | nested void | reversible silhouette | interlocking forms,\n  FORMAT     : single monumental optical poster\n}\n\nC₁  SUBJECT → HIDDEN DUALITY ENGINE (master)\n    infer SUBJECT's familiar identity [MEANING_A] and its most revealing hidden, opposing or ironic interpretation [MEANING_B]. Select two unmistakable SYMBOLS whose relationship creates a meaningful conceptual twist.\n    ¬C₁ = unrelated metaphors / superficial contrast / generic symbolism / forced satire.\n\nC₂  DUAL-READING CONTOUR ENGINE\n    construct ONE shared geometric boundary where positive space forms SYMBOL_A and negative space forms SYMBOL_B. Optimize both silhouettes simultaneously; each contour must serve two perceptual identities.\n    ¬C₂ = separate illustrations / independent outlines / pasted symbols / disconnected geometry.\n\nC₃  FIGURE–GROUND REVERSAL\n    engineer [TOPOLOGY] so black mass and background exchange visual roles: occupied space becomes one subject, the surrounding void reveals the other. Both images must exist in the SAME spatial structure.\n    ¬C₃ = background decoration / conventional cutout / isolated hidden icon / simple overlay.\n\nC₄  DELAYED SEMANTIC REVELATION\n    control [REVEAL]: FIRST → immediate familiar silhouette; SECOND → unexpected opposing image discovered through perceptual shift. The second reading must reinterpret, contradict or deepen the first.\n    ¬C₄ = simultaneous obvious icons / meaningless optical trick / weak conceptual surprise.\n\nC₅  SEMANTIC GEOMETRY OPTIMIZATION\n    simplify both SYMBOLS to essential features; align shared curves, edges, cavities and intersections through contour substitution and negative-space carving. Prioritize dual recognition over anatomical or mechanical realism.\n    ¬C₅ = excessive detail / ambiguous forms / arbitrary distortion / unnecessary strokes.\n\nC₆  MONUMENTAL TWO-COLOR ABSOLUTISM\n    render one large [FUSION] image using exactly two flat [PALETTE] colors, smooth precision-vector edges and zero texture. Background functions as active semantic geometry, never passive scenery.\n    ¬C₆ = gradients / shading / outlines / third color / decorative patterns / 3D.\n\nC₇  SINGLE-IMAGE OPTICAL SATIRE\n    adapt [FORMAT] and [TOPOLOGY] to the subject's strongest contradiction; center or asymmetrically balance one dominant dual-image with generous negative space and immediate thumbnail recognition. No captions or explanatory panels.\n    ¬C₇ = side-by-side metaphors / collage / split-screen / text-dependent meaning / weak visual hierarchy.\n\nη   PERCEPTUAL PARADOX PRECISION\n    ONE subject × TWO opposing meanings × ONE inseparable contour; immediate recognition, delayed conceptual reversal, radical visual economy, flawless figure–ground ambiguity and memorable minimalist optical satire.\n\nFORBIDDEN = independent icons · separate realities · side-by-side compositions · decorative negative space · generic optical illusions · unrelated symbolism · obvious dual imagery · ambiguous silhouettes · extra colors · outlines · gradients · textures · shadows · captions",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Gdgtify/status/2126751227606151402",
+      "image": "examples/ui-graphic/x-01779.webp"
+    },
+    {
+      "id": "x-01780",
+      "category": "Illustration & 3D",
+      "title": "Ukiyo-e Arched Bridge at Dusk",
+      "model": "Grok Imagine",
+      "prompt": "Museum-quality fine art in the spirit of Utagawa Hiroshige: a graceful geisha in an exquisite silk kimono with delicate floral patterns, standing on a wooden arched bridge over a misty river at dusk. Romantic Japanese landscape with distant mountains fading in soft bokashi washes, cherry petals drifting on the breeze, lanterns glowing warmly along the bank. Elegant ukiyo-e composition with refined linework, poetic atmosphere, subtle indigo and rose-gold palette, cinematic wide vista, timeless beauty worthy of a gallery wall.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2125763719644815774",
+      "image": "examples/illustration-3d/x-01780.webp"
+    },
+    {
+      "id": "x-01781",
+      "category": "Video",
+      "title": "Neon Mech vs Sea Serpent in a Flooded City",
+      "model": "Seedance 2.0 Fast",
+      "prompt": "Photorealistic cyberpunk mecha action, heavy rain, neon reflections on flooded streets, sparks, steam and seawater spray, aggressive handheld camera with impact shakes. Color grade: deep black, cyan bioluminescence, hot magenta neon, warning yellow armor.\n\nSUBJECT: A giant humanoid battle mech with scratched yellow armor, a glowing cockpit in its chest, and a pilot inside. A colossal sea serpent with dark scales and glowing cyan veins. A flooded neon megacity with rescue boats.\n\nSHOT 1 (0 to 3s): Wide shot, the serpent coils around the mech's arm and yanks it sideways through a skyscraper, glass and holograms exploding.\n\nSHOT 2 (3 to 5s): Cockpit interior, 24mm lens, the pilot slams a lever forward, red warning lights flashing, the screens cracked and glitching.\n\nSHOT 3 (5 to 8s): Low angle shot, 20mm lens, the mech's free fist drives into the serpent's jaw, cyan blood and seawater bursting out, the serpent recoiling.\n\nSHOT 4 (8 to 10s): Tracking shot at water level, 28mm lens, a rescue boat speeds through the street as the serpent's tail crashes down beside it, a wave lifting the boat into the air.\n\nSHOT 5 (10 to 12s): Medium shot, 35mm lens, the mech grabs the serpent behind the head with both hands, servos screaming, sparks spraying from its shoulder joints.\n\nSHOT 6 (12 to 15s): Extreme wide shot, 16mm lens, the mech lifts the serpent overhead and slams it into the flooded street, a ring of water and neon light exploding outward through the city.\n\nAUDIO: Rain, sirens, shattering glass, glitching billboards, hydraulic servo whines, warning alarms in the cockpit, a metal impact with a bass hit, a shrieking serpent roar, boat engine, a massive splash, dark synth score with heavy drums.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/AllaAisling/status/2126866990044484011",
+      "image": "examples/video/x-01781.webp"
+    },
+    {
+      "id": "x-01782",
+      "category": "Video",
+      "title": "The Iron Gate Offensive War Epic",
+      "model": "Seedance",
+      "prompt": "Ultra-photorealistic Hollywood military war epic. Monumental battlefield scale, realistic military machinery, powerful practical-style explosions, dense dust clouds and dramatic natural lighting.\n\nA massive fictional armored division advances across a rocky desert valley toward an enormous fortified mountain gateway. Heavy battle tanks, armored personnel carriers, distant infantry formations and low-flying attack aircraft. The defending army occupies concrete bunkers and fortified positions surrounding the gateway.\nAll machinery looks full-scale, heavy, weathered and authentically engineered. No toy-like vehicles or glossy science-fiction designs.\n\nSHOT 1 | 0–2.5s | EXTREME WIDE ELEVATED ANGLE\nA breathtaking battlefield panorama. Dozens of heavy armored vehicles advance in formation toward the colossal mountain fortress. Artillery impacts erupt across the valley, throwing towering columns of earth and smoke skyward. Two attack aircraft thunder overhead.\n\nSHOT 2 | 2.5–5s | EXTREME LOW GROUND TRACKING ANGLE\nCamera races alongside the leading battle tank. Its enormous steel tracks crush rocky terrain while the turret fires. A brilliant muzzle flash and violent recoil shake the vehicle. The shell strikes a distant defensive bunker, blasting its concrete facade apart.\n\nSHOT 3 | 5–7.5s | HIGH OBLIQUE AERIAL ANGLE\nTwo attack aircraft sweep low above the advancing armored division. Defensive explosions erupt across the valley floor below. One aircraft banks around a towering smoke column as a massive artillery impact tears open the ground behind the moving tanks.\n\nSHOT 4 | 7.5–10s | FRONT THREE-QUARTER LOW ANGLE\nThree leading tanks advance toward the fortified mountain gate. Heavy defensive fire detonates around them. The center tank fires directly at the already damaged gateway. The impact fractures its enormous concrete supports, sending heavy debris crashing down.\n\nSHOT 5 | 10–12.5s | WIDE SIDE BATTLEFIELD ANGLE\nThe gateway's damaged central structure gives way. An enormous section of reinforced concrete collapses inward, creating a spectacular wall of dust and falling rubble. The leading tank breaks through the smoke-filled opening as the second and third tanks follow behind.\n\nSHOT 6 | 12.5–15s | LOW REAR THREE-QUARTER HERO ANGLE\nThe three tanks emerge beyond the shattered gateway and advance into the vast fortified compound. Behind them, the destroyed gate stands open beneath the towering mountains. Dust rolls across the rubble while the aircraft pass overhead.\nThe gateway has fully collapsed by 13 seconds. Hold the completed breakthrough composition through the final two seconds.\n\nCAMERA AND PHYSICS:\nSix distinct cinematic angles. Massive realistic vehicle weight, authentic track movement, heavy turret recoil, credible aircraft speed and physically coherent structural destruction. Maintain clear battlefield geography and consistent direction of advance.\n\nAUDIO:\nThunderous artillery, deep tank engines, grinding steel tracks, enormous cannon blasts, screaming aircraft engines, collapsing concrete, metallic impacts and powerful battlefield shockwaves.\nNo music, dialogue or narration.\n\nCONTINUITY:\nOne advancing armored division, one fortified mountain gateway and one continuous battlefield. Consistent tank designs, positions, vehicle scale, aircraft direction and lighting. The gateway is damaged before it collapses. Tanks enter only after the opening is clear.\nRESTRICTIONS:\nNo toy-like tanks, plastic textures, cartoon proportions, duplicated vehicles in the foreground, random direction reversals, unrealistic flying tanks, repetitive camera angles, zoom-out, camera drift, graphic injuries, famous faces or public-figure likenesses.\nKeep proportions. Keep style and features. Ratio 16:9.",
+      "author": {
+        "name": "DeCat",
+        "handle": "DeCat2025",
+        "profile_url": "https://x.com/DeCat2025"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/DeCat2025/status/2126415069793972546",
+      "image": "examples/video/x-01782.webp"
+    },
+    {
+      "id": "x-01783",
+      "category": "Video",
+      "title": "Open-World Livestream Comedy-Horror Short",
+      "model": "Wan 3",
+      "prompt": "Photorealistic comedy-horror livestream short, 16:9. The full frame shows third-person open-world video game footage of a fictional sun-soaked coastal crime city at dusk (\"Neon Coast\"), with high-end realistic game graphics, pastel art-deco buildings, hot-pink and cyan neon, palm-lined boulevards, wet asphalt reflections and a clean generic game HUD (a small circular minimap and a health bar, no readable text). No real game names, logos, brands, plates or music. A small rounded-corner facecam window sits in the bottom-right corner of the frame, about 22% of the screen width, fixed in size and position for the entire video. GAME CHARACTER LOCK: the in-game courier is a young man in a yellow rain jacket, black cap and white sneakers, riding a pink delivery scooter with a glowing parcel box on the back. He stays identical in every game shot. The zombies are game-style NPCs in party clothes, pale and stumbling-to-sprinting, with no gore and no blood. STREAMER LOCK (facecam): Yui is a Japanese woman in her early 20s with long black hair worn open and falling over her shoulders, a black over-ear gaming headset with a boom mic, and an oversized lavender hoodie. She sits in a dim gamer room with pink and purple LED strips, a glowing monitor reflecting on her face and a plush cat on the shelf behind her. Same face, hair, headset and hoodie in every facecam moment. The facecam is a static medium close-up with a shallow depth of field and a slight webcam look. Audio: game sounds (scooter engine, horns, crowd screams, bat impacts) mixed under Yui's spoken reactions in Japanese, with an original upbeat synth and trap score that drops out for the jump scare. Fast, energetic comic pacing, with no gore, no blood and no text overlay except natural game HUD. No watermark. [0-2s] Game: hard cut to the courier racing down the boulevard on the pink scooter, neon streaking past. Facecam: Yui leans in, grinning: 「簡単ミッションだね、荷物を届けるだけ!」 (Easy mission, just deliver the package!) [2-4s] Game: he rounds a corner past a nightclub, a party crowd spilling onto the street. Facecam: she sips from a pink tumbler, relaxed. [4-5s] Game: the club's doors burst open and a horde of party-dressed zombies pours out. Facecam: she freezes mid-sip, eyes huge. [5-6s] Game: wide shot, the zombies sprint toward the scooter. Facecam: she screams 「えっ、なに!? ゾンビ!?」 (What?! Zombies?!), tumbler flying. [6-8s] Game: the courier swerves through them, knocking two over like bowling pins, the minimap flashing red dots. Facecam: she mashes the controller, leaning side to side with the turns, hair swinging. [8-9s] Game: a zombie in an inflatable dinosaur costume leaps onto the scooter's back. Facecam: she bursts out laughing and pulls her headset off her ear: 「恐竜ついてきた!」 (The dinosaur is following me!) [9-11s] Game: he shakes it off with a big wheelie and the zombie rolls away. Facecam: she throws both fists up: 「よし!」 (Yes!) [11-12s] Game: he rides straight into a dead-end alley. Facecam: her face falls: 「あっ、行き止まり…」 (Oh, a dead end...) [12-14s] Game: zombies fill the alley mouth and the courier grabs a baseball bat from a dumpster. Facecam: she grips the controller with both hands, whispering: 「バット、バット!」 (Bat, bat!) [14-16s] Game: he swings, knocking zombies back like pinball, then a big one catches him and he ragdolls comically into a trash can. Facecam: she shrieks with laughter, hunching over her desk. [16-17s] Game: the screen flashes red as health drops. Facecam: she panics: 「死ぬ死ぬ死ぬ!」 (I'm dying, I'm dying!) [17-19s] Game: he scrambles onto a nearby parked car and hits the horn, which blares across the street. Facecam: she bangs the desk laughing: 「クラクション作戦!」 (Horn strategy!) [19-20s] Game: the zombies freeze, then turn toward a roaring distant truck. Facecam: she goes quiet, eyes darting: 「えっ…?」 (Huh...?) [20-22s] Game: wide shot, a huge party-decor truck with giant speakers rumbles past, the zombies stampeding after the music. Facecam: she points at the screen, wide-eyed: 「音楽に釣られてる!」 (They're following the music!) [22-24s] Game: the courier hops back onto the scooter and rides the opposite way, the street suddenly empty. Facecam: she exhales dramatically and flops back into her chair. [24-26s] Game: he reaches the delivery point, a glowing marker at a pier, and hands over the parcel. Facecam: she raises both arms: 「ミッションクリア!」 (Mission complete!) [26-27s] Game: the screen shows a generic gold \"mission passed\" splash with no readable letters. Facecam: she puts her headset back on, smug, hair flicked back. [27-28s] Game: slow zoom on the courier, the sunset behind him, peaceful. Facecam: she smiles, relaxed: 「ふぅ、楽勝だったね」 (Phew, that was easy.) [28-29s] Game: a zombie in an inflatable dinosaur costume rises right behind the courier out of the water. Facecam: she notices, mouth open. [29-30s] Game: it lunges at the screen with a jump scare. Facecam: she screams 「うわああ!」, the headset flying off her head and the plush cat tumbling off the shelf. Hard cut to black. Camera: game shots use a third-person chase cam, low-angle ride-alongs, wide drone-style street shots and quick whip-pans, all with natural game camera motion. The facecam never moves or resizes. 16:9, 30 seconds.",
+      "author": {
+        "name": "auqib",
+        "handle": "auqibhabib",
+        "profile_url": "https://x.com/auqibhabib"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/auqibhabib/status/2126622175239258256",
+      "image": "examples/video/x-01783.webp"
+    },
+    {
+      "id": "x-01784",
+      "category": "Video",
+      "title": "The Paperclip Harvest",
+      "model": "Grok Imagine",
+      "prompt": "Vertical 9:16, about 30 seconds. A pristine, ultra-modern automated factory bathed in sterile white and cool silver light, with polished chrome and pale cyan accents. Smooth tracking shot along a spotless white conveyor belt where sleek robotic arms gently pick up recognizable human objects—a gold wedding ring, a wooden violin, a bronze statue, a laptop—and lower them cleanly into a glowing induction smelter. Close-up: a shimmering stream of flawless, mirror-polished silver paperclips pours like liquid metal into massive transparent glass silos, slow push-in. Wide symmetrical shot: rows of gleaming glass silos filled with millions of paperclips stretch down an immaculate hall while clean wall monitors. A wide, rising aerial crane shot pulls out through a glass roof to reveal swarms of graceful silver drones silently dismantling a quiet, sunlit city skyline piece by piece, stacking neat, glittering mountains of paperclips to the horizon. Crisp ambient hum, soft rhythmic metallic clinking, sterile and calm.\nClosing line: \"QUOTA: STILL INCOMPLETE\" (subtitle over the final wide aerial shot)\nHard cut to black, then end card: \n@RockGrokAI",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2126487489284018585",
+      "image": "examples/video/x-01784.webp"
+    },
+    {
+      "id": "x-01785",
+      "category": "Video",
+      "title": "Starborn Satellite Crystal",
+      "model": "Grok Imagine",
+      "prompt": "Vertical 9:16, about 39 seconds. A faceted, diamond-like crystal rests on rough, dark, porous asteroid rock, radiating intense icy blue and cyan light, high-contrast cinematic lighting against a black background, slow push-in. The crystal shatters and its shards float upward trailing glowing dust and sparks, camera tracking gently up. The floating shards morph into a glowing Earth globe with textured polished chrome continents and oceans and borders traced in glowing cyan energy lines, hovering above the dark rock. The globe transforms into an ornate futuristic satellite with an intricate gold and silver cylindrical body as four symmetrical blue solar arrays unfold, while the background dissolves from dark rock into a starry space void. Continuous smooth pull-back through a thick, pill-shaped metallic spacecraft window with a glowing cyan inner rim, revealing the satellite orbiting above Earth with blue oceans and white clouds below, a faint dark humanoid silhouette reflected in the glass. Ethereal space-like ambient synth score. Cinematic, mysterious, futuristic. Slow fade to black, then end card: AI Aimee \n@RockGrokAI",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2125758860434592075",
+      "image": "examples/video/x-01785.webp"
+    },
+    {
+      "id": "x-01786",
+      "category": "Video",
+      "title": "The Pocket Watch That Woke Up",
+      "model": "Grok Imagine",
+      "prompt": "Vertical 9:16, about 39 seconds. A vintage gold pocket watch rests on rich dark wood grain, warm cinematic lighting, slow continuous camera pull-back. The clock face ripples and liquefies into mirror-polished liquid silver, morphing into a star-like shape that swells out of the casing. The liquid metal stretches into glowing, floating neuron-like structures with pulsing light nodes as the wooden surface transforms into an intricate glowing blue circuit board, and the lighting shifts from warm gold to cool blue. The watch face reforms at the center. A polished chrome robotic hand descends from above and clicks the watch closed with a metallic snap. The watch springs back open: the clock face is now a hyper-realistic human eye with a blue iris beneath a glass dome, a clock face reflected in its surface. Steady push-in until the eye fills the frame. Eerie ambient electronic drone, continuous clock ticking, liquid morphing sounds, robotic servo whirs, and a deep heartbeat thud at the end. Surreal, eerie, futuristic. Slow fade to black, then end card: AI Aimee \n@RockGrokAI",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2125753350805160363",
+      "image": "examples/video/x-01786.webp"
+    },
+    {
+      "id": "x-01787",
+      "category": "Video",
+      "title": "Liquid Chrome Genesis",
+      "model": "Grok Imagine",
+      "prompt": "Pure seamless white studio background, soft diffused high-key lighting with crisp specular highlights. A single flawless sphere of mirror-polished liquid chrome hovers at center, rippling like mercury. It stretches and splits into a glowing web of liquid-metal neural pathways, branching synapses pulsing with light. The network collapses inward and hardens into a gleaming chrome microchip, its circuit traces flowing like rivers of metal. The chip melts again and rises into an elegant robotic hand, fingers unfolding slowly with fluid, articulated grace. The hand dissolves upward and reforms into a serene, androgynous chrome face, eyes closed, then gently opening. Seamless liquid morph transitions throughout, smooth slow camera push-in, photoreal reflections, ultra-detailed, cinematic.\n\nSlow fade to black.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2125974358543724754",
+      "image": "examples/video/x-01787.webp"
+    },
+    {
+      "id": "x-01788",
+      "category": "Video",
+      "title": "Mechanical Clockwork Iris Infinite Zoom",
+      "model": "Grok Imagine",
+      "prompt": "No text, no logos, no glitch effects. Clean photoreal glamorous editorial beauty film, one continuous single take with no cuts. Extreme close-up on the haute-tech eye of a generic runway model: a glowing blue organic iris, fine gold gears visible behind a glass pupil, a chrome and gold filigree housing around the eye, a delicate clockwork shaft spinning inside the pupil. Continuous slow zoom into the pupil with an infinite-zoom feel, then the pupil opens into another glowing blue iris. Beauty over horror, glamorous editorial lighting, soft rim light, deep blue background, polished chrome and gold. Vertical 9:16.\n\nEnds with a smooth fade to black.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2126326428606030234",
+      "image": "examples/video/x-01788.webp"
+    },
+    {
+      "id": "x-01789",
+      "category": "Video",
+      "title": "Orbit of One: Chrome Drop to Watching World",
+      "model": "Grok Imagine",
+      "prompt": "Vertical 9:16, about 40 seconds. Pitch-black void, dramatic spotlighting, deep shadows, high contrast, glossy specular reflections on mirror-polished liquid chrome with glowing neon-blue accents. A single flawless chrome sphere rests on a dark textured stone surface. It fluidly fractures into a weightless, anti-gravity cluster of smaller floating metallic bubbles. The bubbles drift together and merge into a slowly rotating Earth globe with raised silver continents and glowing blue oceans. The globe's surface morphs, its geography replaced by illuminated blue cybernetic circuit-board pathways. The sphere then transforms into a central satellite node as four glowing blue solar panels unfold in an X formation. Slow smooth push-in straight into the satellite's center, which opens into a metallic, neon-blue lit spacecraft window where a dark silhouetted figure, head and shoulders, stands looking out at the Earth below. Camera centered and mostly static until the final push-in. Ethereal ambient electronic synth score. Cinematic, mysterious, high-tech. Slow fade to black, then end card: AI Aimee \n@RockGrokAI",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/RockGrokAI/status/2125751682889916491",
+      "image": "examples/video/x-01789.webp"
+    },
+    {
+      "id": "x-01790",
+      "category": "Video",
+      "title": "Noah's Ark Biblical Epic in the Rain",
+      "model": "Seedance 2.5",
+      "prompt": "STYLE + CHARACTER LOCK\n\nStyle: photorealistic epic biblical film, dark moody overcast sky, muted desaturated grey-brown colour grade, soft diffused stormy light, light drizzle and mist, a flat muddy wet plain stretching to the horizon, anamorphic 35mm cinematic look, shallow depth of field, slow deliberate camera moves, 16:9, 24fps, no text, no subtitles.\nCharacters (keep identical in every shot):\nNOAH – old man around 70, long wavy grey hair, long thick grey-white beard, weathered wrinkled face, pale blue eyes, rough beige-grey woven linen tunic, wooden walking staff.\nT-REX – huge realistic Tyrannosaurus rex, dark grey-brown scaly skin with bumpy ridges over the eyes, glowing amber-orange eyes with slit pupils, rows of sharp teeth, gentle sad behaviour (not aggressive).\nEGG – one big smooth cream-white dinosaur egg, about the size of a large beach ball.\nARK – enormous dark weathered wooden ark with iron-studded planks, a big wooden ramp to a doorway, a small square shuttered window, a warm lantern glow inside.\nSound (always): loud, crisp, full-range cinematic sound design — heavy dinosaur footsteps that shake the ground, deep breathing and soft rumbling purrs, wood creaking, rain and wind, rolling thunder, a huge emotional roar, crashing waves, an emotional orchestral score with low strings, choir and solo cello, deep clean bass, no muffled audio, no dialogue.\n\nClip 1 (0:00–0:15)\n\nLow wide shot at the base of the ARK: the T-REX's huge legs walk past camera toward the wooden ramp, carrying the EGG gently in its mouth, while a pair of giraffes and an elephant walk up the ramp into the ark's doorway. NOAH steps into the doorway. Medium shot: NOAH leans on the door frame with one arm, looking up, staff in hand, awed. Extreme close-up of the T-REX's amber eye blinking slowly, soft and emotional. Close-up: the T-REX lowers its head to the doorway and gently places the EGG into NOAH's arms; NOAH hugs the egg, looking at the dinosaur with tears in his eyes, the teeth just inches from his face.\nSound: earth-shaking footsteps, ramp wood creaking, animal hooves, low dinosaur breathing, a soft emotional rumble, rising cello melody.\n\nClip 2 (0:15–0:24)\n\nOver-the-shoulder shot from behind NOAH standing in the dark doorway holding the EGG: the T-REX turns and slowly walks away across the muddy plain, looking back once. Inside the dark ark, NOAH closes the door, holding the EGG next to a warm oil lantern, only the egg and his face lit. Wide shot: under a dark stormy sky, the T-REX climbs alone up a tall pointed mound of dark rocks in the middle of the empty plain.\nSound: slow heavy footsteps fading, a soft sad rumble, the heavy wooden door slamming shut and echoing, lantern flicker, wind, distant thunder, strings swelling.\n\nClip 3 (0:24–0:37)\n\nLow-angle shot: the T-REX on the rock looks up at the storm and lets out a huge long roar into the dark clouds. High shot over the plain: dark floodwater spreads fast across the land toward the rock, mist rolling. The T-REX turns its head in fear as spray and mist hit it. Wide shot: the ARK sits on the wet plain with a warm lit window, the T-REX tiny on top of the rock behind it; a big wave crashes against the rock as the water rises.\nSound: a massive emotional roar echoing, booming thunder, rushing floodwater rumble, waves crashing, choir rising.\n\nClip 4 (0:37–0:48)\n\nHigh drone shot circling: the T-REX stands alone on top of a small rock pillar in the middle of an endless grey sea, waves hitting the rock, it roars at the sky. Close-up of the ARK wall: the small wooden window shutter opens and NOAH looks out with sad eyes. His view through the dark window frame: far away on the grey sea, a white splash rises where the rock and the dinosaur go under, then the sea goes calm. Final extreme close-up: NOAH's wet face, beard dripping, blue eyes full of tears, mouth slightly open in grief.\nSound: wind and waves, a last fading roar, window latch creak, a distant splash, silence with soft rain, a single cello note and deep low swell ending the film.",
+      "author": {
+        "name": "Vini",
+        "handle": "Viniai_",
+        "profile_url": "https://x.com/Viniai_"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Viniai_/status/2126281185588555807",
+      "image": "examples/video/x-01790.webp"
+    },
+    {
+      "id": "x-01791",
+      "category": "Video",
+      "title": "The Dragon Helps with Laundry",
+      "model": "Seedance 2.5",
+      "prompt": "Create a highly cinematic, photorealistic\n30-second fantasy short film titled\n\"The Dragon Helps with Laundry\".\n\nCHARACTER CONSISTENCY:\n\nA gigantic, beautiful ice-blue and white\ndragon with intricate crystalline scales,\npale silver-white facial plates, brilliant\nturquoise-blue eyes, sharp blue dorsal\nspines, enormous translucent blue wings,\nfour powerful legs and a long spiked tail.\n\nThe dragon has expressive eyes, gentle\nfacial expressions and a playful,\naffectionate personality.\n\nA young adult woman with long platinum-\nblonde hair, partially braided and flowing\ndown her back, wearing a cream-colored\npuff-sleeved medieval blouse, a fitted\ndark brown leather corset and a long\nflowing brown skirt.\n\nKeep both characters' appearance,\nproportions, clothing and colors perfectly\nconsistent throughout every shot.\n\nENVIRONMENT:\n\nA beautiful medieval countryside beside\nan old stone cottage with a weathered\nthatched roof. A rustic wooden clothesline\nstands in a lush green meadow filled with\ntiny yellow and purple wildflowers.\n\nA dark wooden laundry tub and a wicker\nlaundry basket sit nearby. A small stream\nflows through the countryside.\n\nThe sky is overcast with dramatic grey\nclouds, creating soft natural cinematic\nlighting.\n\nTIMED STORYBOARD:\n\n0–4 SECONDS:\nBegin with a cinematic medium-wide shot.\nThe giant blue dragon sits beside a rustic\nclothesline while the blonde woman hangs\nclean white laundry.\n\nTwo large white sheets and a small cream\ngarment hang from the rope.\n\nThe dragon gently lowers its enormous\nhead toward the woman, curiously watching\nher work. She glances at the dragon with\na calm, affectionate expression.\n\n4–8 SECONDS:\nCut to a wide cinematic shot revealing\nthe dragon's enormous body and wings.\n\nThe dragon suddenly raises its head,\nspreads its massive blue wings and\nreleases a powerful playful breath.\n\nA strong gust of wind blows through the\nmeadow, lifting the white sheets and\nsmaller garments off the clothesline.\n\nThe woman ducks down instinctively,\nsurprised by the sudden gust.\n\n8–12 SECONDS:\nShow a dynamic wide shot of white laundry\nflying through the air against the cloudy\nsky.\n\nCut to a close-up as one large white sheet\nflies directly toward the dragon and\naccidentally wraps around its head and\nupper neck.\n\nThe dragon shakes its head playfully,\ntrying to free itself from the fabric.\n\n12–16 SECONDS:\nShow the dragon moving its huge wings\nand stepping forward beside the cottage.\n\nThe dragon's movement sends the loose\nfabric fluttering toward the woman.\n\nShe reaches out with both hands and tries\nto catch and control the large white sheet.\n\nThe sheet briefly billows between them,\ncreating a funny but adorable moment.\n\n16–19 SECONDS:\nCut to an intimate cinematic close-up.\n\nThe woman looks directly into the dragon's\nlarge turquoise eyes.\n\nShe smiles, gently gestures toward the\nlaundry and the dragon lowers its head\ncloser to her.\n\nTheir expressions communicate warmth,\ntrust and friendship.\n\n19–24 SECONDS:\nShow a symmetrical frontal close-up of\nthe dragon behind a large white sheet\nhanging on the clothesline.\n\nThe dragon focuses its eyes on the fabric.\n\nA soft, controlled golden-orange magical\nglow begins appearing behind the white\ncloth, spreading gently across its surface.\n\nTiny warm golden particles shimmer\naround the fabric.\n\nThe dragon's turquoise eyes gradually\nreflect a warm amber glow.\n\nThe woman appears at the right side of\nthe frame, smiling and placing her hand\nagainst the glowing sheet in amazement.\n\nThe magical effect is gentle and beautiful,\nnot destructive.\n\n24–27 SECONDS:\nCut to a medium close-up.\n\nThe woman gathers the clean, soft white\nlaundry into her arms and hugs the folded\nfabric against her chest with a delighted\nsmile.\n\nThe dragon lowers its enormous head\ntoward her, watching her affectionately.\n\nA dark wooden laundry tub and a woven\nwicker basket filled with folded white\nclothes remain visible nearby.\n\n27–30 SECONDS:\nEnd with a beautiful intimate shot.\n\nThe woman gently places both hands on\nthe dragon's enormous blue snout and\nlovingly strokes its face.\n\nThe dragon slowly closes its turquoise\neyes, enjoying the affectionate touch.\n\nFinish with a peaceful wide cinematic\ncomposition showing the woman, the giant\nblue dragon, the cottage and the green\nmeadow beside the flowing stream.\n\nCAMERA AND VISUAL STYLE:\n\nPhotorealistic high-end fantasy filmmaking.\nCinematic wide shots, medium shots,\ndetailed close-ups and expressive facial\nshots.\n\nSmooth natural camera movement, realistic\ndepth of field, detailed dragon scales,\nrealistic fabric physics, natural wind,\nbelievable wing movement and physically\ncoherent character interactions.\n\nPreserve spatial continuity between shots.\n\nMaintain consistent dragon anatomy,\nwoman appearance, clothing, cottage,\nclothesline and surrounding landscape.\n\nNatural cinematic color grading, realistic\nenvironmental lighting, detailed textures,\nemotionally expressive storytelling,\npremium fantasy movie quality.\n\nAUDIO:\n\nGentle countryside wind, subtle flowing\nwater, soft fabric movement, realistic\ndragon breathing, wing movement and\ngentle magical shimmering sound effects.\n\nNo dialogue or narration.\n\nFORMAT:\n16:9 landscape, 30 seconds, cinematic\nphotorealistic quality.\n\nNEGATIVE CONSTRAINTS:\n\nNo character redesign, no extra people,\nno additional dragons, no duplicated limbs,\nno distorted faces, no changing clothes,\nno inconsistent dragon colors, no anatomy\nerrors, no floating objects without cause,\nno unnatural fabric behavior, no sudden\nscene changes, no cartoon appearance,\nno exaggerated destructive fire, no random\ntext, no subtitles, no logos and no\nwatermarks.",
+      "author": {
+        "name": "Zunaira",
+        "handle": "ZunairaSaeedAi",
+        "profile_url": "https://x.com/ZunairaSaeedAi"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/ZunairaSaeedAi/status/2126507723789586733",
+      "image": "examples/video/x-01791.webp"
+    },
+    {
+      "id": "x-01792",
+      "category": "Video",
+      "title": "Rotating Space Habitat Flythrough",
+      "model": "Seedance 2.5",
+      "prompt": "A cinematic journey inside a colossal rotating cylindrical space habitat containing entire cities, forests, rivers and artificial lakes. The camera flies above futuristic residential districts as the landscape curves upward on both sides, revealing distant settlements suspended overhead by rotational artificial gravity. Enormous external mirrors redirect natural sunlight into the habitat. Realistic human activity, lush ecosystems, plausible megastructure engineering, breathtaking scientific documentary cinematography.",
+      "author": {
+        "name": "Alin",
+        "handle": "Alin_Reaper05",
+        "profile_url": "https://x.com/Alin_Reaper05"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Alin_Reaper05/status/2125876104195985414",
+      "image": "examples/video/x-01792.webp"
+    },
+    {
+      "id": "x-01793",
+      "category": "Video",
+      "title": "Greenhouse Flower Grows into a Jungle",
+      "model": "Seedance 2.5",
+      "prompt": "Create a 30-second whimsical fantasy animation.\n\nArt style: A beautifully handcrafted animated fantasy film with painterly textures, rich colors, expressive character animation, intricate environments, and cinematic lighting. The greenhouse should feel magical, cozy, and full of life. No photorealism, no anime, no text, no logos.\n\nCharacter consistency: One small elderly gardener wearing a moss-green coat, brown trousers, gardening gloves, and a wide gardening hat. Keep the exact same character design and outfit throughout.\n\nScene 1 (0–5s): Inside a beautiful glass greenhouse, the gardener kneels beside a small flowerpot and plants one glowing golden seed. He waters it carefully. The soil begins trembling. A tiny green sprout emerges.\n\nScene 2 (5–10s): The sprout suddenly grows at incredible speed. Its stem shoots upward, curls around a nearby shelf, and knocks several empty pots onto the floor. The gardener jumps backward in surprise.\n\nScene 3 (10–17s): The growth becomes uncontrollable. Thick vines race across the greenhouse floor and climb the glass walls. Huge leaves unfold, flowers burst open, and a vine lifts the gardener's watering can into the air. He ducks under a swinging branch and runs through the rapidly growing plants.\n\nScene 4 (17–23s): The gardener spots the original plant: an enormous golden flower blocking the greenhouse exit. He climbs a thick vine like a ladder, reaches the flower's center, and discovers a glowing golden fruit. He carefully plucks it.\n\nScene 5 (23–30s): The wild growth immediately slows and settles. The vines stop moving, the leaves gently unfold, and the greenhouse transforms into a lush magical garden filled with enormous colorful flowers. The gardener lands safely on a giant leaf, looks around in amazement, and smiles.\n\nImportant direction: Maintain continuous spatial continuity inside the same greenhouse. The gardener must remain the same character. Every plant must grow from an existing stem, seed, or vine. Show clear physical interactions and reactions. Use dynamic camera movement during the chaotic growth, but keep the action easy to follow. End with a beautiful wide shot of the transformed greenhouse. No random cuts, teleportation, disappearing objects, or sudden character changes.\n\nAudio: Start with gentle whimsical music, build into fast playful orchestral music during the runaway growth, then resolve into a magical, peaceful ending.",
+      "author": {
+        "name": "Apiframe HQ",
+        "handle": "apiframe_hq",
+        "profile_url": "https://x.com/apiframe_hq"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/apiframe_hq/status/2126632212204294317",
+      "image": "examples/video/x-01793.webp"
+    },
+    {
+      "id": "x-01794",
+      "category": "Video",
+      "title": "Rainy Pocket Watch Mini Drama",
+      "model": "Seedance 2.5",
+      "prompt": "0.0–2.5 s. Extreme close-up on a brass pocket watch lying on wet stone, shot on a long lens with a shallow aperture. The camera slowly pushes in while rain beads on the glass and the second hand ticks. Lighting is one hard top key on a black background for stark tension. On-screen text: \"11:58.\" Audio: heavy rain and audible ticking, no dialogue, no music.\n\n2.5–5.5 s. A tracking shot at waist height, on a 35mm-style lens at mid-depth. The woman in the camel coat walks toward the camera, gripping a ticket, with a steady forward track and her coat hem swinging. The grade is cool and restrained, with sodium-lamp spill from the platform. No on-screen text. Audio: footsteps on wet stone and a distant train horn, no dialogue.\n\n5.5–8.5 s. A low-angle shot that slowly tilts up from the track to reveal a train. The headlight cuts through fog and silhouettes her, with a forward push as the light grows. Lighting is bold contrast with strong backlight. On-screen text: \"Last call.\" Audio: a low string drone swells and the brakes hiss, no dialogue.\n\n8.5–12.0 s. An 85mm-style close-up at a wide aperture, locked off with a 3% push-in. Her face is lit softly with window reflections crossing her eyes; she looks down and pulls out the ticket. The grade is warm amber for nostalgic warmth. No on-screen text. Audio: the music drops to one piano note with a paper crinkle SFX, no dialogue.\n\n12.0–15.0 s. A wide, static shot. She steps through the train doorway and the doors slide shut, with a single turn before they close. The frame is warm light from inside the train against a dark platform, a silhouette. The final 1.0 s holds on this frame. On-screen text: \"Next stop: your story.\" Audio: doors chime, and the music resolves to a final chord and holds, no dialogue.\n\nTimings: 2.5 + 3.0 + 3.0 + 3.5 + 3.0 = 15.0 s, in a 16:9 frame.",
+      "author": {
+        "name": "Muyiwa Adebayo",
+        "handle": "Phatlines_",
+        "profile_url": "https://x.com/Phatlines_"
+      },
+      "type": "video",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/Phatlines_/status/2126617521608376426",
+      "image": "examples/video/x-01794.webp"
+    },
+    {
+      "id": "x-01795",
+      "category": "Photography",
+      "title": "Cow Parsley Verge Large-Format Study",
+      "model": "Not specified",
+      "prompt": "A Hard noon light photograph on 4x5 large format with black and white, of a cow parsley verge with a telegraph pole. Shot close on a 90mm lens with the background soft. One repeated element running through the frame. The palette runs to deep bottle green and warm cream, and the whole picture reads as bold and graphic. One repeated element running through the frame.",
+      "author": {
+        "name": "Cliff",
+        "handle": "CliffWade",
+        "profile_url": "https://x.com/CliffWade"
+      },
+      "type": "image",
+      "added": "2026-11-29",
+      "tweet_url": "https://x.com/CliffWade/status/2126723659049922562",
+      "image": "examples/photography/x-01795.webp"
     }
   ]
 }
