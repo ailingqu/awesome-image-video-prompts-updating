@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "description": "A continuously-updated, original collection of image & video prompts. Prompts are refined in-house and every preview image is generated with vinano.ai.",
     "render_provider": "vinano.ai",
-    "count": 2226,
+    "count": 2236,
     "by_category": {
-      "Photography": 662,
-      "Illustration & 3D": 444,
-      "Product & Brand": 414,
-      "Food & Drink": 212,
-      "Poster Design": 258,
-      "UI & Graphic": 196,
-      "Video": 40
+      "Photography": 663,
+      "Illustration & 3D": 445,
+      "Product & Brand": 415,
+      "Food & Drink": 214,
+      "Poster Design": 259,
+      "UI & Graphic": 198,
+      "Video": 42
     },
-    "updated": "2026-11-29",
+    "updated": "2026-12-01",
     "license": "CC BY 4.0"
   },
   "prompts": [
@@ -26200,6 +26200,130 @@
       "origin": "account",
       "video": "videos/vn-02235.mp4",
       "duration": 10.0
+    },
+    {
+      "id": "vn-02236",
+      "title": "ViNano Kitchen Meal-Planning Dashboard",
+      "category": "UI & Graphic",
+      "type": "image",
+      "engine": "Nano Banana Pro",
+      "keywords": [],
+      "prompt": "A desktop web dashboard for a weekly meal-planning app called \"ViNano Kitchen\", shown full-screen in a clean browser window. Left sidebar with icons and labels: Planner, Recipes, Groceries, Pantry, Settings. Main area: a seven-day grid Monday to Sunday with breakfast, lunch and dinner rows, each cell a small rounded card with a food photo thumbnail and a dish name such as \"Miso Salmon Bowl\", \"Lentil Soup\" and \"Veggie Tacos\". Right column: a grocery list grouped by Produce, Dairy and Pantry with checkboxes, and a nutrition ring showing 1,850 kcal with protein, carbs and fat bars. Warm off-white background, sage green and tomato red accents, soft shadows, crisp readable sans-serif text, polished product design showcase.",
+      "image": "images/ui-graphic/vn-02236.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02237",
+      "title": "Iced Gingerbread Cookies Flat Lay",
+      "category": "Food & Drink",
+      "type": "image",
+      "engine": "Seedream 5.5",
+      "keywords": [],
+      "prompt": "Overhead photograph of freshly baked gingerbread cookies on a sheet of baking paper: stars, mittens, snowflakes and little houses decorated with crisp white royal icing lines and tiny silver sugar pearls. A piping bag, a small bowl of icing, cinnamon sticks, star anise and a sprig of pine around the edges, a light dusting of flour on a dark slate surface. Soft window light from the left, warm cosy holiday mood, sharp texture on the icing, editorial baking-magazine styling.",
+      "image": "images/food-drink/vn-02237.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02238",
+      "title": "Winter Solstice Night Market Risograph Poster",
+      "category": "Poster Design",
+      "type": "image",
+      "engine": "GPT Image 2.6 Flare",
+      "keywords": [],
+      "prompt": "A two-colour risograph-style poster for a fictional event called \"Winter Solstice Night Market\". Fluorescent pink and deep blue inks overprinting on cream paper with slight misregistration and grainy halftone texture. Illustration: rows of small market stalls with string lights under a huge crescent moon, steam rising from food stalls, tiny silhouetted shoppers. Big chunky hand-drawn title \"WINTER SOLSTICE NIGHT MARKET\", smaller lines \"Dec 21 - 6pm till late\", \"Riverside Square\" and \"Hot food - Crafts - Live music\". Small footer \"Poster made with ViNano\". Bold playful layout, all lettering clear and legible.",
+      "image": "images/poster-design/vn-02238.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02239",
+      "title": "ViNano Winter Line Icon Set",
+      "category": "UI & Graphic",
+      "type": "image",
+      "engine": "GPT Image 2.6 Flare",
+      "keywords": [],
+      "prompt": "An icon set presentation board titled \"ViNano Winter Icons\": a neat 4 by 3 grid of twelve matching line icons on rounded square tiles, each with a small label underneath - Snowflake, Mitten, Hot Cocoa, Sled, Pine Tree, Gift, Scarf, Snowman, Candle, Ice Skate, Cabin, Thermometer. Consistent 2px rounded strokes in dark navy with a single icy-blue accent fill, generous padding, light grey background, a thin header bar with the title and \"12 icons - 24px grid\". Clean UI design system style, pixel-crisp, perfectly aligned.",
+      "image": "images/ui-graphic/vn-02239.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02240",
+      "title": "Bubbling Kimchi Stew in a Stone Pot",
+      "category": "Food & Drink",
+      "type": "image",
+      "engine": "Nano Banana 2.1",
+      "keywords": [],
+      "prompt": "Close side-angle food photograph of a bubbling Korean kimchi stew in a black stone pot on a wooden table: red broth with tofu cubes, sliced pork, kimchi, spring onions and a few green chili rings, steam rising into the air. Around it small side dishes in white bowls - pickled radish, spinach with sesame, a bowl of white rice and a pair of metal chopsticks on a rest. Warm restaurant lighting from behind making the steam glow, rich saturated colours, shallow depth of field, appetising and realistic.",
+      "image": "images/food-drink/vn-02240.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02241",
+      "title": "ViNano Tea Winter Collection Tins",
+      "category": "Product & Brand",
+      "type": "image",
+      "engine": "MiniMax H3 Image",
+      "keywords": [],
+      "prompt": "Product packaging photograph of three cylindrical metal tea tins for a fictional brand \"ViNano Tea\" winter collection, standing on a pale stone plinth. Each tin has a different matte colour and an illustrated label: midnight blue \"Spiced Chai\" with cinnamon and star anise drawings, forest green \"Pine & Mint\" with pine needles, burgundy \"Cocoa Rooibos\" with cocoa pods. Gold foil lettering, small text \"Loose leaf - 100 g\". Loose tea leaves and a ceramic cup of tea beside them, soft beige backdrop, gentle studio light with a long soft shadow, premium minimalist branding.",
+      "image": "images/product-brand/vn-02241.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02242",
+      "title": "Paper-Cut Fox Under the Northern Lights",
+      "category": "Illustration & 3D",
+      "type": "image",
+      "engine": "Grok Imagine Image",
+      "keywords": [],
+      "prompt": "A layered paper-cut illustration of a red fox sitting on a snowy hill under green and violet northern lights. Six or seven stacked layers of cut paper create depth: dark blue mountains in the back, white snowy hills with pine trees in the middle, the fox in the front looking up at the sky, tiny stars punched through the top layer. Soft shadows between each paper layer, visible paper fibre texture, gentle backlight glowing through the sky layer, calm magical winter mood, handcrafted look.",
+      "image": "images/illustration-3d/vn-02242.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02243",
+      "title": "Rainy Alley Long-Exposure Night Street",
+      "category": "Photography",
+      "type": "image",
+      "engine": "Seedream 5.5",
+      "keywords": [],
+      "prompt": "Long-exposure street photograph of a narrow rainy alley at night: wet cobblestones reflecting warm orange and teal shop signs with simple unreadable shapes, a cyclist seen from behind riding away and blurred into light trails, steam drifting from a vent, a lone umbrella leaning on a doorway. Shot at eye level with a 35mm lens, deep shadows, glowing reflections in puddles, fine film grain, moody cinematic colour grade, sharp static architecture against motion blur.",
+      "image": "images/photography/vn-02243.webp",
+      "added": "2026-12-01",
+      "origin": "daily"
+    },
+    {
+      "id": "vn-02244",
+      "title": "Tilt-Shift Red Tram Through a Snowy Toy Town",
+      "category": "Video",
+      "type": "video",
+      "engine": "Seedance 2.0 Mini",
+      "keywords": [],
+      "prompt": "Tilt-shift miniature look: a small red tram glides along its track through a snowy toy-like town at dusk, windows glowing warm, tiny street lamps switching on one by one. The camera tracks sideways alongside the tram at the same speed, shallow depth of field keeping the tram sharp while the foreground snow and background houses blur. Light snowfall, cosy festive mood, smooth steady motion.",
+      "image": "images/video/vn-02244.webp",
+      "added": "2026-12-01",
+      "origin": "daily",
+      "video": "videos/vn-02244.mp4",
+      "duration": 5.1
+    },
+    {
+      "id": "vn-02245",
+      "title": "Drone Rise Over a Frozen Lake Skater at Sunrise",
+      "category": "Video",
+      "type": "video",
+      "engine": "Veo 3.1 Lite",
+      "keywords": [],
+      "prompt": "Drone shot rising slowly over a frozen lake at sunrise. Far below, a single ice skater in a dark coat, too small to see any face, carves long looping curves that leave white lines on the dark ice. The camera climbs and tilts down to reveal snowy pine forest around the lake and pink-gold light spreading across the sky. Crisp cold air, faint scrape of skates and soft wind, cinematic, photorealistic.",
+      "image": "images/video/vn-02245.webp",
+      "added": "2026-12-01",
+      "origin": "daily",
+      "video": "videos/vn-02245.mp4",
+      "duration": 7.9
     }
   ]
 }

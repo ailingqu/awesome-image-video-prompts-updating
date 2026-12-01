@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 1781,
+    "count": 1821,
     "by_category": {
-      "Photography": 612,
-      "Illustration & 3D": 454,
+      "Photography": 624,
+      "Illustration & 3D": 463,
       "Product & Brand": 225,
       "Food & Drink": 157,
-      "Poster Design": 164,
+      "Poster Design": 170,
       "UI & Graphic": 52,
-      "Video": 117
+      "Video": 130
     },
-    "updated": "2026-11-29"
+    "updated": "2026-12-01"
   },
   "examples": [
     {
@@ -25634,6 +25634,646 @@
       "added": "2026-11-29",
       "tweet_url": "https://x.com/CliffWade/status/2126723659049922562",
       "image": "examples/photography/x-01795.webp"
+    },
+    {
+      "id": "x-01796",
+      "category": "Illustration & 3D",
+      "title": "Silver-Haired Winter Anime Heroine with Reindeer",
+      "model": "GPT Image 2",
+      "prompt": "A breathtaking anime fantasy portrait of a beautiful young woman with long, flowing silver-white hair and mesmerizing icy blue eyes, wearing an oversized luxurious white Arctic fur hood and an elegant white winter outfit with intricate silver details. She gazes directly into the camera with a subtle, confident smile. Snow-covered fantasy landscape, two adorable spotted reindeer with magnificent antlers beside her, medieval winter expedition equipment, vintage lanterns and mysterious objects scattered across the snow. Cinematic overhead close-up composition, soft winter sunlight, sparkling snow particles, ultra-detailed fluffy fur textures, delicate facial features, stunning anime illustration, realistic lighting, intricate details, dreamy icy atmosphere, masterpiece, 8K quality, vertical 9:16.",
+      "author": {
+        "name": "WeWant Mars",
+        "handle": "Madhuribhai",
+        "profile_url": "https://x.com/Madhuribhai"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Madhuribhai/status/2127014701209129087",
+      "image": "examples/illustration-3d/x-01796.webp"
+    },
+    {
+      "id": "x-01797",
+      "category": "Poster Design",
+      "title": "Typographic Travel Poster with Scenery Inside the Letters",
+      "model": "GPT Image 2.6",
+      "prompt": "TYPOGRAPHIC TRAVEL POSTER | UNIVERSAL EDITION\n\nCreate a stunning, ultra-realistic travel photography poster celebrating [CITY / COUNTRY / DESTINATION NAME], featuring an artistic oversized typography composition filled with the destination's most iconic scenery.\n\nDESTINATION & TYPOGRAPHY\n\nDisplay the destination name in huge, bold, condensed uppercase letters, occupying most of the upper portion of the poster. Use clean, extra-tall sans-serif typography with tight spacing.\n\nFill the letters with a continuous, breathtaking photograph of the destination, making the landscape appear naturally inside the typography. Ensure the destination name is perfectly spelled and clearly readable.\n\nSCENERY & PHOTOGRAPHY\n\nFeature authentic, recognizable scenery associated with the destination, such as mountains, forests, beaches, lakes, plantations, traditional villages, iconic buildings, or city landmarks.\n\nChoose one beautiful, cohesive photographic scene that captures the destination's identity. Use cinematic lighting, golden-hour sunlight, rich natural colours, realistic textures, and professional landscape photography.\n\nPOSTER DESIGN\n\nPlace the main composition inside a clean, elegant cream-coloured rectangular frame. Extend a softly blurred version of the photograph into the background outside the frame.\n\nAdd a subtle misty fade along the bottom edge, blending the scenery naturally into the border. Optionally include a few small flying birds in the sky for added atmosphere.\n\nVISUAL STYLE\n\nPremium travel editorial photography, oversized photographic typography, cinematic landscapes, minimalist vintage-inspired poster design, natural colour grading, exceptional detail, and realistic photographic quality.\n\nAvoid unnecessary text, logos, watermarks, excessive decorations, or artificial-looking elements.\n\nOUTPUT\n\n- Vertical 4:5 aspect ratio.\n- High-resolution professional poster.\n- Large, perfectly readable destination typography.\n- Continuous scenery inside the letters.\n- Elegant cream border with subtle background blur.\n- Photorealistic and visually balanced composition.\n\nFINAL RESULT: A premium travel poster where the destination's name becomes a giant photographic window showcasing its most beautiful scenery, creating a memorable and sophisticated travel campaign aesthetic.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2127347338096378074",
+      "image": "examples/poster-design/x-01797.webp"
+    },
+    {
+      "id": "x-01798",
+      "category": "Illustration & 3D",
+      "title": "3D Cultural Travel Collage of a Country",
+      "model": "GPT Image 2.6",
+      "prompt": "Create an extraordinary, vibrant 3D cultural travel collage celebrating [COUNTRY NAME], featuring its most recognisable landmarks, cultural symbols, traditional clothing, local cuisine and iconic transportation.\n\n1. MAIN COMPOSITION\n\nCreate a playful, floating arrangement of beautifully rendered 3D objects against a clean, solid pastel background.\n\nArrange the elements at different sizes and positions, allowing each object to stand independently while creating a visually balanced composition.\n\nAvoid a rigid grid. Make the objects feel like a collection of little treasures from the country.\n\n2. ICONIC LANDMARKS\n\nFeature the country’s most recognisable architectural and natural landmarks.\n\nFor example:\n\n[LANDMARK 1]\n[LANDMARK 2]\n[LANDMARK 3]\n\nPreserve their authentic shapes and distinctive architectural details.\n\n3. CULTURAL ELEMENTS\n\nInclude a beautiful selection of recognisable cultural objects:\n\nTraditional clothing or cultural attire.\nIconic local transportation.\nTraditional food and signature dishes.\nCultural decorations and symbols.\nTraditional architecture and crafts.\nFlowers, plants or natural elements associated with the country.\n\n4. 3D ARTISTIC STYLE\n\nPremium stylised 3D illustration, smooth sculptural surfaces, rounded forms, soft dimensional shading, vibrant colours, glossy yet elegant materials and beautifully detailed miniature objects.\n\nGive every object a charming collectible-toy appearance without making the cultural details inaccurate.\n\n5. COLOUR PALETTE\n\nUse a destination-inspired pastel background with contrasting vibrant colours.\n\nCreate a unique colour identity for every country.\n\n6. IMPORTANT — LABEL EVERY OBJECT\n\nInclude the country name prominently in large, beautiful typography:\n\n[COUNTRY NAME]\n\nAdd small, elegant, clearly readable labels beside individual objects.\n\nEach label must contain the correct name of the illustrated element.\n\nFor example:\n\nMount Fuji\nShinkansen\nKimono\nSakura\nSushi\nJapanese Lantern\n\nUse neat editorial typography, with dark lettering that contrasts against the background.\n\nDo not invent names or use random text. Ensure correct spelling.\n\n7. FINAL PRESENTATION\n\nSquare 1:1 composition, premium 3D travel editorial artwork, colourful floating cultural collage, playful visual storytelling, polished artistic finish.\n\nNo photographic backgrounds, no unnecessary borders, no clutter no watermarks",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2127268389433585909",
+      "image": "examples/illustration-3d/x-01798.webp"
+    },
+    {
+      "id": "x-01799",
+      "category": "Poster Design",
+      "title": "Charcoal and Vermilion City Travel Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a collectible charcoal-and-vermilion travel poster of [City]. Vertical 4:5 on pure-white paper.\n\nMake an authentic everyday street the main subject, with [Landmark] appearing as a quiet discovery in the distance. If no landmark is specified, choose one recognizable local landmark.\n\nSelect a plausible real viewpoint where the landmark can naturally be glimpsed between buildings, above rooftops or beyond a street bend. Preserve believable geography, architectural proportions and local street character. Let only part of the landmark appear if that feels more natural; keep it small but recognizable.\n\nUse an asymmetric human-height oblique view. Boldly crop one nearby everyday element—a café awning, tree trunk, shopfront or parked bicycle—along a foreground edge. Let paving, building corners and directional shadows lead the eye into the neighborhood.\n\nInclude a few contemporary people engaged in ordinary local activities, with varied poses, spacing and scale. Keep the street lively without crowding it.\n\nBuild depth with broad charcoal-black masses, soft rubbed grays, selective energetic pencil hatching and crisp erased highlights. Concentrate detail near the foreground and let distant architecture soften.\n\nUse one restrained vermilion accent on a naturally occurring nearby element, such as an umbrella, awning or vehicle. Keep the rest monochrome. Balance rich shadows with luminous white breathing room.\n\nThe image should feel like a memorable walk through the city, with the landmark discovered gradually within the scene.\n\nPlace “[City]” in small uppercase SUIT-style sans-serif at the upper left, Regular or Medium, with restrained tracking and ample clear space.\n\nKeep signs and inscriptions blank. No other lettering, logos, borders, signatures or watermarks. No yellowed paper, landmark collages, models, dioramas or surreal elements.",
+      "author": {
+        "name": "Ziha",
+        "handle": "Ziha_ai",
+        "profile_url": "https://x.com/Ziha_ai"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Ziha_ai/status/2127241926969872799",
+      "image": "examples/poster-design/x-01799.webp"
+    },
+    {
+      "id": "x-01800",
+      "category": "Poster Design",
+      "title": "Hand-Drawn Travel Destination Sticker Collage",
+      "model": "GPT Image 2.6",
+      "prompt": "HAND-DRAWN TRAVEL DESTINATION COLLAGE | UNIVERSAL EDITION\n\nCreate a charming, richly detailed, hand-illustrated travel poster celebrating [CITY / DESTINATION NAME], transforming its iconic landmarks, architecture, local cuisine, cultural symbols, transportation, wildlife, and natural scenery into a vibrant collection of playful illustrated elements.\n\n1. DESTINATION IDENTITY\n\nFeature recognizable visual elements that genuinely represent [CITY / DESTINATION NAME]. Include a carefully selected combination of:\n\n- Famous landmarks, monuments, and architectural icons.\n- Traditional buildings, streets, bridges, and historical structures.\n- Local food, signature dishes, and regional specialties.\n- Cultural objects, musical instruments, festivals, and traditions.\n- Local transportation, vehicles, and distinctive street scenes.\n- Native wildlife, flowers, plants, and natural landscapes.\n\nEvery illustrated element should have a meaningful connection to the selected destination. Avoid generic or unrelated objects.\n\n2. ILLUSTRATION STYLE\n\nUse a beautiful hand-drawn watercolor and colored-pencil illustration aesthetic, combined with expressive ink outlines and subtle marker textures.\n\nThe artwork should feature:\n\n- Bold, slightly imperfect black hand-inked outlines.\n- Rich watercolor washes with visible pigment variation.\n- Colored-pencil shading and delicate cross-hatching.\n- Playful, slightly exaggerated illustrated proportions.\n- Organic hand-painted details and charming imperfections.\n- Subtle paper grain and traditional sketchbook texture.\n\nThe result should resemble a professionally illustrated vintage travel souvenir sticker collection, with a contemporary editorial illustration finish.\n\n3. COMPOSITION & LAYOUT\n\nArrange multiple individual illustrations into a cohesive, visually balanced vertical composition.\n\nPlace a prominent flowing ribbon banner near the center featuring the destination name:\n\n[CITY / DESTINATION NAME]\n\nUse large, playful, hand-lettered uppercase typography in white, positioned prominently on a rich red or destination-inspired colored banner.\n\nSurround the banner with independently illustrated landmarks, food, cultural objects, transportation, and natural elements. Allow some illustrations to overlap slightly while maintaining clear separation and visual readability.\n\nCreate a lively composition with varied illustration sizes, natural spacing, and carefully distributed visual weight. Every object should remain recognizable and fully visible.\n\n4. COLOR PALETTE\n\nUse a cheerful, saturated yet harmonious palette featuring warm reds, golden yellows, turquoise blues, leafy greens, coral oranges, and soft pastel accents.\n\nMaintain the appearance of real watercolor pigments with subtle tonal variations, textured fills, and natural color transitions.\n\n5. BACKGROUND & FINISH\n\nUse a clean, bright white or slightly warm off-white background without unnecessary scenery.\n\nAdd small decorative accents such as hand-drawn sparkles, tiny stars, decorative flourishes, and minimal environmental details to fill empty spaces without overcrowding the composition.\n\nMaintain a consistent illustration style across every element.\n\n6. QUALITY & OUTPUT\n\nHigh-resolution, beautifully detailed, polished hand-illustrated travel artwork. Strong visual hierarchy, clean composition, expressive outlines, authentic watercolor texture, balanced spacing, and professional souvenir-poster presentation.\n\nAspect Ratio: 3:4 vertical.\n\nIMPORTANT: Prioritize destination-specific accuracy. Select recognizable landmarks, authentic local food, genuine cultural references, and geographically appropriate wildlife or scenery. Do not randomly mix symbols from different destinations. No photorealism, no 3D rendering, no photographic backgrounds, no watermarks, no additional text, and no unnecessary labels. The only prominent text should be the destination name on the central ribbon.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2127293164205821998",
+      "image": "examples/poster-design/x-01800.webp"
+    },
+    {
+      "id": "x-01801",
+      "category": "Poster Design",
+      "title": "Minimalist Vintage Postage Stamp Art Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "MINIMALIST VINTAGE POSTAGE STAMP ART POSTER | UNIVERSAL EDITION\n\nCreate an elegant, artistic vintage postage-stamp-inspired poster featuring [SUBJECT / ANIMAL / FLOWER / LANDSCAPE / CITY / THEME], combining Japanese-inspired editorial design, nostalgic print aesthetics, refined typography, and contemporary graphic design.\n\n1. POSTER & COMPOSITION\n\nDesign a large vertical postage stamp with distinctive scalloped perforated edges, placed against a rich solid-colour background. Use a warm ivory, slightly aged paper texture for the stamp, with subtle grain, natural imperfections, and an authentic vintage print appearance.\n\n2. CENTRAL ARTWORK\n\nFeature a beautifully detailed illustration or artistic photograph of [MAIN SUBJECT] inside the stamp. Use a carefully selected composition, expressive details, harmonious colours, and a distinctive artistic style that reflects the subject's identity.\n\nThe artwork should be the main visual attraction, occupying either a large central rectangular frame or a narrow vertical panel. Maintain strong visual balance and generous negative space.\n\n3. EDITORIAL TYPOGRAPHY\n\nSurround the central artwork with carefully arranged editorial typography, including:\n\n- A creative title or subject name.\n- Small descriptive phrases and poetic captions.\n- Vintage postage denomination and decorative postal markings.\n- Fine uppercase lettering with generous letter spacing.\n- Elegant serif typography with occasional italic text.\n\nUse subtle decorative lines, circular postal seals, botanical symbols, tiny illustrations, and minimal graphic elements.\n\n4. COLOUR & ART DIRECTION\n\nChoose a sophisticated colour palette inspired by the subject. Combine warm ivory paper with a contrasting background colour and complementary artwork tones.\n\nMaintain a refined Japanese editorial aesthetic, vintage botanical illustration influences, understated luxury, and contemporary Swiss-inspired graphic design.\n\n5. DESIGN DETAILS\n\nInclude delicate borders, perforated stamp edges, subtle ink imperfections, balanced margins, and authentic printmaking textures. Every text element should feel intentionally positioned rather than randomly scattered.\n\n6. FINAL QUALITY\n\nCreate a premium collectible art poster with exceptional composition, intricate artwork, sophisticated typography, and professional graphic-design craftsmanship.\n\nOverall aesthetic: Vintage postage stamp meets Japanese editorial art, minimalist graphic design, nostalgic printmaking, and contemporary visual storytelling.\n\nFormat: Vertical portrait composition, high resolution, print-ready appearance, clean typography, balanced negative space, no watermark.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2127427574695624786",
+      "image": "examples/poster-design/x-01801.webp"
+    },
+    {
+      "id": "x-01802",
+      "category": "Poster Design",
+      "title": "Vintage Cityscape Illustration Travel Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "VINTAGE CITYSCAPE ILLUSTRATION | UNIVERSAL TRAVEL POSTER\n\nCreate a distinctive, handcrafted vintage travel poster celebrating [CITY / DESTINATION NAME], transforming its most recognizable landmarks, architecture, streets, and local transportation into an artistic graphic illustration.\n\nCITY IDENTITY & LANDMARKS\n\nFeature a carefully composed collection of iconic buildings, monuments, bridges, towers, historic architecture, and recognizable city landmarks associated with [CITY NAME]. Select structures that genuinely represent the destination and make the illustration instantly recognizable.\n\nArrange the landmarks as an imaginative architectural collage, with overlapping buildings, varied heights, interesting silhouettes, and slightly exaggerated proportions. Preserve their defining architectural characteristics while simplifying them into bold graphic shapes.\n\nILLUSTRATION STYLE\n\nUse a distinctive hand-drawn, screen-printed vintage poster aesthetic inspired by mid-century European travel illustrations.\n\n- Predominantly black architectural outlines and intricate hand-drawn details.\n- Repetitive geometric patterns, windows, brickwork, roof textures, arches, and decorative linework.\n- Slightly irregular shapes and imperfect ink strokes to create an authentic handmade appearance.\n- Flat graphic compositions with minimal shading.\n- Strong contrast between black illustrations and a warm ivory or pale cream background.\n- Sophisticated, playful, nostalgic visual character.\n\nCITY TYPOGRAPHY\n\nDisplay the destination name prominently across the middle of the composition.\n\nUse large, bold, hand-lettered uppercase typography with distinctive vintage poster lettering. Integrate the lettering naturally into the architectural composition, allowing buildings and illustrations to interact with the text.\n\nThe city name must be spelled correctly, clearly readable, and visually dominant.\n\nLOCAL TRANSPORTATION & FOREGROUND\n\nInclude one recognizable form of transportation associated with the destination, positioned prominently across the lower portion of the artwork.\n\nExamples include a vintage tram, bicycle, underground train, iconic bus, taxi, ferry, gondola, or local railway.\n\nIllustrate it using clean geometric shapes, bold outlines, minimal colors, and a simplified retro graphic appearance.\n\nCOMPOSITION & LAYOUT\n\n- Vertical portrait travel poster.\n- A carefully balanced architectural collage occupying the upper and middle sections.\n- Large destination typography integrated into the composition.\n- Local transportation featured in the foreground.\n- Thin white or ivory poster border.\n- Solid, vibrant turquoise, teal, or destination-inspired colored background surrounding the central cream-colored artwork.\n- Clean visual hierarchy with a cohesive arrangement and intentional negative space.\n\nCOLOUR PALETTE\n\nUse a restrained vintage print palette: predominantly black, warm ivory, muted cream, and one or two carefully selected accent colours inspired by the destination.\n\nAvoid gradients, photorealistic textures, excessive colours, and glossy digital effects.\n\nFINAL OUTPUT\n\nThe result should resemble an authentic collectible illustrated travel poster designed by a skilled mid-century graphic artist.\n\nThe illustration should feel artistic, architectural, locally recognizable, intricate, and timeless.\n\nIMPORTANT: Adapt the landmarks, architecture, transportation, and accent colours to the actual destination rather than reusing generic buildings or unrelated cultural symbols.\n\nNo watermarks, no signatures, no additional captions, no slogans, no random lettering, and no decorative text beyond the correctly spelled destination name. Generate for shanghai",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2126986743920373807",
+      "image": "examples/poster-design/x-01802.webp"
+    },
+    {
+      "id": "x-01803",
+      "category": "Photography",
+      "title": "Surreal Studio Photo: Thread Spool Weaving a Whale",
+      "model": "GPT Image",
+      "prompt": "Create a square premium surreal studio photograph where ONE [SOURCE OBJECT] visibly supplies [MATERIAL] that forms ONE [UNEXPECTED SUBJECT]. Example: a wooden spool feeds a continuous cobalt-blue thread into an airborne humpback whale made from wrapped textile fibers. Keep the strand connected, anatomy coherent and all fins, tail and spool inside frame. Ivory surface, soft side light, tactile detail and delicate shadows. No people, real brands or headline. Small Ksa8Turky bottom right. Intentional impossible AI artwork.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/ksa8Turky/status/2127553265789554730",
+      "image": "examples/photography/x-01803.webp"
+    },
+    {
+      "id": "x-01804",
+      "category": "Illustration & 3D",
+      "title": "Chain Warden and the Basalt Giant at the Broken Bridge",
+      "model": "Midjourney",
+      "prompt": "an original adult chain warden aged 30, broad-shouldered woman with a weathered freckled face and a rough black braid, torn indigo travelling coat over practical leather armour, copper chain with one large hooked end and sturdy dark boots, two old stone bridge piers above a deep city ravine and one colossal horned basalt giant, the warden stands on the near bridge pier with the copper chain coiled at her boots, the central bridge span missing across the ravine, far below the colossal basalt giant raises a horned head between the remaining arches, wide establishing view with a clearly visible gap and the complete small human figure, mature European dark-fantasy comic art, heavy irregular brush-ink contours, crosshatched stone and battered clothing, deep cobalt, oxidised copper and muted brick-red palette, dramatic oblique dusk light and large areas of shadow, full adult figure with believable weight and readable separated limbs, single cinematic vertical illustration, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/tisch_eins/status/2127477783869722633",
+      "image": "examples/illustration-3d/x-01804.webp"
+    },
+    {
+      "id": "x-01805",
+      "category": "Illustration & 3D",
+      "title": "Chain Warden Resting on the Repaired Bridge",
+      "model": "Midjourney",
+      "prompt": "an original adult chain warden aged 30, broad-shouldered woman with a weathered freckled face and a rough black braid, torn indigo travelling coat over practical leather armour, copper chain with one large hooked end and sturdy dark boots, two old stone bridge piers above a deep city ravine and one colossal horned basalt giant, the bridge slab now rests between the two piers, the copper chain taut along its edge and the giant's enormous hand supporting it from below, the warden sits on the near parapet with her boots hanging over the stone and watches the giant's steady eye, empty repaired crossing stretching behind her in the last dusk light, mature European dark-fantasy comic art, heavy irregular brush-ink contours, crosshatched stone and battered clothing, deep cobalt, oxidised copper and muted brick-red palette, dramatic oblique dusk light and large areas of shadow, full adult figure with believable weight and readable separated limbs, single cinematic vertical illustration, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/tisch_eins/status/2127477783869722633",
+      "image": "examples/illustration-3d/x-01805.webp"
+    },
+    {
+      "id": "x-01806",
+      "category": "Illustration & 3D",
+      "title": "Grim Dark Starved Crusader Concept",
+      "model": "Midjourney",
+      "prompt": "grim dark fantasy character concept, starved crusader, elongated steel helmet with no eye holes, threadbare white surcoat over black armor, empty reliquary cage replacing the ribcage, straight sword and narrow shield, full body, stark silhouette --chaos 10 --ar 3:4 --profile 17e33w9 --v 8.1",
+      "author": {
+        "name": "DrSadek",
+        "handle": "DrSadek_",
+        "profile_url": "https://x.com/DrSadek_"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/DrSadek_/status/2127437648348524623",
+      "image": "examples/illustration-3d/x-01806.webp"
+    },
+    {
+      "id": "x-01807",
+      "category": "Illustration & 3D",
+      "title": "Lady Kureha Painterly Samurai Duelist Concept",
+      "model": "Midjourney",
+      "prompt": "Lady Kureha, the Midnight Chime, high-fashion samurai duelist. Extremely tall adult woman in early 20s, 10 heads tall, mature sharp jaw, piercing deadpan gaze. Jet-black hair in architectural looped topknot, pointed ears with red tassel earrings. Plunging dark-navy halter top with gold bell charms, exposed athletic midriff, draped off-shoulder oversized navy sleeves with white lining. High-slit asymmetrical wrap skirt, bare right leg, crimson sash, black heeled geta sandals. Holds a long curved katana in black scabbard. Imposing contrapposto fashion pose, three-quarter view, full body. Palette: midnight navy, bone white, crimson red; polished gold accents. Stylized 2D painterly character concept, digital illustration, flat color blocks, artistic thin rough lines, rough random brush work on the edges, graphic fashion silhouette, elongated believable anatomy, angular facial planes, broad opaque brushwork, faceted values, crisp shapes, tactile materials, floor shadow, clean-white background negative: photorealism, glossy CGI, anime, cute, teenager, petite, text, logo, extra limbs, cropped feet",
+      "author": {
+        "name": "PIXEL",
+        "handle": "itsPixieVerse",
+        "profile_url": "https://x.com/itsPixieVerse"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/itsPixieVerse/status/2127362256765686116",
+      "image": "examples/illustration-3d/x-01807.webp"
+    },
+    {
+      "id": "x-01808",
+      "category": "Illustration & 3D",
+      "title": "Thanksgiving Feast from Another World",
+      "model": "GPT Image 2",
+      "prompt": "Create a stunning, imaginative, high-end cinematic digital illustration for the theme “A Thanksgiving Feast from Another World.”\n\nShow a magical Thanksgiving feast taking place on a floating island in outer space. At the center is a long, beautifully arranged banquet table glowing with warm golden light. The table is filled with extraordinary otherworldly Thanksgiving food: glowing roast centerpiece, crystal pumpkin pies, floating bowls of luminous soup, bioluminescent fruits, cosmic vegetables, shimmering bread, and strange colorful alien harvest dishes.\n\nAround the table are a variety of charming fantasy and alien creatures from different worlds, each with unique appearances, shapes, colors, and personalities. They are joyful, welcoming, and gathered together like a Thanksgiving family. Some are tall and elegant, some are tiny and adorable, some are soft glowing creatures, some are feathered or floating, but all should feel original, beautiful, and heartwarming.\n\nAt one end of the table, include a small emotional storytelling moment: a tiny lost glowing cosmic creature has just arrived, and one of the seated alien beings is kindly making room by offering an extra seat. This should create a warm feeling of welcome, gratitude, and belonging.\n\nThe environment should be breathtaking and fantastical:\n- a floating island or floating stone platform suspended in space\n- giant glowing mushrooms or alien plants\n- hanging lanterns made of crystal or starlight\n- nebula clouds, distant planets, stars, and galaxies in the background\n- a dreamy sky full of cosmic color\n- soft magical particles in the air\n- subtle floating candles or glowing decorations\n\nLighting should be cinematic and beautiful:\n- warm golden feast-table lighting\n- cool cosmic blues, violets, and pink nebula glow in the background\n- soft rim light around characters\n- rich atmospheric depth\n- visually balanced, premium quality\n\nStyle:\n- ultra-detailed\n- cinematic\n- whimsical\n- emotionally warm\n- imaginative fantasy sci-fi\n- polished contest-winning artwork\n- premium digital illustration / animated-movie concept art quality\n- highly detailed textures\n- rich composition\n- beautiful color harmony\n- no horror\n- no dark scary mood\n\nComposition:\n- wide cinematic composition\n- the feast table is the main focal point\n- clear storytelling with many delightful details\n- strong foreground, midground, and background depth\n- visually rich but clean and readable\n\nImportant:\nThe image must strongly communicate Thanksgiving, sharing, togetherness, gratitude, and a feast from another world.\nNo text, no logos, no watermark, no frame, no caption inside the image.",
+      "author": {
+        "name": "CrownDEX",
+        "handle": "_CrownDEX",
+        "profile_url": "https://x.com/_CrownDEX"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/_CrownDEX/status/2127431917574476104",
+      "image": "examples/illustration-3d/x-01808.webp"
+    },
+    {
+      "id": "x-01809",
+      "category": "Poster Design",
+      "title": "Photoreal Theatrical Movie Poster Template",
+      "model": "GPT Image 2.6",
+      "prompt": "Photoreal theatrical movie poster, portrait, edge to edge. [CAMERA ANGLE] wide shot, large-format cinema look. A colossal [MAIN CREATURE OR SUBJECT], [SIZE], [TEXTURE AND COLOUR], [EXPRESSION], placed [POSITION AND POSE]. Lower centre, a tiny [HERO CHARACTER] seen from behind: [HAIR], [OUTFIT], [POSTURE]. Setting: [LOCATION], [FOREGROUND DETAILS], [BACKGROUND DETAILS]. [LIGHT SOURCE AND TIME OF DAY], [COLOUR PALETTE], subtle 35mm grain. No cartoon or plastic CGI.\n\nExact text, correctly spelled, nothing extra:\n\nTop, small spaced caps: \"[STUDIO NAME]\" then tiny \"PRESENTS\".\nFive cast columns: \"[ACTOR 1]\", \"[ACTOR 2]\", \"[ACTOR 3]\", \"[ACTOR 4]\", \"[ACTOR 5]\", first name above surname.\n\nHuge condensed ivory title upper left: \"[MOVIE TITLE]\", stacked, light distressed ink. Below: \"A FILM BY\" / \"[DIRECTOR]\".\nSmall gold laurel in open space: \"OFFICIAL SELECTION [MADE-UP FESTIVAL NAME]\".\n\nBottom billing block, three tiny condensed centred lines:\n\"[STUDIO NAME] PRESENTS A [DIRECTOR] FILM '[MOVIE TITLE]'\"\n\"A [PRODUCTION COMPANY] PRODUCTION IN ASSOCIATION WITH [PARTNER COMPANY] MUSIC BY [COMPOSER] EDITED BY [EDITOR]\"\n\"DIRECTOR OF PHOTOGRAPHY [CINEMATOGRAPHER] EXECUTIVE PRODUCER [EXEC PRODUCER] PRODUCED BY [PRODUCER] WRITTEN BY [WRITER] DIRECTED BY [DIRECTOR]\"\nThen gold spaced \"IN CINEMAS NATIONWIDE\", then large ivory \"[RELEASE LINE]\".",
+      "author": {
+        "name": "Jo Aiba",
+        "handle": "aibabbler",
+        "profile_url": "https://x.com/aibabbler"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/aibabbler/status/2126976729885430017",
+      "image": "examples/poster-design/x-01809.webp"
+    },
+    {
+      "id": "x-01810",
+      "category": "Photography",
+      "title": "Layered Gold Necklaces Mirror Beauty Shot",
+      "model": "GPT Image 2",
+      "prompt": "Create an extraordinarily photorealistic cinematic jewelry and beauty portrait of a beautiful adult woman in her mid-twenties, captured through a mirror inside a softly illuminated contemporary bathroom. The atmosphere evokes understated femininity, intimate elegance, minimalist luxury, and the effortless sophistication of contemporary jewelry editorials. The image must resemble an authentic candid photograph, never CGI, illustration, or digital artwork.\n\nWoman and Physical Features: A graceful woman with luminous warm ivory-peach skin, naturally elegant shoulders, delicately defined collarbones, and a slender neck. Her face remains outside the frame, creating an anonymous, mysterious editorial aesthetic. Preserve realistic skin pores, subtle natural imperfections, delicate peach undertones, and authentic anatomical proportions.\n\nJewelry and Accessories: Three exquisite layered gold necklaces rest naturally against her skin. The shortest necklace features a smooth, polished gold herringbone chain that follows the curvature of her neck. A slightly longer rectangular-link gold chain adds delicate geometric contrast. The longest necklace features an exceptionally fine gold chain with a miniature rectangular padlock pendant, displaying realistic metallic reflections, subtle engraved detailing, and a rounded gold clasp.\n\nPose and Composition: Capture an intimate close-up mirror portrait focusing on her neck, collarbones, bare shoulders, and upper décolletage, with a discreet strapless garment below the frame. Her shoulders are relaxed and naturally angled. A partially visible smartphone creates a softly blurred vertical obstruction along the right side, enhancing the spontaneous mirror-selfie aesthetic.\n\nEnvironment: A minimalist contemporary bathroom featuring pale ivory rectangular wall tiles, muted gray architectural details, and a small black wall-mounted fixture. Keep the background understated and softly blurred.\n\nLighting and Photography: Warm diffused indoor lighting creates delicate golden highlights across her skin and jewelry. Muted champagne tones, soft olive-gray shadows, realistic metallic textures, subtle low-light grain, and nostalgic smartphone photography aesthetics. Vertical 9:16 composition. No text, logos, watermarks, interface elements, artificial skin smoothing, or exaggerated anatomy.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/punkhuri1/status/2127396944603742450",
+      "image": "examples/photography/x-01810.webp"
+    },
+    {
+      "id": "x-01811",
+      "category": "Photography",
+      "title": "Silver Saree on a Rooftop at Diwali Night",
+      "model": "GPT Image 2",
+      "prompt": "Create an extraordinarily photorealistic cinematic festive fashion portrait of a beautiful adult Indian woman in her mid-twenties, standing gracefully on a rooftop terrace overlooking a vibrant city during a magical Diwali night. The atmosphere evokes timeless Indian femininity, festive romance, understated glamour, and the intimate sophistication of contemporary ethnic fashion editorials. The image must resemble an authentic candid photograph, never CGI, illustration, or digital artwork.\n\nWoman and Physical Features: A graceful woman with luminous warm ivory-olive skin, delicately defined shoulder blades, elegant shoulders, a naturally slender waist, and realistic feminine proportions. Her face remains hidden as she gazes toward the distant fireworks, creating a mysterious, contemplative atmosphere. Preserve realistic skin texture and natural anatomical contours.\n\nHair: Her thick, glossy jet-black hair falls just below her shoulders in softly tousled natural layers. Delicate wind-swept strands rest across her upper back, creating an effortlessly romantic appearance.\n\nOutfit: She wears an exquisite shimmering silver-gray designer saree featuring intricate sequin embroidery, delicate metallic threadwork, and luxurious flowing fabric. The matching backless blouse features slender embellished shoulder straps and a narrow embroidered band across her back. The beautifully draped saree pallu cascades from her left shoulder, while elegant diagonal pleats wrap naturally around her waist and hips.\n\nPose and Composition: Captured directly from behind, she stands close to a cream-colored rooftop parapet, her head tilted slightly as she admires the fireworks. Her arms remain gently bent in front of her body, creating a relaxed, spontaneous silhouette.\n\nEnvironment: A peaceful rooftop terrace decorated with tiny glowing earthen diyas, overlooking distant illuminated buildings, scattered festive lights, and magnificent golden fireworks against a deep midnight sky.\n\nLighting and Photography: Soft direct camera flash illuminates her shimmering saree and graceful silhouette against the dark cityscape. Warm diya reflections, sparkling silver sequins, golden fireworks bokeh, subtle low-light grain, and realistic fabric textures. Shot with a 50mm portrait lens at f/1.8. Authentic festive fashion photography, cinematic contrast, vertical 9:16 composition. No text, logos, watermarks, interface elements, or excessive retouching.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/punkhuri1/status/2127465432072491267",
+      "image": "examples/photography/x-01811.webp"
+    },
+    {
+      "id": "x-01812",
+      "category": "Illustration & 3D",
+      "title": "Classical Oil Painting of a Woman in a Golden Silk Gown",
+      "model": "GPT Image 2",
+      "prompt": "Create a breathtaking, museum-quality classical oil painting of a graceful adult woman in her mid-twenties, portrayed from a rear three-quarter perspective against a dark, romantic botanical background. The atmosphere evokes timeless femininity, classical elegance, mysterious beauty, and the refined sophistication of nineteenth-century Academic and Pre-Raphaelite art. The artwork must resemble an authentic antique oil painting on finely textured canvas.\n\nWoman and Physical Features: A beautiful woman with luminous porcelain-ivory skin, delicately defined shoulder blades, an elegant slender neck, graceful arms, and naturally sculpted proportions. Her face is partially cropped, revealing only a refined side profile, delicate nose, softly closed rose-colored lips, and a gently lowered chin. Her expression conveys quiet contemplation and understated serenity.\n\nHair and Accessories: Her hair is elegantly gathered upward, leaving her neck and shoulders exposed. A magnificent polished gold cuff encircles her upper arm, featuring a smooth, broad metallic surface with delicate antique reflections.\n\nOutfit: She wears an exquisite classical Grecian-inspired gown featuring a dramatically open-back silhouette and luxurious golden-yellow silk fabric wrapped gracefully around her waist. Intricate overlapping folds create a sculptural draped effect. The lower garment consists of muted powder-blue satin decorated with delicate golden floral brocade, displaying beautifully rendered fabric textures and luminous highlights.\n\nPose and Composition: She stands with her back angled toward the viewer, her head turned gently to the right. One arm hangs naturally beside her body while the other bends gracefully behind her waist. The composition emphasizes her elegant shoulders, gold arm cuff, and intricately draped garments.\n\nEnvironment: A dark olive-brown botanical background adorned with delicate ivory-white blossoms, pale golden flower centers, and deep forest-green foliage.\n\nArtistic Style and Lighting: Classical Academic oil painting, delicate sfumato, masterful chiaroscuro, luminous skin tones, rich earthy shadows, subtle canvas grain, intricate silk textures, and softly blended brushwork. Warm directional illumination creates a harmonious contrast between porcelain skin, antique gold, and muted botanical colors. Romantic nineteenth-century fine-art aesthetic. Vertical 9:16 composition. No text, watermarks, borders, interface elements, or modern digital effects.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/punkhuri1/status/2127453269694042311",
+      "image": "examples/illustration-3d/x-01812.webp"
+    },
+    {
+      "id": "x-01813",
+      "category": "Photography",
+      "title": "Lace Gown in a Lake at Golden Sunset",
+      "model": "GPT Image 2",
+      "prompt": "Create an extraordinarily photorealistic cinematic fashion portrait of a beautiful adult woman in her mid-twenties, standing partially submerged in a tranquil lake during a breathtaking golden sunset. The atmosphere evokes ethereal femininity, romantic mystery, untamed elegance, and the timeless sophistication of luxury fine-art fashion editorials. The image must resemble an authentic professional photograph, never CGI, illustration, or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-mauve lips, and expressive almond-shaped dark brown eyes. Her makeup features softly defined brows, smoky bronze eyeshadow, delicate winged eyeliner, and muted rose lipstick. Her expression is serene, mysterious, and quietly captivating as she looks over her shoulder directly toward the camera. Preserve realistic skin texture and natural facial asymmetry.\n\nHair: Her extraordinarily long, thick chestnut-brown hair cascades toward her waist in magnificent, naturally tousled waves. A gentle breeze sweeps her slightly damp hair outward, with individual copper-gold strands illuminated by the setting sun. Tiny suspended water droplets sparkle around her flowing hair.\n\nOutfit: She wears an exquisite pale silver-ivory couture gown featuring delicate spaghetti straps, intricate floral lace appliqués, an elegant open-back design, and a softly structured bodice. Layered translucent chiffon flows over a fitted lining, creating delicate folds and ethereal movement. Sparkling crystal drop earrings complete her romantic appearance.\n\nPose and Composition: Captured from a rear three-quarter angle, she stands thigh-deep in the lake, her torso angled sideways while her face turns gracefully toward the camera. Her arms rest naturally beside her body, fingertips touching the water.\n\nEnvironment and Photography: A secluded lake surrounded by distant woodland silhouettes beneath a magnificent amber-orange sky. Dramatic golden-hour backlighting, luminous hair highlights, shimmering water reflections, delicate ripples, atmospheric haze, and creamy background bokeh. Shot with an 85mm portrait lens at f/1.8, subtle 35mm film grain, realistic fabric textures, cinematic chiaroscuro, and natural anatomy. Vertical 9:16 composition. No text, logos, watermarks, or excessive retouching.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/punkhuri1/status/2126887145159995835",
+      "image": "examples/photography/x-01813.webp"
+    },
+    {
+      "id": "x-01814",
+      "category": "Photography",
+      "title": "Winter Street-Style Portrait on a Snowy European Street",
+      "model": "GPT Image 2",
+      "prompt": "Create an extraordinarily photorealistic cinematic winter street-style portrait of a beautiful adult woman in her mid-twenties, standing gracefully beside an elegant stone building on a snow-covered European city street. The atmosphere evokes effortless femininity, cozy winter elegance, quiet confidence, and the timeless sophistication of luxury fashion editorials. The image must resemble an authentic professional photograph, never CGI, illustration, or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-peach skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped hazel-green eyes. Her makeup features softly defined brows, subtle brown eyeliner, naturally flushed cheeks, and muted rosy lipstick. Her expression is serene and quietly captivating as she gazes directly into the camera.\n\nHair: Her extraordinarily thick chestnut-brown hair cascades past her chest in magnificent, voluminous, naturally tousled waves. Delicate caramel highlights, a relaxed center part, and softly feathered face-framing layers create effortless winter glamour.\n\nOutfit and Accessories: She wears an oversized black leather bomber jacket layered over a chunky charcoal-gray knitted turtleneck sweater. A dark charcoal pleated wool mini skirt, semi-sheer black tights, and elegant knee-high black leather boots complete her sophisticated ensemble. A long cream-colored knitted scarf with fringed ends drapes loosely over one shoulder. A structured black leather shoulder bag and small silver hoop earrings add understated refinement.\n\nPose and Composition: She stands casually beside a textured limestone building, holding a white takeaway coffee cup with a black lid in one hand while the other rests inside her jacket pocket. Her legs cross slightly, creating a relaxed, naturally elegant silhouette.\n\nEnvironment and Photography: A picturesque winter city street featuring historic stone architecture, wrought-iron railings, delicate snow-covered ledges, and softly blurred buildings. Warm winter sunlight illuminates her flowing hair against cool snowy surroundings. Realistic leather textures, intricate knit details, subtle film grain, creamy background bokeh, and natural skin texture. Shot with an 85mm portrait lens at f/1.8. Luxury winter streetwear editorial, vertical 9:16 composition. No text, logos, watermarks, or excessive retouching.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/punkhuri1/status/2126923127389323572",
+      "image": "examples/photography/x-01814.webp"
+    },
+    {
+      "id": "x-01815",
+      "category": "Photography",
+      "title": "Crimson Gown on an Old Stone Doorstep",
+      "model": "Nano Banana 2",
+      "prompt": "Create a vertical fashion photograph outside an old stone house, centered on a tall weathered arched wooden door set into rough pale limestone.  An adult woman sits low on the broad stone doorstep directly beneath the door, making her body feel small against the large vertical architecture.  Fold her body tightly inward around one raised knee. Draw the knee close to the chest and wrap both arms around it, with the forearms crossing naturally and the hands resting loosely along the shin and opposite arm. Let the upper body curve forward so the shoulder line rounds inward rather than staying upright.  Rest the side of her forehead and cheek against the raised knee. Keep the face mostly lowered and partly hidden by the pose and dark hair. Her eyes are closed or directed downward, with relaxed lips and no awareness of the camera.  The pose should feel private, compressed, and physically self-contained rather than graceful or performative.  Dress her in a deep saturated crimson-red draped gown built from soft fluid fabric. Keep the upper construction minimal, with a low open back and narrow side coverage that exposes one shoulder blade, most of the upper back, and part of the side torso while remaining structurally believable as a real dress.  Do not make the dress elaborate. Let the fabric itself create the visual drama.  Gather a large volume of crimson cloth around the raised knee and hips, then let the skirt spill downward over the stone step in long irregular folds. Some fabric should pool beneath her body, some should drop vertically over the edge, and one longer section should trail outward across the lower step.  The red fabric should feel heavy enough to form deep folds but fluid enough to catch smooth highlights and soft shadow gradients.  Style her hair long, dark brown-black, loose, and slightly disordered. Let it fall forward around the face and shoulder, merging partly with the shadowed doorway behind her.  Keep jewelry absent or extremely minimal.  Make the old doorway visually important. Use tall vertical wooden planks with visible knots, scratches, darkened water staining, worn edges, old iron hardware, and uneven faded brown tones. Let the lower portion of the door show darker age marks and weathering where it meets the stone threshold.  Surround the door with rough porous limestone and irregular masonry. Include a few small ordinary details such as old ceramic wall planters, sparse trailing greenery, a modest hanging lantern, and one or two small pieces of local wall decoration. Keep them incidental rather than picturesque.  Use natural daylight with restrained contrast. Let the stone remain pale and chalky, the door warm and weathered, skin softly luminous, and the crimson fabric become the only intensely saturated color in the image.  Keep the lighting simple enough that the red cloth, exposed back, and curled body geometry remain the focus. Allow gentle directional light to catch the shoulder blade, forearm, knee, and upper ridges of the fabric while the face stays slightly more shaded beneath the hair and arms.  Preserve strong material separation: skin warm and smooth, crimson fabric fluid and softly reflective, wood dry and scarred, limestone rough and matte, iron hardware dark and aged.  Frame vertically so the arched door rises far above her head and occupies most of the upper image. Keep enough stone step visible below for the trailing red fabric to descend through the composition.  The final image should feel intimate, vulnerable, and visually intense: a small folded body at the base of a massive closed door, exposed skin against weathered architecture, and a deep crimson dress spilling through the neutral stone like a concentrated field of color.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2126994597406773318",
+      "image": "examples/photography/x-01815.webp"
+    },
+    {
+      "id": "x-01816",
+      "category": "Photography",
+      "title": "Portrait Inside a Crowd of Blue Umbrellas in the Rain",
+      "model": "Nano Banana 2",
+      "prompt": "Create a vertical fashion photograph in heavy rain, viewed from inside a dense crowd carrying dark cobalt and midnight-blue umbrellas.  Fill most of the frame with overlapping umbrellas at different heights and angles. Some canopies sit extremely close to the camera and crop aggressively across the lower and side edges, appearing slightly soft from proximity. Others stack behind one another until the background becomes almost entirely blue fabric and black gaps.  An adult woman stands inside a small irregular opening between the umbrellas near the center-lower portion of the frame.  Keep her visible only from roughly the chest upward. The surrounding crowd should remain largely anonymous: dark coats, partial shoulders, and occasional shadowed faces disappearing beneath the umbrellas. She is the only person whose face is clearly readable.  Protect a small pocket of visual space around her head and shoulders so the umbrella edges naturally frame her without forming a perfect circle.  Dress her in a pale steel-blue sheer blouse with a softly gathered high neckline, translucent sleeves, delicate beadwork, and fine vertical embellishment. The garment should feel wet and slightly darker in places from the rain, with tiny highlights where beads and droplets catch the light.  Keep the styling elegant but restrained. Add small silver or crystal drop earrings only.  Style her hair in short dark curls made slightly heavier and more irregular by moisture, with damp strands resting against the forehead, cheek, and neck.  Turn her head slightly to one side and let the eyes look past the crowd rather than directly at the camera. Keep the lips relaxed and slightly parted, with an expression that feels alert, distant, and momentarily distracted by something outside the frame.  Use cool overcast rain light. Keep the umbrellas deep saturated blue with brighter wet ridges where water catches the light. Let small droplets remain visible on canopy surfaces, hair, lashes, and skin.  Make the surrounding bodies and spaces between umbrellas fall into deep blue-black shadow so the woman’s face becomes the warmest and most human surface in the composition.  Avoid an evenly repeated umbrella pattern. Vary canopy scale, tilt, overlap, and distance so the crowd feels dense and physically real.  Keep the palette almost monochromatic: cobalt, navy, blue-black, pale steel blue, cool skin highlights, and tiny silver accents.  Use shallow-to-moderate depth of field: nearby umbrellas can blur slightly, the woman’s face and upper body remain crisp, and the umbrellas farther behind soften gradually without disappearing.  The image should feel crowded yet strangely private: dozens of umbrellas hiding almost everyone while one woman becomes briefly visible through a narrow accidental opening in the rain.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2126896435836977645",
+      "image": "examples/photography/x-01816.webp"
+    },
+    {
+      "id": "x-01817",
+      "category": "Photography",
+      "title": "Ivory Robe Beside a Chessboard in Window Light",
+      "model": "Nano Banana 2",
+      "prompt": "Create a vertical fashion photograph in a minimal sunlit interior with a pale gray wall and a highly polished reflective floor.  An adult woman sits low on the floor beside a full chessboard, positioned close enough that the game and her body occupy the same visual plane.  Keep her body folded and compact rather than upright. One leg tucks beneath her while the other bends loosely to the side, with the ivory fabric pooling naturally around the knees and ankles. Let the posture feel private and absorbed, as though she has been sitting with the game for some time.  Dress her in a fluid luminous ivory wrap robe or loose silk dressing gown with long sleeves, a softly open neckline, and a narrow fabric belt at the waist. Keep the garment simple and believable. Let the fabric bunch, crease, and catch long highlights where it folds over the knees and floor.  Keep her barefoot.  Style the hair sleek, dark, and pulled tightly back into a clean low bun, exposing the neck, jawline, and ears. Add only small refined earrings.  Place a full black-and-ivory chessboard directly in front of her, close to the camera. Use tall traditional pieces with clear silhouettes and strong contrast between the two sides.  Give her one precise action: one hand reaches into the board and lightly grips an ivory chess piece in the middle of a move, with the fingertips clearly contacting the piece. The opposite hand rests quietly near the knee or floor.  Her attention stays on the board rather than the camera. Keep the head slightly bowed, eyes focused downward toward the move, lips relaxed, and expression calm, concentrated, and self-contained.  Use strong directional window light from one side. Let long rectangular bands of sunlight and shadow cross the reflective floor, creating a second geometric pattern that visually echoes the chessboard grid.  Keep the real chessboard, her hand, robe, knees, and face clearly reflected in the polished floor below. The reflection should occupy a substantial portion of the lower image, remaining recognizable but slightly darker, softer, and more distorted than the real scene.  Preserve clear material separation: ivory fabric soft and luminous, skin warm and natural, chess pieces matte-to-satin, black pieces dense and light-absorbing, polished floor highly reflective.  Keep the palette extremely restrained: ivory, black, warm skin, pale gray, and soft silver light.  Frame the image low enough that the chessboard and reflection feel almost as important as the woman herself. Avoid a high camera angle or formal portrait composition.  The final image should feel quiet, intelligent, intimate, and visually precise: a folded ivory figure absorbed in a chess move, suspended between black-and-white geometry, hard window shadows, and her own mirrored reflection",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127024782868648201",
+      "image": "examples/photography/x-01817.webp"
+    },
+    {
+      "id": "x-01818",
+      "category": "Photography",
+      "title": "Satin Corset and Cardigan Kitchen Editorial",
+      "model": "Nano Banana 2",
+      "prompt": "environmental mid-shot from counter height; 50mm lens. Background includes a softly lit backsplash, a kettle and a single glass on the counter, and a faint city-window reflection—kept uncluttered and purposeful.\n\nColor discipline restricted to: Warm bone #F2ECE4 Soft espresso #3B2F2A Muted olive #7B8472 Warm metal tone #C6A85C No additional dominant hues.\n\nOutfit architecture: Base: Espresso satin corset top (#3B2F2A) with visible seam architecture and a clean straight neckline, structured but not stiff. Layer: Cropped ivory cardigan (#F2ECE4) in fine knit, worn open and slightly slipped off one shoulder to soften the lines. Lower: High-waisted muted olive satin cargo skirt (#7B8472), midi length with subtle utilitarian pocket structure and a clean front slit for movement. Footwear not emphasized; barefoot or minimal house slides implied.\n\nJewelry strategy: Primary: Sculptural warm-gold statement earrings (#C6A85C), compact but bold, framing the jawline. Secondary: No necklace (neckline remains clean). Tertiary: One thin ring only.\n\nPose: Leaning lightly against the counter, hip angled. One hand resting near the glass, fingers relaxed; the other hand grazing the cardigan edge at collarbone. Chin slightly lowered, gaze soft and off-camera, expression calm and unreadable.\n\nLighting: Single warm under-cabinet practical light as key source, creating gentle highlights along cheekbone and collarbone and soft shadow transitions across the face. Subtle bounce from the countertop lifts shadows without flattening. Controlled specular on satin and metal; natural skin texture preserved.\n\nDepth: Foreground counter edge softly blurred; subject sharp; background falls off into warm haze with faint window reflections.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127258823865864470",
+      "image": "examples/photography/x-01818.webp"
+    },
+    {
+      "id": "x-01819",
+      "category": "Photography",
+      "title": "Patterned Halter Dress Street Selfie",
+      "model": "Nano Banana 2",
+      "prompt": "A smiling woman with long wavy brown hair wearing a red and white patterned halter dress stands in the foreground of a busy street scene.\n\nSubject: A young woman with long, wavy dark brown hair, fair skin, and a bright, open-mouthed smile looking directly at the camera.\n\nClothing: She wears a vibrant blue halter-neck dress featuring a bold white abstract pattern, accessorized with a gold chain strap from a dark green handbag over her shoulder.\n\nAction: The woman is posing for a selfie, standing close to the camera while smiling broadly.\n\nEnvironment: An urban street setting during the day, with a brick building and trees in the background, and a colorful parade float visible further down the road.\n\nCamera: A close-up, eye-level selfie angle capturing the subject from the chest up with a shallow depth of field blurring the background.\n\nLighting: Natural daylight providing soft, even illumination on the face and dress without harsh shadows.\n\nSecond \n\nSubject: Partially visible people in the immediate foreground, including someone wearing an orange puffer jacket and another person with dark hair and glasses to the left.\n\nObjects: A green handbag with a gold chain strap hanging from the woman's shoulder.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127356983305183562",
+      "image": "examples/photography/x-01819.webp"
+    },
+    {
+      "id": "x-01820",
+      "category": "Photography",
+      "title": "Black-and-White Meadow Editorial Portrait",
+      "model": "GPT Image 2.6",
+      "prompt": "Create an ultra-realistic black-and-white editorial portrait photograph of a naturally beautiful young adult woman in her early 20s, sitting casually in a sunlit open meadow.\n\nShe has long, voluminous, slightly messy dark wavy hair loosely tied back in a high ponytail, with delicate loose strands framing her face. Beautiful natural facial features, defined eyebrows, softly full lips, subtle winged eyeliner, closed eyes, and a peaceful, dreamy expression. Her head is gently tilted back, resting against one hand, with her elbow supported on her raised knee.\n\nOutfit: A fitted white ribbed tank top with a modest scoop neckline, paired with an oversized, textured vintage denim jacket casually falling off both shoulders. Loose denim jeans. Small silver hoop earrings.\n\nComposition and pose: Vertical 3:4 portrait, intimate low-angle medium close-up, subject seated naturally among tall wild grass. One knee raised in the foreground, creating beautiful depth. Her face slightly turned toward the sunlight, eyes closed, completely relaxed and effortlessly elegant.\n\nLighting: Strong natural afternoon sunlight coming from the upper right corner, creating dramatic highlights along her hair, face and shoulders. Visible sun flare, subtle lens reflections, delicate shadows and beautiful backlighting. Soft clouds scattered across the open sky.\n\nPhotography style: Timeless high-end black-and-white fashion editorial, authentic analog film photography, rich monochrome tones, deep blacks, luminous highlights, beautiful tonal contrast, subtle film grain, realistic skin texture, naturally detailed hair, shallow depth of field, slightly dreamy atmosphere.\n\nShot on a professional 85mm portrait lens, exceptionally detailed, photorealistic, candid yet sophisticated, effortlessly cinematic.\n\nAvoid: Color, CGI appearance, artificial skin smoothing, plastic facial features, excessive retouching, exaggerated makeup, distorted hands, extra fingers, text, watermarks or logos.",
+      "author": {
+        "name": "Meem",
+        "handle": "mehvishs25",
+        "profile_url": "https://x.com/mehvishs25"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/mehvishs25/status/2127251227394330863",
+      "image": "examples/photography/x-01820.webp"
+    },
+    {
+      "id": "x-01821",
+      "category": "Illustration & 3D",
+      "title": "Forest-Green Fantasy RPG Heroine with Chain Blade",
+      "model": "GPT Image 2.5",
+      "prompt": "Full-body illustration of an original young adult female anime character designed for a premium Japanese fantasy RPG, featuring a refined Japanese-inspired fantasy aesthetic. Her overall appearance is elegant, composed, cool, and slightly aloof, with quiet confidence and a subtle sense of mystery. The design should feel graceful and sophisticated rather than overly decorative or aggressive.\nColor Palette: A harmonious combination of vivid lime green, deep forest green, warm earthy brown, and black, with restrained vermilion-red accents. Use clear color separation and rich, vibrant tones to create a visually striking character design.\nAppearance & Hair: A beautiful young adult woman with warm chestnut-brown hair and subtle caramel highlights. Her hair is styled in a relaxed, loose side braid, starting near one side of the back of her head and draping naturally over one shoulder, falling gracefully to her chest. The braid is clearly visible, with distinct woven sections, soft volume, and a slightly undone, effortless texture. Some loose strands escape naturally from the braid, while delicate wispy bangs and longer face-framing locks softly frame her cheeks. The remaining hair has natural volume and gently flowing layers, creating a romantic yet understated appearance. The hairstyle should feel casually elegant, slightly tousled but well-shaped, never messy or overly elaborate. No ponytail, no twin tails, no hair ornaments, and no decorative headpieces. Her eyes are bright yellow-green, with a calm, composed gaze. Her facial expression is serene and slightly distant, accompanied by a faint, restrained smile.\nOutfit: A stylish reinterpretation of traditional Japanese kimono aesthetics, featuring a fashionable exposed-waist silhouette.\n- A fitted black sleeveless cropped cross-collar inner top, ending above the navel, with subtle lime-green embroidery.\n- A short deep forest-green kimono-inspired outer robe with overlapping front panels, graceful slightly flared wide sleeves, warm brown edging, and delicate botanical embroidery. The front and side sections are designed to leave the waist and navel naturally exposed. Add fine vermilion-red piping along selected collar, sleeve cuffs, and garment edges.\n- A structured brown obi-inspired waist sash positioned around the hips, with layered fabric belts, elegant knots, antique-gold ornaments, narrow vermilion-red bands, and decorative cords. The sash should frame the exposed waist without covering it.\n- Dark fitted shorts beneath a short, layered asymmetrical kimono-style skirt. Combine forest-green and earthy-brown fabric panels with lime-green inner accents and restrained vermilion-red edge details. Include graceful side openings and split panels to create movement.\n- A few lightweight, flowing fabric streamers in lime green and dark green, with occasional subtle red accents. Keep them controlled and elegant, avoiding excessive ribbons or decorative clutter.\nThe exposed waist should be a clearly visible design feature, creating a graceful contrast between the fitted cropped inner top and the traditional-inspired waist sash. The outfit should feel distinctly Japanese-inspired, fashionable, lightweight, and elegant. Avoid heavy armor, bulky layers, or a combat-uniform appearance.\nAccessories: Add elegant asymmetrical earrings, small antique-gold ornaments, and slim black wrist accessories with subtle green details. Keep accessories tasteful and balanced. No hair accessories or head ornaments.\nFootwear: Lightweight traditional-inspired ankle boots in black and dark brown, featuring wrapped straps and subtle lime-green details with tiny vermilion-red accents. Elegant and practical, not bulky combat boots.\nWeapon – Botanical Vine Chain Blade: She holds a distinctive fantasy chain weapon inspired by magical plants. The flexible chain is formed from intertwined dark forest-green vines, with an organic twisted structure, delicate thorns, and subtle glowing lime-green leaf-shaped details. At its end is a refined, moderately sized crescent-shaped blade with a sleek, elegant silhouette. The blade should be relatively compact and lightweight, noticeably smaller than an oversized fantasy weapon, with a vibrant lime-green cutting edge, deep forest-green organic structures, subtle antique-bronze details, and restrained vermilion-red engravings near the blade base. The blade should have balanced proportions and delicate detailing rather than appearing massive or bulky. The weapon combines traditional Japanese fantasy craftsmanship with magical botanical elements, without looking mechanical or industrial. The handle should be clearly visible and naturally held in one hand. The vine chain flows outward in a graceful curved trajectory, with the entire handle, chain, and blade fully visible and not obscuring her face or outfit. The vine chain should be the main visual feature of the weapon, while the blade remains a refined secondary element.\nPose & Expression: An elegant, composed martial-arts-inspired stance with a slight body rotation. One hand securely holds the chain blade, while the other arm extends gently outward in a controlled, graceful gesture. One leg is slightly forward, with the other naturally supporting her weight. Her posture is balanced and relaxed, conveying quiet confidence, controlled strength, and understated elegance. Her expression remains calm, cool, and slightly aloof, with a serene gaze and a faint restrained smile. Her loose side braid, flowing hair strands, sleeves, skirt panels, and lightweight fabric streamers move gently in the breeze. The vine chain follows a natural, flowing curve.\nComposition: Full-length character illustration, showing the complete figure from the top of her head to the tips of both boots. Both arms, hands, legs, and feet must be fully visible. The entire weapon, including its handle, chain, and crescent blade, must remain inside the frame. Leave sufficient negative space above her head and below her feet. The character should occupy approximately 80–85% of the image height. Keep the silhouette clear and unobstructed. No cropping.\nAnatomy & Proportions: Anatomically correct human proportions and coherent skeletal structure. Natural shoulder width, torso, waist, hips, limb lengths, and joint positions. Believable biomechanics, natural balance, and coordinated movement. Correct hand anatomy and a convincing grip on the weapon. No twisted joints, disconnected limbs, impossible angles, or unnatural body proportions.\nBackground: A simple, solid pale warm ivory or light cream background. Clean, minimal, and uncluttered, with no scenery or distracting decorative elements.\nRendering Style: Premium Japanese commercial anime character illustration, suitable for a high-end mobile fantasy RPG. Beautiful refined line art, exquisite cel shading, sophisticated fabric folds, detailed traditional embroidery, polished botanical weapon design, luminous highlights, crisp edges, and rich, vibrant colors. High visual clarity, elegant color harmony, and professional game-character concept art quality.\nNegative Prompt: Perfectly neat hairstyle, messy tangled hair, cheerful or playful expression, mischievous smile, exaggerated emotions, overly energetic pose, exaggerated gestures, cropped weapon, missing limbs, extra limbs, extra fingers, missing fingers, fused fingers, malformed hands, incorrect weapon grip, twisted joints, broken anatomy, unnatural proportions, extra weapons, extra characters, text, logos, watermark.",
+      "author": {
+        "name": "NiceGen AI Japan",
+        "handle": "NiceGenAIJapan",
+        "profile_url": "https://x.com/NiceGenAIJapan"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/NiceGenAIJapan/status/2126656769057575318",
+      "image": "examples/illustration-3d/x-01821.webp"
+    },
+    {
+      "id": "x-01822",
+      "category": "Photography",
+      "title": "Braided Hair Studio Portrait with Sheer Curtains",
+      "model": "Nano Banana 2",
+      "prompt": "A confident young woman stands in a studio setting with soft white curtains behind her.\n\nSubject: A young woman with dark skin and long dark hair styled into two thick braids that hang over her shoulders.\n\nClothing: She wears a mauve-colored sleeveless crop top with a mesh panel across the chest and high-waisted black leggings.\n\nAction: She stands with her left hand resting on her hip, looking directly at the camera with a neutral expression.\n\nEnvironment: The background consists of sheer white curtains that diffuse the light, creating a clean and bright backdrop.\n\nLighting: Soft, diffused lighting illuminates the scene from the front, casting gentle shadows and highlighting the texture of her skin and clothing.\n\nStyle Details: High-resolution studio photography with a focus on fashion modeling aesthetics.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127598586615513491",
+      "image": "examples/photography/x-01822.webp"
+    },
+    {
+      "id": "x-01823",
+      "category": "Video",
+      "title": "The Little Fox's Autumn Claymation Adventure",
+      "model": "Seedance 2.5",
+      "prompt": "THE LITTLE FOX'S AUTUMN ADVENTURE\n\nDuration: 30 Seconds | Visual Style: Whimsical 3D Claymation | Aspect Ratio: 16:9\n\nCreate a charming cinematic miniature world made entirely of handcrafted clay. A tiny, adorable orange fox with soft textured clay fur, oversized expressive ears, bright curious eyes, and short little legs explores a beautiful autumn village. The environment features miniature cottages, colourful fallen leaves, moss-covered stones, winding pathways, and warm golden lighting.\n\nSCENE SEQUENCE & ACTION\n\n0–5 Seconds | A Curious Beginning\n\nA little fox stands on a hill covered in orange and golden leaves, watching a distant village where tiny chimney smoke rises into the cool autumn air. A gentle breeze moves the leaves around its feet. Its ears suddenly perk up, and it begins trotting excitedly downhill.\n\n5–10 Seconds | The Miniature Bridge\n\nThe fox runs down a winding path and crosses a tiny stone arch bridge. Beneath it, a crystal-clear stream flows like transparent resin. A few colourful leaves float past as the fox briefly looks down before continuing its journey.\n\n10–16 Seconds | A Little Market Surprise\n\nThe fox enters a lively miniature village market filled with baskets of apples, pears, and pumpkins. It stops at a fruit stall and playfully taps a shiny red apple. The apple tumbles off the wooden table, rolls across the cobblestones, and spins in front of its paws. The fox tilts its head curiously before picking it up with its mouth.\n\n16–22 Seconds | The Bakery Run\n\nCarrying the apple, the fox happily runs past a cosy little bakery. Warm light glows through its windows while fluffy cotton-like smoke puffs from the chimney. A few autumn leaves swirl around the fox as it races down the village lane.\n\n22–30 Seconds | A Perfect Autumn Evening\n\nThe fox reaches a low stone wall overlooking the entire village. It jumps onto the wall, settles comfortably, and begins nibbling its apple. The camera slowly pulls back as the sun sinks behind distant hills. Beautiful orange, pink, and golden clouds fill the clay-textured sky, while tiny lights begin glowing in the village windows. End on a peaceful, magical wide shot.\n\nVISUAL DIRECTION\n\n- Beautiful handcrafted claymation with detailed miniature environments.\n- Consistent fox appearance, proportions, and texture throughout.\n- Expressive character animation, playful movements, and natural reactions.\n- Smooth cinematic camera tracking and gentle transitions.\n- Rich autumn colours, soft lighting, realistic miniature depth of field.\n- Subtle stop-motion charm with fluid, believable movement.\n- No text, subtitles, logos, or watermark.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2127098142600601762",
+      "image": "examples/video/x-01823.webp"
+    },
+    {
+      "id": "x-01824",
+      "category": "Video",
+      "title": "Midnight Flower Shop in the Rain",
+      "model": "Kling 4.0",
+      "prompt": "Create an 8-second ultra-realistic cinematic lifestyle video of a tiny flower shop on a quiet city street at midnight. Outside, the pavement is wet from rain, reflecting warm golden light from the shop windows. Inside, fresh flowers fill wooden shelves, and a small handwritten note rests beside a bouquet. The door gently opens, a soft breeze moves the hanging flowers and paper wrapping, while rain continues falling outside. The camera slowly pushes toward the glowing window, capturing a peaceful, cozy, nostalgic atmosphere. Realistic rain physics, subtle motion, cinematic lighting, natural textures, premium film look, 4K detail, vertical 9:16. No people visible, no text overlays, no watermark.",
+      "author": {
+        "name": "Arlo Veyn",
+        "handle": "ArloVeyn",
+        "profile_url": "https://x.com/ArloVeyn"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/ArloVeyn/status/2126803672138940782",
+      "image": "examples/video/x-01824.webp"
+    },
+    {
+      "id": "x-01825",
+      "category": "Video",
+      "title": "Lava River Meets a Glacier Wall",
+      "model": "MAGI-2",
+      "prompt": "A river of molten lava flows through a glacier canyon at night. A wall of ice slides into it, and the two collide in a burst of steam, sparks and shattering crystals. Shockwaves ripple outward, the steam turns into glowing aurora ribbons, and the camera makes a slow 180° orbit around the impact. Dramatic orange and cyan lighting, volumetric fog, cinematic.",
+      "author": {
+        "name": "KIKI",
+        "handle": "nicravesh",
+        "profile_url": "https://x.com/nicravesh"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/nicravesh/status/2127112099067265170",
+      "image": "examples/video/x-01825.webp"
+    },
+    {
+      "id": "x-01826",
+      "category": "Video",
+      "title": "Bioluminescent Jellyfish in an Underwater Cathedral",
+      "model": "MAGI-2",
+      "prompt": "Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins of an underwater cathedral; as it pulses, light ripples through the stone arches and thousands of glowing plankton swirl into spiral galaxies; volumetric god rays, deep blue and magenta palette, slow cinematic dolly forward, 10 seconds.",
+      "author": {
+        "name": "KIKI",
+        "handle": "nicravesh",
+        "profile_url": "https://x.com/nicravesh"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/nicravesh/status/2127473401560187389",
+      "image": "examples/video/x-01826.webp"
+    },
+    {
+      "id": "x-01827",
+      "category": "Video",
+      "title": "Sand Tornado Melting into Golden Birds",
+      "model": "MAGI-2",
+      "prompt": "A vast desert at golden hour. A colossal tornado of sand rises from the dunes. As it spins, the grains melt into glowing liquid gold that streams upward in spiraling ribbons. The ribbons break apart into thousands of metallic birds that scatter across the sky. The camera starts low on the dunes, then rises fast and sweeps up through the swirling gold into the flock. Volumetric dust, sun rays, fine particle detail, epic nature VFX, cinematic color grade.",
+      "author": {
+        "name": "KIKI",
+        "handle": "nicravesh",
+        "profile_url": "https://x.com/nicravesh"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/nicravesh/status/2127038018364018763",
+      "image": "examples/video/x-01827.webp"
+    },
+    {
+      "id": "x-01828",
+      "category": "Video",
+      "title": "Desert Pickup Truck Commercial on 35mm",
+      "model": "MAGI-2",
+      "prompt": "15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.",
+      "author": {
+        "name": "Marco \"Shikoba\" Riccetti",
+        "handle": "shikoba_86",
+        "profile_url": "https://x.com/shikoba_86"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/shikoba_86/status/2126727124916584781",
+      "image": "examples/video/x-01828.webp"
+    },
+    {
+      "id": "x-01829",
+      "category": "Video",
+      "title": "Chemistry Lab Showoff Comedy",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic ultra-realistic college chemistry-lab comedy scene, 28 seconds long, 24fps, shot like a high-budget American teen-comedy, a bright, old-style university chemistry laboratory with tall windows pouring in golden afternoon light, long black lab benches, racks of colorful test tubes, a periodic table on the wall and students in white lab coats watching from the back, shallow depth of field, crisp detail, subtle film grain, wide shots with sharp push-in close-ups, a funny, tense-then-triumphant mood.\n\n💪 HEROINE: A young woman in her early 20s (an adult college student), long wavy dark hair, calm and sharp eyes, wearing a navy varsity jacket with cream sleeves and a white letter \"S\", a white shirt and grey plaid trousers, clear safety goggles resting on top of her head. Quiet, focused and unshakeable. Keep her face and outfit identical in every shot.\n\n😏 COCKY STUDENT: A tall young man in her early 20s (an adult), tousled blond hair, a smug grin, wearing a navy letterman jacket with cream sleeves and a white letter \"S\" over a white shirt with a striped tie. Loves showing off. Keep his face and outfit identical in every shot.\n\n🧪 CLASSMATES AND TEACHER: A group of students in white lab coats lined up at the back, and a stern older teacher in a grey suit who enters at the end.\n\n🔥 A wide shot of the lab. The heroine works carefully at the bench with a glass tube while the cocky student leans back in his chair beside her, flicking a lighter near a stack of white paper napkins, grinning at the classmates behind them.\n\n😎 He turns his chair away from the bench and faces the room with a smug smile, showing off. Behind his back, the napkin pile begins to smoke. The heroine glances at it, then at him, and says quietly: \"You might want to look behind you.\"\n\n🚨 A small flame catches the napkins and quickly spreads across the bench in a flare of orange fire. The classmates gasp. He turns, sees the blaze and freezes, eyes wide, mouth open.\n\n🧯 The heroine doesn't flinch. She runs to a red cabinet on the wall, yanks out a red fire blanket, shakes it open and lays it over the burning napkins in one smooth motion, smothering the flames. Smoke rises in the golden light.\n\n😳 The bench is calm again, covered by a scorched brown blanket. He sits there with soot on his face and jacket, speechless. In the background, the teacher walks in, looking around in alarm and asking: \"What is going on here?\"\n\n🥽 The heroine pulls her safety goggles off her own head and gently places them on his, adjusting them with a neat tap. She says: \"Safety first.\" She picks up a glass beaker from the bench and turns away calmly as the classmates stare, and the teacher's eyes fall on the soot-covered student. He sits in his goggles, frozen in place. Freeze-frame, fade out.\n\n🎧 AUDIO: Murmurs of a lab full of students, a lighter flick, a soft crackle that swells into a sudden whoosh of flames, gasps, a cabinet door clanging, the heavy flap of a fire blanket, a playful upbeat score, clear natural English dialogue.\n\n🎬 STYLE: Realistic comedic lab scene with a small, controlled flame confined to the bench, non-graphic (no injuries, no burns), warm golden light with orange fire highlights, consistent faces and outfits, no on-screen text, no subtitles, no logos, no watermark.",
+      "author": {
+        "name": "KrishnaG",
+        "handle": "KrishnaBio1",
+        "profile_url": "https://x.com/KrishnaBio1"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/KrishnaBio1/status/2127593024347578829",
+      "image": "examples/video/x-01829.webp"
+    },
+    {
+      "id": "x-01830",
+      "category": "Video",
+      "title": "Scholarship Student Campus Drama in the Rain",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic ultra-realistic campus drama, 77 seconds long, 24fps, shot like a high-budget Korean youth drama, an elite modern university with glass-and-concrete buildings, wooden balconies with glass railings, a wide courtyard with green lawns, round wooden planters and wet paved paths under a soft grey, rainy sky, shallow depth of field, crisp detail, subtle film grain, high-angle top-down shots, slow push-ins and quiet handheld close-ups, a tense, cold and emotional mood.\n\n👩 SCHOLARSHIP STUDENT: A young woman in her early 20s (an adult university student), long straight black hair, round clear-framed glasses, wearing a maroon blazer with a small crest over a white shirt with a navy bow tie and dark trousers, carrying an old, worn hardcover book. Quiet, gentle and determined. Keep her face and outfit identical in every shot.\n\n👥 ELITE CROWD: A group of well-dressed students in matching maroon blazers and navy ties. Their leader is a striking young man in his early 20s with platinum-white hair and thin silver-rimmed glasses, cool and unreadable. Beside him are a tall young man in a white shirt with a loosened tie, a young man with tousled light-brown hair, a young woman with long wavy brown hair, and others with ponytails. All adults. Keep their faces and outfits identical in every shot.\n\n🤝 KIND STUDENT: A young man in his early 20s (an adult), dark hair tied back, a soft, observant face, wearing a maroon blazer over a white shirt with a loosened tie. Warm and quietly brave. Keep his face and outfit identical in every shot.\n\n🎨 A top-down view of the courtyard from a balcony: a bright blue paint bucket sits at the edge of a glass railing, a young woman's hand steadying it. Far below, the scholarship student walks along the paved path reading her book, small and alone among the green lawns.\n\n💦 The bucket tips. Blue paint cascades down in slow motion and lands on her head. She freezes, paint dripping off her glasses, hair and blazer, and clutches her book against her chest.\n\n😶 Close-ups from the balcony above: the elite crowd leans on the glass railing, watching. The white-haired leader looks down with cool, detached eyes. A tall young man mutters: \"Wonder how long she'll last.\" A young woman with long wavy brown hair leans on the leader's shoulder and laughs: \"That was fun, right?\"\n\n😬 The young woman with long wavy brown hair glances at the victim below, her smile slipping into unease, her eyes lowering. One of the others speaks coldly toward the courtyard: \"Don't get comfortable, scholarship girl. Cross us, and you're done here.\" The crowd stands in a line at the railing, some looking away, one covering her mouth.\n\n🚶‍♀️ Below, the scholarship student stands alone, blue paint dripping down her face and blazer, her book stained cyan. She slowly starts walking across the wet courtyard, her black shoes leaving blue footprints. Students gather in clusters, whispering: \"What happened to her?\" \"Oh my god.\"\n\n📖 She sits down on the wet paving and carefully picks up her dropped book, wiping its cover with trembling fingers, blue paint pooling around her. A hand appears in the frame: the kind student crouches in front of her and offers his hand.\n\n💙 She looks up in surprise and says: \"I'm so sorry…\" He shakes his head: \"It's fine. More importantly, what happened to you?\" He gently takes her hand and pulls her to her feet. He says: \"Come with me.\" They hurry across the courtyard together, the crowd parting around them in stunned silence.\n\n🌧️ Final shot: a high-angle view of the empty courtyard with the two of them walking toward a glass door, blue paint footprints trailing behind, the elite crowd still standing on the balcony. Slow fade out.\n\n🎧 AUDIO: Gentle rain on pavement, the echo of footsteps, a slow-motion whoosh of paint, murmured whispers and a distant laugh, a quiet piano-and-strings score that deepens as the kind student arrives, clear natural English dialogue.\n\n🎬 STYLE: Realistic youth drama with emotional restraint, cool grey-green and maroon color palette with striking cyan paint accents, non-graphic, consistent faces and outfits, no on-screen text, no subtitles, no logos, no watermark.",
+      "author": {
+        "name": "KrishnaG",
+        "handle": "KrishnaBio1",
+        "profile_url": "https://x.com/KrishnaBio1"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/KrishnaBio1/status/2127259406790209841",
+      "image": "examples/video/x-01830.webp"
+    },
+    {
+      "id": "x-01831",
+      "category": "Video",
+      "title": "Steampunk Boy vs Mechanical Bear Chase",
+      "model": "Seedance 2.0",
+      "prompt": "A clever young boy in an indigo steam engineer cap, polished copper goggles, and a leather pouch of precision gear parts swings into frame in the first two seconds from a rotating clockwork crane arm as a gear-jawed mechanical bear with hydraulic piston limbs bursts through the iron wall of a steam foundry behind him, instantly locking in the action hook. The sequence unfolds as a fast-paced steampunk fairy-tale action chase through smelting workshops, cogwheel bazaars, pressurized steam viaducts, iron scaffold rooftops, and gear-driven freight lifts. The boy fights back with telescoping gear grapples, pressure steam blast canisters, spring-loaded gear traps, and magnetic alloy discs while the mechanical bear smashes through cast-iron pipelines, leaps across industrial rooftops, rips apart metal scaffold walkways, and continuously escalates massive airborne stunt collisions. Rendered in richly detailed stylized steampunk animation with aged iron and copper textures, exaggerated smooth motion arcs, warm steam haze glow, and playful high-energy combat action. Just as he reaches his grandfather’s floating steam workshop and hurls a final calibrated gear bolt to disable the bear’s core mechanism, its back armor hatch bursts open, revealing a tiny trembling real bear cub piloting the clunky machine from the inside.",
+      "author": {
+        "name": "Viddo.AI",
+        "handle": "i98orgyEax97152",
+        "profile_url": "https://x.com/i98orgyEax97152"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/i98orgyEax97152/status/2127358889553539525",
+      "image": "examples/video/x-01831.webp"
+    },
+    {
+      "id": "x-01832",
+      "category": "Video",
+      "title": "Robotic Dinosaurs Chase a Convoy",
+      "model": "Seedance 2.0",
+      "prompt": "A cinematic action scene on a forest road featuring a terrified driver inside a military-style vehicle as a convoy of giant green robotic dinosaur machines suddenly comes to life. The mechanical dinosaurs have massive metallic bodies, glowing orange eyes, sharp mechanical jaws, armored legs, and powerful engines. They transform into giant dinosaur-shaped combat machines and chase the vehicles through the jungle road. The driver speeds forward as the robotic dinosaurs stomp across the road, creating dust clouds and shaking the ground. One giant mechanical T-Rex roars and lunges toward the convoy. Dramatic action camera angles, realistic vehicle motion, detailed mechanical designs, cinematic explosions, dust and smoke, intense chase sequence, ultra-realistic CGI, Hollywood blockbuster style, 4K.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/draavenai/status/2127062071808270684",
+      "image": "examples/video/x-01832.webp"
+    },
+    {
+      "id": "x-01833",
+      "category": "Video",
+      "title": "The Last Gift: Christmas Eve Fantasy Action",
+      "model": "Seedance 2.5",
+      "prompt": "【30秒 好莱坞圣诞奇幻动作大片 · 平安夜的最后一份礼物】\n\n【总述】\n真实电影实拍质感的好莱坞圣诞奇幻动作大片，16:9宽银幕，4K超高清，24帧，电影级动态模糊。一次生成、完整连贯的30秒故事：平安夜，北极圈的天空正处在漫长的冬季黄金时刻，太阳低低地悬在雪山的地平线上，金色的阳光与绚丽的极光同时照亮整片天空。一位三十五岁、穿着时髦街头风圣诞装的年轻圣诞老人，坐在一辆由四头会飞的巨型白色驯鹿拉着的小雪橇里，要把今晚最后一份礼物送给山谷小镇里一个有些失落的小朋友。途中，一大群阴森的冰霜幽影和一个从冰湖中升起的巨大黑冰巨人拦住了他的去路。他用会发光的拐杖手杖、金色的大铃铛和闪光的圣诞装饰球与怪物们周旋，把它们一个个化作漫天闪光的雪花，最终及时把礼物送到了那个小朋友的家门口。整体画面明亮、温暖、梦幻、壮观，像一部好莱坞圣诞大片的预告片：怪物虽然骇人，但整部影片的基调是希望与温暖，而不是黑暗阴森的氛围。英文对白很少，只有四句简短的台词。多机位拍摄，镜头之间用平滑而有动机的转场连接，动作快而清晰，故事一目了然。\n\n【情绪与主题】\n这是一个关于“没有人会被遗忘”的圣诞故事。开场是壮丽与轻松：金色的天空、舞动的极光、闪着彩虹光泽的驯鹿，圣诞老人带着一丝笑意。接着是紧张与惊险：阴森的怪物从黑暗中涌出，礼物差点掉落，巨人挡住去路。最后是温暖与感动：怪物化作漫天闪光的雪花，圣诞老人单膝跪在门前的雪地上，把礼物递给那个小朋友，小朋友开心地笑了。观众看完应该既感到心潮澎湃，又被结尾的温暖打动，像看完一部完整的圣诞电影。\n\n【开场第一帧】\n第一帧就是一个令人屏息的壮观画面：摄影机在高空与雪橇平行飞行，四头珍珠白色的巨型驯鹿在金色的阳光中奔跑于空中，毛发上流动着彩虹般的光泽，弯曲的鹿角在逆光中闪闪发亮，身后拖着长长的彩虹光尘；画面右侧是低垂在雪山上的巨大金色太阳，左上方是舞动的翡翠绿和淡紫色极光，下方是连绵的雪山和松林。没有任何空镜和铺垫。\n\n【角色一：年轻的圣诞老人（主角）】\n一位约三十五岁的男性，身材高大结实，脸庞英俊而温暖，眼角有浅浅的笑纹，留着修剪整齐的深棕色短胡子，胡子里夹着几缕早生的银白色，头发是深棕色的微卷短发，两侧剃短。他的穿搭完全不同于传统的圣诞老人，而是时髦、有态度的独立青年街头风格：头戴一顶红色粗针织毛线帽，帽顶有一个蓬松的白色毛球；鼻梁上架着一副细金属圆框复古眼镜，镜片带淡淡的琥珀色；左耳戴着两个小银耳环，脖子上挂着一条细银链；身穿一件宽松的复古深红色灯芯绒工装夹克，衣领和袖口是奶白色的羊羔绒，夹克上缝着几个小小的刺绣补丁（雪花、星星和驯鹿剪影，没有任何文字）；里面是一件奶油色高领粗麻花针织毛衣；下身是宽松的橄榄棕色工装阔腿裤，裤脚塞进一双厚底黑色系带短靴；双手戴着露指的深红色针织手套，手背上有小小的星星纹身；身上斜挎一个复古帆布邮差包。\n气质：自信、温柔、带一点玩世不恭的幽默，像一个会滑板、会弹吉他的酷大哥，但在关键时刻非常勇敢可靠。\n装备：一根约一米长、红白螺旋条纹的拐杖糖造型手杖，杖头会发出温暖的金色光芒；雪橇前方挂着一串大金色铃铛；邮差包里装着几颗会发光的金色圣诞装饰球。\n\n【角色二：四头巨型飞天驯鹿】\n四头巨型驯鹿，每一头肩高约三米，比普通驯鹿大得多，身形优雅而强壮，四头成两排拉着雪橇。它们的毛色是纯净的珍珠白，但在光线下会泛出彩虹般的虹彩光泽：随着角度和光线变化，毛发上流动着淡淡的粉色、金色、薄荷绿、天蓝色和淡紫色，像珍珠贝壳内壁或肥皂泡表面的光泽，在阳光下闪闪发亮。它们的鹿角极其美丽：又长又宽，先向后、再向上优雅地弯曲成层层叠叠的弧线，像一顶顶精雕细琢的水晶王冠，鹿角尖端带着微微的白金色光芒，枝杈上挂着细小的冰晶。眼睛是温柔的深琥珀色，长长的睫毛上挂着雪花，鼻孔呼出一团团白雾。它们戴着深红色的皮革挽具，挽具上镶着一排小金铃。飞行时，四条腿像在空中奔跑一样有节奏地踏动，每一步蹄下都踏出一圈闪光的彩虹光尘，身后拖着长长的、闪烁的彩虹光带。\n\n【雪橇】\n一辆小巧的复古木质雪橇车，只够坐一个人，车身是深红色的老木头，边缘镶着磨旧的金色雕花，前方挂着两盏黄铜小油灯，灯光温暖摇曳；座位上铺着一条红绿格子羊毛毯，车尾放着一个已经几乎空了的帆布礼物袋。圣诞老人始终坐在这辆小雪橇里驾驭驯鹿，只有在关键时刻才会站起身或探出身子。\n\n【雪橇驾驶细节】\n圣诞老人驾驭驯鹿的动作要熟练而帅气：他用一只手轻轻抖动缰绳，驯鹿就会加速；身体向左或向右倾斜，雪橇就随之转弯；急转时他会单脚踩住雪橇前沿，像冲浪一样稳住身体。黄铜油灯随着雪橇的晃动来回摇摆，格子毛毯的一角在风中翻飞，礼物袋里仅剩的几张包装纸被风吹出，在空中闪闪发光。驯鹿与雪橇之间的缰绳始终清晰可见，四头驯鹿的步伐整齐一致。\n\n【角色三：小朋友和妈妈】\n一个小朋友，戴着一顶红色毛线帽，穿着厚厚的燕麦色冬季外套，围着一条格子围巾，脸蛋被暖气烘得红扑扑的。平安夜，小朋友在小镇边缘一栋温暖的木屋里，趴在结满冰花的窗边望着天空，有些失落，因为今年好像没有人记得自己。妈妈在屋里温暖的灯光下准备晚餐，她穿着一件米色毛衣，系着围裙，表情温柔。小镇始终安宁祥和，所有的追逐都发生在远处的山谷和天空中。\n\n【极光细节】\n极光是这部影片最梦幻的背景：巨大的光帘从天空的一端延伸到另一端，像被风吹动的丝绸一样缓慢地起伏、折叠和舒展；底部是明亮的翡翠绿，向上逐渐过渡成青绿、淡紫和粉红；光帘的边缘有细细的垂直光线，像竖琴的琴弦一样闪烁。极光的光芒映在雪山、冰湖和驯鹿的白色毛发上，让整个画面带上一层淡淡的梦幻色彩。当巨人化作雪花时，极光像在回应一样变得更亮、舞动得更快，天空仿佛在为圣诞老人欢呼。\n\n【怪物一：冰霜幽影】\n一大群从黑暗的松林里升起的阴森生物，每一只大约两米长，身体像被风吹散的黑色冰雾和破布，边缘不断飘散成细细的黑烟和冰晶；它们没有清晰的五官，只有一张模糊的长脸和两只发着冰蓝色冷光的眼睛；手臂细长，末端是一根根细长的冰棱手指。它们在空中像破旗一样扭动飞行，发出尖细的嘶嘶声，成群结队地追赶雪橇。被金光碰到时，它们会瞬间化作一团闪光的白色雪花，轻轻飘散在空中。\n\n【怪物二：黑冰巨人】\n一个从山谷入口处的冰湖中破冰而出的巨型怪物，高约四十米，身体由黑色的冰块、冻住的岩石和扭曲的枯松树干组成，全身布满发着冰蓝色光的裂纹，肩膀和背上长着一排排尖锐的冰柱，头部像一块巨大的碎冰岩，嘴巴是一排参差的冰牙，眼睛是三颗冰蓝色的光点。它的动作缓慢而沉重，每一步都让冰面碎裂，它伸出巨大的手掌想把空中的雪橇扫落。它的弱点是胸口一道最大、最亮的发光裂缝。\n\n【近景细节】\n圣诞老人：眼镜片上映着极光和太阳的倒影；红色毛线帽的毛球在风中抖动；灯芯绒夹克的纹理在阳光下清晰可见，羊羔绒领子上沾着雪花；露指手套握紧缰绳时，手背上的星星纹身和银戒指一闪；他笑起来时眼角的笑纹和胡子里的几缕银白色在金光中格外温暖。\n驯鹿：毛发近看是一根根半透明的白色细毛，每一根都在光线中折射出不同的彩虹色；鹿角表面有细腻的纹理和一层薄薄的冰晶，尖端的白金色光芒像晨星；呼出的白雾在金光中变成金色。\n礼物：一个小小的方形礼物盒，深绿色包装纸，系着一条红色丝带蝴蝶结，挂着一张手写的小卡片，丝带上有微微的金色光点。\n邮差包：旧旧的燕麦色帆布，边角磨得发白，包盖上别着一枚小小的金色铃铛徽章，打开时里面透出几颗装饰球温暖的金光。\n冰霜幽影近看：身体边缘的黑雾像墨水滴进水里一样缓缓散开，冰蓝色的眼睛里有细小的冰晶在旋转，冰棱手指半透明，内部有淡淡的蓝光流动，但它们的形象只是阴森而神秘，干净而梦幻。\n\n【场景】\n北极圈内的平安夜。冬季的太阳几乎不升起也不完全落下，此刻正低低地悬在远处雪山的地平线上，天空呈现出漫长而明亮的黄金时刻：靠近太阳的一侧是浓郁的金色、橙色和玫瑰粉色的晚霞，越往高处越过渡成清澈的深青色和宝蓝色；而在天空的另一侧和头顶上方，巨大的极光像丝绸帘幕一样舞动，颜色是翡翠绿、青绿、淡紫和粉红。下方是连绵起伏的雪山、覆盖白雪的松林、一个结冰的大湖和一条通向山谷的蜿蜒冰河。山谷深处有一个小小的雪中小镇，木屋的窗户透出暖黄色的灯光，屋顶上冒着袅袅炊烟，小镇中央有一棵挂满彩灯的大圣诞树。空气中飘着细小的雪花，在阳光中像金粉一样闪闪发光。\n\n【小镇与小木屋细节】\n小镇由几十栋尖顶木屋组成，屋顶积着厚厚的白雪，屋檐挂着一排排冰柱和暖黄色的小灯串，街道上铺着干净的白雪，路灯是复古的铸铁灯柱。小朋友家的小木屋在小镇边缘，门口挂着一个松枝花环，门廊上有一盏暖黄色的小灯，门前有一个半埋在雪里的木栅栏和一个歪歪的小雪人，窗户是四格木窗，玻璃上结满了漂亮的冰花，窗内透出台灯的暖光。\n\n【画面与调色】\n好莱坞现代奇幻冒险大片风格，ARRI Alexa 65 摄影机配变形宽银幕镜头，IMAX级别的宏大画面，整体明亮、通透、梦幻。调色：经典好莱坞橙青色调，黄金时刻浓郁的金色、琥珀色和玫瑰粉高光，深青色和宝蓝色的暗部，极光的翡翠绿和淡紫色作为点缀色，高动态范围，暗部保留丰富细节，绝不灰暗。光线：太阳的低角度逆光和侧光在驯鹿、雪花和人物轮廓上描出金色的光边，极光在雪地和人物脸上投下淡淡的绿紫色反光，雪橇油灯和小镇窗户的暖黄色光点缀其中。镜头质感：水平的变形镜头光晕、椭圆形焦外光斑、空气中飘浮的雪花形成闪闪发光的前景、细腻的胶片颗粒、轻柔的高光光晕。\n\n【色彩分级细节】\n高光：温暖的金色和琥珀色，集中在太阳、驯鹿毛发边缘、雪花和金色魔法光芒上。\n中间调：柔和的玫瑰粉与暖橙色，雪山和雪地呈现出被夕阳染色的粉金色层次。\n暗部：深青色和宝蓝色，松林和怪物的阴影中依然保留细节。\n点缀色：极光的翡翠绿和淡紫，驯鹿的彩虹虹彩，圣诞老人的深红色夹克与帽子。\n质感：模拟柯达2383电影胶片的颗粒与色彩，整体饱和而不艳俗。\n\n【驯鹿的电影摄影（重点）】\n1. 侧面平行跟拍：摄影机与四头驯鹿并排飞行，太阳在它们身后，白色毛发边缘被描出一圈彩虹光晕，鹿角在逆光中像水晶一样透亮。\n2. 超近景慢动作：领头驯鹿的侧脸和眼睛，睫毛上的雪花，毛发在风中波动，彩虹光泽从粉色流动到金色再到天蓝色。\n3. 仰拍：从雪橇下方仰望四头驯鹿从镜头上方飞过，极光在它们身后舞动，蹄下洒落的彩虹光尘像流星雨一样落向镜头。\n4. 剪影：四头驯鹿和小雪橇从巨大的低垂太阳前飞过，弯曲的鹿角形成层层叠叠的优美剪影。\n5. 环绕：摄影机围绕领头驯鹿缓慢环绕半圈，完整展示鹿角向后再向上的优雅弧线。\n\n【魔法光效设计】\n圣诞老人的所有魔法光芒都是温暖的金色，像烛光和阳光的结合：铃铛的光环是一圈薄而明亮的金色光波，边缘带着细小的星光；拐杖划出的光弧像一道道金色的丝带，在空中停留半秒后化作闪光的粉尘；装饰球的光芒最强，像一颗小小的太阳。驯鹿的光芒是彩虹色的：鹿角尖端的白金色光点、蹄下的彩虹光尘和身后长长的彩虹光带。怪物的光芒则是冷冷的冰蓝色。金色、彩虹色和冰蓝色三种光在画面中形成清楚的对比，观众一眼就能分辨温暖与寒冷、希望与阴影。\n\n【风与环境】\n高空的风把雪花吹成一道道闪光的斜线，圣诞老人的毛线帽毛球和夹克下摆在风中不停抖动；驯鹿的鬃毛和挽具上的小金铃在风中摇晃；松林的树梢在怪物升起时剧烈摇摆，积雪成片滑落；冰湖破裂时，冰块和湖水在金光中溅起闪亮的水雾；小镇里一切安静祥和，炊烟笔直地升起，雪花缓缓飘落，与空中的激烈形成鲜明对比。\n\n【光影随时间变化】\n开场时太阳在画面一侧，金光铺满天空，极光在另一侧舞动；松林上空出现怪物时，画面下方被阴影笼罩，但天空依然明亮；巨人升起时，它巨大的黑色身影短暂挡住太阳，形成一道震撼的剪影，太阳的金光从它身体边缘迸射而出；巨人化作雪花后，金光穿过漫天飘落的雪花，极光变得更加明亮；结尾在小木屋前，门内暖黄色的灯光与天空的金色、极光的绿紫色交织在一起，温暖而梦幻。\n\n【节奏曲线】\n0–5秒：壮丽开场与故事目标（礼物和有些失落的小朋友）；5–11秒：怪物涌出，紧张升级；11–14秒：礼物差点掉落，1秒慢动作接住，全片第一个高潮；14–23秒：黑冰巨人挡路，空中对决；23–26秒：巨人化作漫天雪花，视觉最高潮；26–30秒：温暖的送礼结尾。\n\n【逐秒镜头与动作】\n0–3秒：壮观的空中平行跟拍，四头彩虹光泽的白色驯鹿拉着小雪橇飞过金色的天空和舞动的极光；镜头推近雪橇，圣诞老人一手握着缰绳，一手托着最后一个小礼物盒，低头看了一眼手写卡片，嘴角一笑，用英语轻声说：\"Hold steady, boys. One more stop.\"\n3–5秒：从卡片匹配剪辑到山谷小镇：温暖的小木屋里，小朋友趴在结满冰花的窗边，望着空荡荡的天空，轻轻叹了一口气，窗玻璃上起了一小片雾气，身后的妈妈在灯光下准备晚餐。\n5–8秒：回到空中，下方黑暗的松林里突然升起一大群冰霜幽影，冰蓝色的眼睛成片亮起，像一股黑色的潮水向雪橇涌来；驯鹿们扬起头，圣诞老人收起笑容，推了推眼镜。\n8–11秒：圣诞老人站起身，用力摇响雪橇前方的大金色铃铛，“叮——”一声清亮的铃声，一圈金色的光环光波从雪橇向四周扩散，第一波幽影被光环扫过，瞬间化作漫天闪光的雪花。\n11–14秒：更多幽影从两侧扑来，冰棱手指伸向雪橇，圣诞老人挥动拐杖手杖，划出一道道金色的光弧，把幽影一个个化作雪花；一只幽影从后方扯动了礼物袋，那份最后的礼物从车尾滑出，向下坠落。画面进入1秒的慢动作：圣诞老人纵身探出雪橇，一只手扶住车沿，另一只手在半空中稳稳接住礼物，雪花和彩虹光尘悬浮在他周围，太阳在他身后。\n14–17秒：慢动作结束，他翻身回到座位；前方山谷入口的冰湖剧烈震动，冰面裂开，黑冰巨人从湖中缓缓站起，冰块和湖水从它身上倾泻而下，它巨大的身影挡住了太阳，三只冰蓝色的眼睛亮起，发出一声低沉的咆哮。圣诞老人把礼物塞进夹克内袋，眯起眼睛，平静而坚定地说：\"Not tonight.\"\n17–20秒：他一抖缰绳，四头驯鹿低下头，鹿角发出耀眼的彩虹光芒，全速冲向巨人；巨人挥出巨大的手掌拍向雪橇，驯鹿们在千钧一发之际整体向侧面翻滚，雪橇在空中完成一个漂亮的翻转，巨掌擦着雪橇掠过，带起一阵闪光的冰雾。\n20–23秒：雪橇绕到巨人胸前，圣诞老人从邮差包里取出一颗发光的金色圣诞装饰球，像投篮一样精准地抛进巨人胸口最大的发光裂缝；装饰球在裂缝中亮起，一道金色的光从巨人体内沿着所有裂纹迅速蔓延开来。\n23–26秒：巨人僵在原地，全身被金光照亮，然后整个身体轻柔地散开，化作亿万片闪光的雪花和金色光点，像一场巨大的流星雪缓缓洒落在山谷上空；极光随之变得更加明亮，太阳的金光重新照亮整个山谷，四头驯鹿拉着雪橇从飘落的雪花中穿过。\n26–30秒：雪橇轻轻降落在小木屋前的雪地上，驯鹿的蹄子踏起一圈彩虹光尘。圣诞老人的夹克上还挂着冰霜，他走上门廊，轻轻敲了敲门。门打开，小朋友和妈妈一起站在温暖的门口灯光里，惊讶地看着他。圣诞老人单膝跪在门前的雪地上，把礼物递过去，温柔地说：\"Merry Christmas, kiddo. Nobody gets forgotten.\" 小朋友双手接过礼物，开心地笑着说：\"You came!\" 妈妈在一旁感动地微笑，圣诞老人眨了眨眼。摄影机缓缓升起拉远：小木屋温暖的门口灯光、雪地里闪耀着彩虹光泽的四头驯鹿、远处低垂的金色太阳和漫天舞动的极光，雪花在金光中轻轻飘落。\n\n【逐秒镜头语言】\n0–3秒：高空航拍平行跟拍，然后平滑推近到雪橇上的中近景。\n3–5秒：匹配剪辑，窗外向窗内的缓慢推镜，浅景深，窗上的冰花在前景虚化。\n5–8秒：从驯鹿上方俯拍松林，幽影从下方涌向镜头。\n8–11秒：以雪橇为中心的广角环绕，金色光环向镜头扩散。\n11–14秒：手持感的近景跟拍，接1秒慢动作的侧面特写和环绕。\n14–17秒：超低角度仰拍巨人从冰湖中升起，剪影挡住太阳；切到圣诞老人的面部特写。\n17–20秒：跟随雪橇冲刺的追拍镜头，翻转时摄影机随之旋转。\n20–23秒：从圣诞老人肩后越过他的手看向巨人胸口，装饰球飞入裂缝的特写。\n23–26秒：大远景，巨人在金光中化作漫天雪花，雪橇从画面前景穿过。\n26–30秒：小木屋门口的温暖中近景，正反打展示圣诞老人和小朋友的表情，最后摄影机升起拉远到全景。\n\n【对白（英语，简短，口型准确）】\n1. 约第2秒，圣诞老人（低沉、温暖、带笑意的男中音，轻声）：\"Hold steady, boys. One more stop.\"\n2. 约第16秒，圣诞老人（平静而坚定）：\"Not tonight.\"\n3. 约第27秒，圣诞老人（温柔）：\"Merry Christmas, kiddo. Nobody gets forgotten.\"\n4. 约第29秒，小朋友（惊喜，开心的笑）：\"You came!\"\n除此之外没有其他对白，没有旁白。\n\n【逐秒声音】\n0–5秒：宏大而温暖的管弦乐圣诞配乐，合唱团的哼唱和清脆的雪橇铃声，风声，驯鹿有节奏的呼吸声；切到小镇时音乐变得轻柔，只有一段孤单的钢片琴旋律。\n5–11秒：配乐转为紧张的低音弦乐，幽影尖细的嘶嘶声，金色铃铛一声清亮悠长的“叮——”，光环扩散的嗡鸣，雪花散落的细碎闪光声。\n11–14秒：光弧挥动的呼啸声，慢动作时声音变得低沉拉长，只剩心跳般的低鼓和风声。\n14–23秒：冰面碎裂的巨响，巨人低沉的咆哮，巨掌掠过的风压声，驯鹿翻滚时铃铛的叮当声，配乐全力高涨，铜管与合唱交织。\n23–26秒：巨人化作雪花时，一声温暖的魔法和弦，伴随亿万片雪花落下的闪光声，合唱团高声唱出主旋律。\n26–30秒：音乐回落为温柔的钢片琴和弦乐，雪地的踩踏声，敲门声，两人的对白，结尾以一个温暖的管弦乐和弦和轻轻的雪橇铃声收尾。\n\n【声音设计原则】\n配乐是温暖宏大的好莱坞圣诞管弦乐，带合唱团、钢片琴、竖琴和清脆的雪橇铃声，紧张时加入低音弦乐和沉重的鼓点，但始终保持温暖的冒险感；金色魔法的声音明亮而温暖，像风铃和钟声的结合；怪物的声音是冰冷的嘶嘶声、冰块的咔嚓声和低沉的咆哮；驯鹿的声音是有力的呼吸、蹄子踏空的轻响和挽具上的小金铃声。对白清晰，音乐在对白时自动压低，让每一句台词都听得清楚。\n\n【动作设计原则】\n1. 圣诞老人的招式都和圣诞元素有关：铃铛光环、拐杖光弧、装饰球。\n2. 怪物被金光碰到时只会化作闪光的雪花和金色光点，画面始终干净、梦幻、适合全家观看。\n3. 每一个动作都有清晰的起手、出招和收势，速度快但观众能看懂。\n4. 礼物始终是故事的中心：差点掉落、被接住、被藏进夹克、最后被送到小朋友手中。\n5. 驯鹿是圣诞老人的伙伴，它们的闪避、翻滚和冲刺要像一支默契的团队。\n\n【表演与情绪细节】\n圣诞老人的表演要细腻而有层次：开场看卡片时，眼神温柔，嘴角带着一丝怀念的笑；怪物出现时，他收起笑容，推眼镜的动作干脆而冷静；接住礼物后，他长出一口气，对着礼物轻轻点了点头；面对巨人时，他的眼神平静而坚定，没有一丝慌张；在门前递出礼物时，他的表情放松下来，眼里带着温暖的笑意，最后的眨眼带一点俏皮。小朋友从失落、惊讶到开心大笑，情绪转变自然真实。驯鹿也有自己的情绪：遇到怪物时竖起耳朵、甩动鹿角，降落在小木屋前时温顺地低下头，领头的驯鹿还好奇地用鼻子碰了碰门廊上的松枝花环。\n\n【摄影机与转场】\n多机位、电影级运镜：高空航拍平行跟拍、俯拍、仰拍、环绕、慢动作特写、跟随雪橇的追拍和最后的升起拉远。转场平滑而有动机：从礼物卡片到小朋友窗边的匹配剪辑、被雪花或光芒遮挡后切换、随雪橇翻滚方向的旋转转场、巨人剪影挡住太阳后的明暗转场。镜头始终让观众看清圣诞老人、驯鹿、礼物和怪物的位置关系，故事线清楚连贯。\n\n【开场与结尾的呼应】\n开场时圣诞老人低头看着礼物卡片微笑，结尾时小朋友低头看着同一个礼物盒微笑；开场是小朋友望着空荡荡的天空，结尾是同一栋小木屋的门被推开，天空中满是飘落的金色雪花和舞动的极光。首尾呼应，让整段30秒成为一个完整的圣诞故事。\n\n【物理与重量感】\n驯鹿每次踏步都有真实的肌肉起伏和鬃毛抖动；雪橇在急转和翻滚时有真实的惯性和摇晃，圣诞老人的身体随之倾斜；巨人每一个动作都缓慢沉重，冰块从它身上掉落时有真实的重量；雪花和光点以缓慢自然的弧线飘落；呼出的白雾在冷空气中迅速散开。\n\n【一致性要求】\n圣诞老人的脸、胡子、圆框眼镜、红色毛线帽、深红色灯芯绒夹克和橄榄棕阔腿裤在整段影片中保持完全一致；四头驯鹿始终是珍珠白带彩虹虹彩的毛色，鹿角形状始终相同；礼物盒始终是深绿色包装配红丝带；小朋友的红色毛线帽和燕麦色冬季外套保持一致；太阳始终低悬在地平线上，光线方向统一。\n\n【结尾定格画面】\n最后一秒像一张圣诞电影海报：画面下方是温暖发光的小木屋门口，门口的小朋友抱着礼物微笑，妈妈站在身后，圣诞老人单膝跪在门前的雪地上，身旁站着四头闪耀着彩虹光泽的白色驯鹿；画面上方是低垂的金色太阳和漫天舞动的翡翠绿与淡紫色极光，金色的雪花在空中轻轻飘落。\n\n【避免】\n不要任何文字、字幕、标志、品牌或水印，卡片上也不要出现可读的文字。除了圣诞老人、小朋友和妈妈，不要出现其他人物，也不要额外的驯鹿，驯鹿始终是四头，不要多余的肢体或鹿角。不要卡通、动漫、玩具或游戏画风，保持真实的电影实拍质感。画面不要灰暗或阴沉，整体保持明亮温暖。小镇始终安宁，所有追逐都在远处的天空和山谷中。不要传统的白色长胡子老人形象，圣诞老人始终是三十五岁左右的时髦年轻男性。",
+      "author": {
+        "name": "Bozzx.",
+        "handle": "bozzxyz",
+        "profile_url": "https://x.com/bozzxyz"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/bozzxyz/status/2127241378212315542",
+      "image": "examples/video/x-01833.webp"
+    },
+    {
+      "id": "x-01834",
+      "category": "Video",
+      "title": "Lady Kureha Painterly Samurai Duel",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic 2.5D animation in the style of fully painterly rendering, characters and environments look like gouache concept-art paintings in motion, visible brush texture on skin, cloth and buildings, flat posterized color blocks with hard-edged light shapes, matte finish, soft filmic volumetric lighting, shallow depth of field. NOT flat 2D cartoon, NO bold black outlines, NO cel-shading, NOT glossy CGI, NOT Unreal Engine, NO photorealism, no plastic skin.\n\nCHARACTER: Lady Kureha, a 10-heads-tall adult female samurai duelist. Sleek black hair in an architectural looped bun, pointed ears with red tassel earrings, plunging dark-navy halter top with gold bell charms, exposed athletic midriff, draped oversized navy sleeves, asymmetrical high-slit skirt, black geta sandals, wielding a long curved katana.\n\nSETTING: The Vermilion Moon Terrace. Stormy coastal wooden platforms and red torii frames over crashing ocean waves under cold midnight moonlight and swaying paper lanterns.\n\nCINEMATOGRAPHY & RAPID 14-CUT DUEL CHOREOGRAPHY (EXACTLY 30 SECONDS):\n00:00-00:02.0 (Shot 1 | Macro Chimes): Extreme macro close-up on the three gold bell charms at her ribcage vibrating in the gale; a sharp mechanical thumb flick clicks open the katana tsuba with a cold specular glint.\n00:02.0-00:04.0 (Shot 2 | Runway Stride): Ground-level tracking shot; black geta heels click rhythmically on wet black-lacquered planks, high-slit skirt parting along her bare leg, oversized navy sleeves billowing wide like dark wings.\n00:04.0-00:06.0 (Shot 3 | Face & Gaze): Low-angle push-in on Kureha's face; black bangs whip in the wind, red tassel earrings sway, lips parting into a razor-thin, bloodthirsty smirk.\n00:06.0-00:08.0 (Shot 4 | The Ambush): Wide shot; four armored assassins leap from the torii rafters; rain and lanterns swing wildly in the storm.\n00:08.0-00:10.5 (Shot 5 | Battoujutsu Crescent): Speed-ramp tracking; Kureha unsheathes her katana in a blinding 360-degree horizontal sweep, carving a flat-painted white crescent wind arc that severs enemy spears in half.\n00:10.5-00:12.5 (Shot 6 | Fluid Sidestep): Reverse tight cut; she pivots on one high-heeled sandal, her navy sleeves swirling in slow-motion as an enemy blade grazes inches past her exposed midriff.\n00:12.5-00:14.5 (Shot 7 | The Counter Thrust): Low-angle strike; Kureha drives the pommel of her blade into an attacker's jaw with a bone-shattering crack, sending him flying into the stormy sea below.\n00:14.5-00:16.5 (Shot 8 | Aerial Cleave): Mid-air tracking cut; she leaps off a wooden balustrade, descending with a two-handed overhead slash that cleanly parts the rain and shatters the wooden decking.\n00:16.5-00:18.5 (Shot 9 | Bell Chime Resonation): Extreme macro on the gold bells; the kinetic shockwave rings them with a high-pitched sonic chime that sends a visible distortion wave across the frame.\n00:18.5-00:21.0 (Shot 10 | Phantom Dash): Supersonic blur; Kureha weaves through the remaining two foes in a zig-zag dash, leaving flat-painted crimson ribbon trails through the dark.\n00:21.0-00:23.5 (Shot 11 | Simultaneous Collapse): Wide shot; Kureha slides to a halt with back turned; both remaining assailants collapse into the surf behind her simultaneously.\n00:23.5-00:25.5 (Shot 12 | The Blood Flick): Fluid wrist snap; Kureha flicks rainwater and blood off the steel in one crisp, effortless gesture, her draped sleeves settling heavily.\n00:25.5-00:27.5 (Shot 13 | The Sheath Click): Macro on the scabbard mouth; the katana blade smoothly glides home with a distinct metallic *chink*, locking into place.\n00:27.5-00:30.0 (Shot 14 | Poster Hero Frame): Locked extreme low-angle hero shot; Kureha stands tall on the terrace edge under the full moon, resting the sheathed nodachi on her shoulder, wind howling through her black hair as the gold bells chime softly in the stillness. Hold for 2.5 seconds.\n\nclear three-layer depth: foreground wet balustrades and lantern ropes cropped in silhouette, Kureha fully resolved in midground with maximum value contrast, background crashing ocean breakers and stormy sky dissolved in 80% nocturnal haze. Weighty natural character animation, cloth, long hair, and tassels reacting to violent coastal gales.\n\nAUDIO DESIGN: Howling ocean gale, sharp metallic sword draw shing, resonant golden bell chimes, wooden deck foot-clicks, sonic-boom air cleaves, splashing ocean spray, final scabbard click decaying into quiet wind.\n\nPROHIBITIONS (INLINE NEGATIVES): Sluggish pacing, less than 14 cuts, male chest, teenager proportions, cute expressions, photorealism, glossy CGI render, smooth 3D plastic skin, anime cel outlines, lineart, camera drift, extra limbs. 100% stylized 2D gouache painting.",
+      "author": {
+        "name": "PIXEL",
+        "handle": "itsPixieVerse",
+        "profile_url": "https://x.com/itsPixieVerse"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/itsPixieVerse/status/2127362264298590376",
+      "image": "examples/video/x-01834.webp"
+    },
+    {
+      "id": "x-01835",
+      "category": "Video",
+      "title": "The Origami Nun and the Paper Cranes",
+      "model": "Grok Imagine",
+      "prompt": "The Origami Nun\nA beautiful adult Japanese-inspired nun wearing a white and crimson origami-paper habit with intricate folded structures and delicate silver jewellery. She gracefully opens her hands as paper cranes emerge from her sleeves, transforming into magnificent living white birds. Her veil unfolds into a giant paper flower.\n\"8k with Aspect ratio 9:16. Give video watermark at the bottom right corner as 'X: \n@tappyai007\n Art' with attractive fonts and colors.\"",
+      "author": {
+        "name": "Tappy",
+        "handle": "tappyai007",
+        "profile_url": "https://x.com/tappyai007"
+      },
+      "type": "video",
+      "added": "2026-12-01",
+      "tweet_url": "https://x.com/tappyai007/status/2127082807927451987",
+      "image": "examples/video/x-01835.webp"
     }
   ]
 }
