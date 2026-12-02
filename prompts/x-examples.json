@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 1821,
+    "count": 1861,
     "by_category": {
-      "Photography": 624,
-      "Illustration & 3D": 463,
+      "Photography": 639,
+      "Illustration & 3D": 472,
       "Product & Brand": 225,
       "Food & Drink": 157,
       "Poster Design": 170,
       "UI & Graphic": 52,
-      "Video": 130
+      "Video": 146
     },
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "examples": [
     {
@@ -26274,6 +26274,646 @@
       "added": "2026-12-01",
       "tweet_url": "https://x.com/tappyai007/status/2127082807927451987",
       "image": "examples/video/x-01835.webp"
+    },
+    {
+      "id": "x-01836",
+      "category": "Illustration & 3D",
+      "title": "Watercolor Travel Sketchbook Spread Template",
+      "model": "GPT Image 2.6",
+      "prompt": "{\"aspect_ratio\": \"4:5\",\n  \"medium_and_style\": \"Open two-page travel sketchbook spread, hand-drawn ink line art with loose watercolor wash illustrations, warm vintage textured ivory paper with visible center binding crease, authentic coffee cup ring stains, and subtle watercolor splatters\",\n  \"composition\": {\n    \"left_page\": [\n      \"Top-left: Detailed ink and watercolor sketch of [PRIMARY LANDMARK] labeled with neat black cursive handwriting '[PRIMARY LANDMARK]' and a small hand-drawn arrow pointing to it\",\n      \"Top-center/right: Scenic background view of [CITY SKYLINE / NATURAL BACKDROP] and [ICONIC BRIDGE OR ARCHITECTURAL FEATURE] across water, labeled '[CITY SKYLINE]' with a small arrow\",\n      \"Middle-right: Two [ICONIC LOCAL VEHICLES] illustrated in bright colors, labeled '[LOCAL VEHICLE]' in neat handwritten cursive\",\n      \"Bottom-left: Close-up sketch of [SIGNATURE LOCAL DRINK] in a cup alongside [SIGNATURE LOCAL PASTRY / FOOD], labeled '[DRINK / FOOD LABEL]' in cursive\"\n    ],\n    \"right_page\": [\n      \"Top header: Large expressive black brush-calligraphy title '[FAMOUS DISTRICT / SQUARE]' with subtle underline flourishes, plus a smaller cursive note '[SECONDARY PARK / AREA]' with an arrow in the top-right corner\",\n      \"Main illustration: Vibrant, bustling street-level scene of [FAMOUS DISTRICT / SQUARE] filled with glowing colorful billboards, neon signs reading '[CITY]', '[DISTRICT]', and 'Welcome to [CITY]!', towering skyscrapers, pedestrians walking, and [ICONIC LOCAL VEHICLE] driving along wet, reflective pavement\"\n    ]\n  },\n  \"lighting_and_palette\": \"Warm nostalgic daylight tones on the left page balanced with vibrant neon reds, yellows, blues, and warm street reflections on the right page, grounded by earthy sepia coffee stains and aged cream paper texture\",\n  \"camera_and_framing\": \"Top-down flat-lay view of the open journal spread filling the entire 4:5 frame, crisp ink outlines, organic hand-painted watercolor bleed\"\n}",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2127621085160223115",
+      "image": "examples/illustration-3d/x-01836.webp"
+    },
+    {
+      "id": "x-01837",
+      "category": "Photography",
+      "title": "Eraser Revealing a Golden Sunrise on Night Paper",
+      "model": "GPT Image",
+      "prompt": "Create a square surreal editorial photograph: one white eraser at the end of an erased trail on midnight-blue paper. The trail reveals a luminous golden sunrise with tiny clouds, as if erasing night itself. Credible paper fibers and eraser crumbs, soft side lighting, restrained blue and amber palette. One clear metaphor, no people or brands. Small Ksa8Turky signature. 1:1.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/ksa8Turky/status/2127870363090735552",
+      "image": "examples/photography/x-01837.webp"
+    },
+    {
+      "id": "x-01838",
+      "category": "Illustration & 3D",
+      "title": "Ornate Retro-Sunset Filigree Octopus",
+      "model": "Seedream 5 Pro",
+      "prompt": "A close-up, high-detail digital art piece featuring an octopus with a surreal, ornate aesthetic. The octopus skin is a blend of retro sunset colors—burnt orange, coral pink, dusky rose, golden yellow, and faded teal—decorated with intricate filigree and swirling patterns, lavishly accented with glitz, sparkling glitter, and glossy highlights. Its large, expressive eye is a warm amber color. The tentacles are curled in fluid, dynamic shapes, showcasing detailed suckers with a soft, glowing texture and a lustrous sheen. The background is abstract and ethereal, with soft retro sunset-hued light refractions and a sense of depth, creating a dreamlike, underwater atmosphere with a focus on luxury, sparkle, and organic complexity.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/heathergreen/status/2127945856070361472",
+      "image": "examples/illustration-3d/x-01838.webp"
+    },
+    {
+      "id": "x-01839",
+      "category": "Illustration & 3D",
+      "title": "Colored-Pencil Red Squirrel Holding Hot Cocoa",
+      "model": "GPT Image 2",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 4:5 的彩色铅笔手绘插画，画在浅灰白色的素描纸上，纸面有细细的颗粒，背景大面积留空，什么都不画。画面正中是一只小动物，正面朝着我们，蹲坐着，占画面高度的七八成，用两只小爪子在胸前捧着一杯热饮。整只动物都是彩铅一层层叠出来的：短促密集的排线顺着毛的走向排，能清楚看到一根根铅笔笔触和纸面颗粒透出来的小白点，边缘的毛蓬松、发散，不勾硬轮廓线。颜色以暖橙、赭石、红棕为主，深处叠一点深褐，肚子和胸口浅一些，接近奶油色。眼睛是两颗小小的黑豆，表情安静、有点呆，几根细细的深色胡须向两侧伸出。杯子画得简单，白色或浅色的小杯，杯口一圈细细的彩色边，杯上不画字和图案，杯口飘一两缕很淡的热气。光线是柔和的室内漫射光，没有明显投影，只在身体下方有一点淡淡的灰影。暖色主体配大片冷灰白空底，安静、暖、可爱，像手账里夹的一张小画。不是水彩，不是 3D，不是照片，不是光滑的数码画。不要背景场景、桌子、文字、签名和水印。\n\nNew subject:\n【主体】一只红松鼠，耳尖有两小撮深色簇毛，蓬松的大尾巴从身后绕到身体一侧。它两只小爪子捧着一只圆圆的白色小马克杯，杯口一圈细细的深蓝边，杯里是深棕色的热可可，上面浮着两颗白色的小棉花糖。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/static_stare/status/2127759654809637306",
+      "image": "examples/illustration-3d/x-01839.webp"
+    },
+    {
+      "id": "x-01840",
+      "category": "Illustration & 3D",
+      "title": "Gouache Night Street Corner After the Rain",
+      "model": "GPT Image 2",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 9:16 的平涂数码水粉城市夜景插画，雨刚停的深夜，大约晚上十点多。机位略高，像从街对面二楼斜着看过去，画面上方大半是一处街角的老房子，墙面是被雨打湿的灰褐、灰蓝色，砖缝和窗框画得细密。楼上二十来扇窗，大约一半还亮着暖黄色的灯，能看到窗里小小的、安静的生活片段，比如有人在看书、晾着衣服、桌上一盏台灯，另一半已经黑了；阳台上有几盆绿植。一楼有一家小店还亮着，暖黄的光从橱窗里铺出来，是全画最亮的地方，招牌只用色块，不写字。画面下方约四分之一是湿漉漉的路面和人行道，积着几块水坑，倒映着窗户和店里的暖黄灯光，拉成一条条晃动的长倒影；屋檐和雨棚还挂着水珠往下滴，空气里飘一层很薄的湿雾。天空是深蓝色，没有雨丝，也没有雪。街上最多只有一两个人，收着伞慢慢走，或者站着不动，整条街几乎是空的。笔触是数码水粉平涂，色块清楚，边缘略软，带一点细颗粒，细节多但不乱。深蓝冷调包住满窗暖黄，安静、湿、有点困，像一天快结束的时候。不是照片，不是 3D。不要下雨的雨丝，不要雪，不要任何文字、招牌字、签名和水印。\n\nNew subject:\n【主体】老城区一个三岔路口，一栋四五层的转角老楼，外墙是旧瓷砖和水泥，窗户是老式铁框窗，有的窗外装着防盗网和晾衣杆，挂着几件没收的衣服。一楼转角是一家还亮着灯的小面馆，门口立着一块空白灯箱，玻璃门上蒙着水汽。一个人收着伞站在面馆门口，路边停着一辆旧自行车。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/static_stare/status/2127726024477561162",
+      "image": "examples/illustration-3d/x-01840.webp"
+    },
+    {
+      "id": "x-01841",
+      "category": "Illustration & 3D",
+      "title": "Ink-and-Watercolor Sea Otter Napping",
+      "model": "GPT Image 2",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张正方形 1:1 的墨线水彩绘本插画，「午睡小动物」系列的一页。画面贴得很近，一只小动物几乎占满画面的六七成，身体顺着对角线斜躺，从左下伸到右上，头在右上方。它睡得很沉：眼睛闭成两道向下弯的短弧线，嘴角放松，小爪子随意搭着，表情又软又满足。用黑色毛笔墨线勾形，线条松、快、断断续续，粗细随手变化，只勾外轮廓、爪子和五官，不把每根毛都画出来。水彩是湿画法平铺，颜色在纸上自然晕开，带水渍边、颗粒沉淀和轻微的纸纹，主体身体用暖棕、奶白、淡粉这类暖色，脸颊和耳朵里有一点粉红。主体周围紧贴着留一圈不规则的白纸边，像一圈光把它和背景隔开。背景是大片冷调的蓝绿、灰绿水彩，干湿交错、有深有浅，点缀几片用墨线勾边的深绿叶子或小物件，零星留白像水面反光。光线柔和均匀，像中午透过薄云的散射光，没有强烈的影子。冷蓝绿包着中间一团暖棕，整张安静、暖萌、困。不是 3D，不是照片，不是厚涂，不是平滑的数码矢量。画里只有这一只小动物，不要文字、对话框、「Zzz」符号、签名和水印。\n\nNew subject:\n【主体】一只小海獭仰面漂在蓝绿色的水面上睡午觉，圆圆的肚皮朝天，两只小前爪抱着一枚浅粉色的小扇贝壳放在肚子上，尾巴尖翘出水面一点。背景就是水，水面上漂着两三片深绿色的海藻，海獭身边一圈细细的水纹。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/static_stare/status/2127701823091830931",
+      "image": "examples/illustration-3d/x-01841.webp"
+    },
+    {
+      "id": "x-01842",
+      "category": "Illustration & 3D",
+      "title": "Giant Stone Head in a Wheat Field Matte Painting",
+      "model": "GPT Image 2",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 4:5 的奇幻数字绘景，笔触粗放，能看到大块的刷痕、刮刀感和干笔擦出的边缘，远处概括、近处松散，不追求细节写实。天空占画面上半部，是翻滚堆叠的大团积云，云的亮面是灰白，暗面是冷灰蓝，右侧云缝里透一点很淡的粉紫。画面中部偏右，一件体量大得离谱的远古巨物沉默地躺在山脊或地形上，轮廓压进云里，颜色是深冷灰，和远山几乎融在一起，只在边缘被天光勾出一点亮。画面中下部偏左，巨物脚下有一座很小的村庄，只有十几栋尖顶小房子，被一块从云缝漏下来的暖赭石色阳光照亮，是全画最暖的地方，用来对比出巨物的尺度。前景是一大片斜坡，橄榄绿和赭黄色的草地，夹着几道反光的浅灰色积水或残雪条纹，顺着坡往画面深处引。整体是冷灰蓝、灰绿为主，前景和村庄一点暖赭黄。纵深很强：前景坡地、中景村庄、远景巨物和云三层。苍凉、安静、古老，像一个很久没人讲的传说。不是照片，不是 3D 渲染，不是动漫赛璐璐。画面里看不清人，不要文字、签名和水印。\n\nNew subject:\n【主体】一颗巨大的古老石像头颅侧倒着半埋在起伏的麦田里，只露出额头、闭着的眼睛和半边鼻梁，石面长满青苔、裂着缝，比旁边的村子高出好几倍。村庄就在石像头下巴旁边，前景的坡地换成一片金黄和赭色的麦田，麦田里几道浅灰的田间小路代替积水条纹。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/static_stare/status/2127665628496515418",
+      "image": "examples/illustration-3d/x-01842.webp"
+    },
+    {
+      "id": "x-01843",
+      "category": "Illustration & 3D",
+      "title": "Pen-and-Wash Hedgehog Asleep in a Yarn Basket",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n\n【画面风格】一张接近正方形的钢笔淡彩绘本插画，像手绘儿童绘本里的一页。用深褐色钢笔线勾轮廓，线条有点抖、粗细不均，水彩在线框里平平地铺开，能看到水痕、颜色边缘的深色积水和纸面纹理，局部留一点白纸没涂满。场景是冬天午后小屋的一角：右边是一座红砖壁炉，砖缝留白，炉膛里烧着一团橙黄的火，火苗用几笔黑线勾出外形；左上是一扇木格窗，窗外是浅灰蓝的阴天，零星飘着大片雪花；地上铺一块红黄格纹的旧地毯，墙面是赭石和暗绿色。主体是一只圆滚滚的小动物，放在画面中部偏左，侧身对着炉火，闭着眼睛睡着，表情放松，造型简单，五官只用几根线和小点。火光从右侧照过来，把主体朝火的一侧染成暖橙色，背火的一侧偏冷灰。整体是砖红、赭石、橙黄为主，窗外一点灰蓝和墙上的暗绿压住。慵懒、暖和、吃饱了想睡。不是 3D，不是厚涂，不是照片。不要人物，不要被子、碗和杯子，不要文字、签名和水印。\n\nNew subject:\n\n【主体】一只小刺猬蜷在壁炉前的一只编织毛线篮里睡觉，篮子里塞着几团砖红和芥末黄的毛线球，一根毛线垂到地毯上，刺猬背上的刺用短短的钢笔线一根根画出，只有小鼻尖搭在篮沿上。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/static_stare/status/2127260098502488433",
+      "image": "examples/illustration-3d/x-01843.webp"
+    },
+    {
+      "id": "x-01844",
+      "category": "Photography",
+      "title": "Y2K Digicam Christmas Living Room Portrait",
+      "model": "GPT Image 2.5",
+      "prompt": "Style: Dreamy Y2K Christmas Editorial, cozy Korean winter fashion photography, nostalgic 2000s digicam aesthetic, soft candid holiday snapshot.\n\nShot: Medium-full seated portrait, slightly high camera angle, 35mm lens, direct soft camera flash, subtle film grain, slightly faded vintage finish.\n\nHair/outfit: Young woman with long, naturally flowing dark chocolate-brown hair, soft face-framing strands. Oversized fluffy white bunny-ear hat with two long floppy ears, white knitted off-shoulder mini dress, delicate white fuzzy leg warmers and cozy winter accessories. Natural rosy makeup, soft pink glossy lips.\n\nPose/face expression: Sitting sideways on a plush white chair, one knee bent, one hand gently supporting her cheek, the other resting casually on her knee. Calm, dreamy, slightly pouty expression looking directly at the camera.\n\nSetting/light: Cozy Christmas living room, large lush green Christmas tree directly behind her decorated with red-and-white striped ornaments, candy canes, plush Santa decorations and warm fairy lights. Wrapped red Christmas presents with champagne satin ribbons in the foreground. Soft indoor lighting with direct vintage flash.\n\nPalette/framing: Deep Christmas green, creamy white, burgundy red, champagne beige. Muted nostalgic colors, soft shadows, realistic textures. Vertical 3:4 composition.\n\nNegative: Extra bunny hats, duplicate ears, extra limbs, distorted hands, oversized head, tiny body, cartoon appearance, artificial skin, excessive blur, messy Christmas decorations.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/antrospike/status/2127832606637256951",
+      "image": "examples/photography/x-01844.webp"
+    },
+    {
+      "id": "x-01845",
+      "category": "Photography",
+      "title": "Chalet Fireplace Winter Knit Editorial",
+      "model": "GPT Image 2.5",
+      "prompt": "Style: Luxury winter editorial\nShot: Medium shot, 50mm lens, warm fireplace light with cool snowy window\nHair/outfit: Young woman in her mid-20s, blonde hair in a loose low braid, cream cashmere knit set with a long cream wool coat draped over her shoulders, gold hoops\nPose/face expression: Sitting on a sheepskin rug hugging one knee. Soft dreamy smile\nSetting/light: Wood-and-stone chalet living room with a roaring fireplace and a snowy window\nPalette/framing: Cream, warm wood, fire amber. Vertical 3:4.\nNegative: no text, no watermark, no signature, no extra fingers, no cartoon look, no real fur depiction.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/antrospike/status/2127881675744911417",
+      "image": "examples/photography/x-01845.webp"
+    },
+    {
+      "id": "x-01846",
+      "category": "Photography",
+      "title": "Sage Techwear Street Crossing Editorial",
+      "model": "GPT Image 2.5",
+      "prompt": "Style: Techwear street fashion\nShot: Wide-angle full-body, 24mm lens, bright overcast daylight\nHair/outfit: Young woman in her mid-20s, blonde hair in a sleek low ponytail under a sage cap, layered sage technical jacket with a high collar over a white tee, wide pleated charcoal trousers, chunky grey sneakers\nPose/face expression: Mid-stride across a wide crossing, one hand holding her jacket strap. Cool focused gaze\nSetting/light: Busy city crossing with blurred figures and glowing signs (no readable text)\nPalette/framing: Sage, charcoal, white. Vertical 3:4.\nNegative: no text, no readable signs, no brand logos, no watermark, no signature, no extra fingers, no cartoon look.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/antrospike/status/2127825058123186178",
+      "image": "examples/photography/x-01846.webp"
+    },
+    {
+      "id": "x-01847",
+      "category": "Photography",
+      "title": "Couture Hoop Skirt on Seamless Paper",
+      "model": "GPT Image 2.5",
+      "prompt": "Style: Conceptual couture editorial\nShot: High-angle full-body, 35mm lens, soft overhead studio light\nHair/outfit: Young woman in her mid-20s, blonde hair in a high bun with a thin black ribbon, white satin long-sleeve bodice with a high neckline and a huge matte-black structured hoop skirt\nPose/face expression: Crouching with the skirt spread in a perfect circle around her. Playful serene gaze up at the lens\nSetting/light: Light-grey seamless paper floor\nPalette/framing: White, matte black, grey. Vertical 3:4.\nNegative: no text, no watermark, no signature, no extra fingers, no cartoon look, no clutter.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/antrospike/status/2127862802174071003",
+      "image": "examples/photography/x-01847.webp"
+    },
+    {
+      "id": "x-01848",
+      "category": "Photography",
+      "title": "Black Military Jacket Crosswalk Flash Shoot",
+      "model": "Nano Banana 2",
+      "prompt": "A high-angle medium shot captures a confident young woman in her early 20s posing dynamically on a textured crosswalk, showcasing striking model-like features and strong body language. She wears a structured black military-style jacket with satin embellishments and polished metal buttons, paired with high-waisted black shorts detailed with decorative studs and a wide statement belt that adds metallic definition to her waist. Black leather knee-high boots with buckled straps complete the look. Her long dark hair flows naturally around her face, while bold makeup with defined brows and dark eyeliner enhances her features. Shot with a crisp, focused lens and direct flash, the image delivers a minimalist yet commanding fashion aesthetic with an edgy. contemporary atmosphere.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127787305989546464",
+      "image": "examples/photography/x-01848.webp"
+    },
+    {
+      "id": "x-01849",
+      "category": "Photography",
+      "title": "Wolf-Cut Woman on a Vintage Car Bumper at Night",
+      "model": "Kling Image 4.0",
+      "prompt": "Realistic 8K vintage editorial photograph of a beautiful young East Asian woman sitting casually on the front bumper of a classic vintage car at night.\n\nCharacter Appearance: A young East Asian woman with delicate natural facial features, fair skin with subtle freckles, soft dark brown eyes, a small nose, naturally full lips, and a calm, slightly serious expression. She has a relaxed, effortlessly cool appearance.\n\nHairstyle: Medium-length, messy layered light chestnut-brown hair with a shaggy wolf-cut shape, soft uneven bangs falling naturally across her forehead, slightly tousled texture, and individual flyaway strands.\n\nOutfit: An oversized plain black vintage T-shirt, loose-fitting faded blue denim jeans with a relaxed baggy silhouette, and classic black-and-white retro sneakers. Minimal accessories and no visible branding.\n\nPose & Composition: She is sitting on the front bumper of an old classic American vintage car, facing the camera. Her legs are comfortably spread apart, knees bent, feet resting on the ground, and both hands hanging naturally between her knees. Her shoulders are slightly forward, creating a relaxed candid pose. She looks directly into the camera with a subtle, effortlessly confident expression. Capture her entire body, including both shoes and the front of the car.\n\nEnvironment: A quiet nighttime street with a dark, almost black background. An old vintage American car with a prominent chrome grille, rectangular front details, and large round headlights positioned behind her. The headlights and chrome surfaces reflect the camera flash.\n\nPhotography Style: Authentic late-1990s and early-2000s analog film photography, nostalgic underground street-fashion editorial, direct harsh on-camera flash, warm amber highlights, deep black shadows, visible 35mm film grain, slight color noise, imperfect candid framing, subtle photographic imperfections and authentic film texture.\n\nColor Grading: Rich warm golden-brown tones, muted denim blue, slightly faded blacks, vintage yellow highlights, natural warm skin tones, nostalgic cinematic color palette.\n\nImage Quality: Ultra-photorealistic 8K resolution, extremely detailed natural skin texture, visible pores, realistic facial features, individual hair strands, authentic fabric texture, realistic hands and fingers, professional fashion photography, sharp subject focus.\n\nImportant: The subject must clearly look East Asian. Preserve realistic human anatomy and natural body proportions. No plastic skin, no excessive makeup, no beauty filters, no artificial posing, no CGI, no illustration, no extra people, no duplicate limbs, no text, no logos, no watermark.",
+      "author": {
+        "name": "𝗦𝗮𝗻𝗶𝗮",
+        "handle": "saniaspeaks_",
+        "profile_url": "https://x.com/saniaspeaks_"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/saniaspeaks_/status/2127752094761586887",
+      "image": "examples/photography/x-01849.webp"
+    },
+    {
+      "id": "x-01850",
+      "category": "Illustration & 3D",
+      "title": "Stained-Glass Shard Picture Template",
+      "model": "GPT Image 2.6",
+      "prompt": "[＊＊＊]\nすべてが色ガラスの欠片でできている。\nガラス絵。\nアスペクト比は縦長（4:5）で描画",
+      "author": {
+        "name": "カーブミラー",
+        "handle": "kabumira862571",
+        "profile_url": "https://x.com/kabumira862571"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/kabumira862571/status/2127929286464340171",
+      "image": "examples/illustration-3d/x-01850.webp"
+    },
+    {
+      "id": "x-01851",
+      "category": "Photography",
+      "title": "Red Velvet Christmas Dress by the Fireplace",
+      "model": "Nano Banana 2",
+      "prompt": "photorealistic glamorous Christmas photoshoot.  \n\nSubject:   She has a warm gentle smile, looking directly at the camera.  Outfit: An elegant, tasteful Santa-inspired Christmas dress for women, mid-thigh length, in rich red velvet with thick white faux-fur trim along the neckline, cuffs, and hem. Long fitted sleeves, classic Santa hat with white faux-fur trim and pom-pom, black belt with gold buckle, and elegant black boots.  Pose: Sitting gracefully on a plush cream shag carpet, legs elegantly tucked to one side, one hand resting lightly on the carpet beside her, the other hand resting gracefully in her lap, upright and poised.  Setting: An upscale cozy luxury living room at Christmas. A large decorated Christmas tree on the left with red and gold ornaments, warm glowing string lights, and garland. A lit marble fireplace on the right with a warm glowing fire, stockings, and festive decor. Wrapped gifts and a small round side table nearby. Soft cream walls and elegant holiday decor.  Lighting: Warm, soft, and cinematic. Warm glow from the lit fireplace mixed with soft festive bokeh from the Christmas tree lights, gentle highlights on her hair and the faux-fur trim.  Composition: Full-length / three-quarter-length environmental portrait, eye-level framing, subject centered, sharp focus on her, softly blurred festive background.  Style: High-end editorial photography, glamorous, warm, festive, polished, ultra-detailed, natural skin texture.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127960967908864199",
+      "image": "examples/photography/x-01851.webp"
+    },
+    {
+      "id": "x-01853",
+      "category": "Illustration & 3D",
+      "title": "Gold-Leaf and Plaster Frosted Fruit Relief",
+      "model": "GPT Image 2.5",
+      "prompt": "Mixed-media relief still life, tall 9:16 vertical composition, extreme macro crop on a luxurious texture-art panel. Full bleed, no text, no frame, no border.\n\nBACKGROUND, split by a soft diagonal: the left half is crushed gold-leaf mosaic, warm molten gold foil catching light in irregular hammered platelets with fine dark craquelure cracks between them, glossy and metallic. The right half is thick white and pale-grey gesso plaster, cracked into overlapping fractured shards, dry and matte with deep hand-worked relief. Where the two meet, gold dust bleeds into the white.\n\nBRANCHES AND LEAVES: twisted woody branches crawl diagonally across the frame, bark dry, grey and heavily frosted, splitting into fine twigs. Their leaves are large, leathery and glossy, deep forest-green shot through with pale veins, every leaf, stem and branch edge furred and speckled with thick crystalline sugar frost, as if dipped in ice.\n\nFRUIT: three fruits per image, two whole and one cut in half, the cut face pushed forward dead centre and turned to the lens, showing juicy segmented flesh radiating from a pale central core, pulp translucent and glistening.\n\nTEXTURE: heavy granular sugar ice coats the whole fruits in patches, sparse on the lit tops, thick and crusted near their bases and shaded sides, loose crystals scattered over gold and plaster.\n\nLIGHT: soft directional light from the upper left, glossy specular highlights on the gold foil and the wet cut face, soft grey shadows inside the plaster cracks.\n\nPALETTE: molten gold, antique brass, ivory white, pale grey, deep forest green, plus one hero fruit colour.\n\nHero fruit: vivid emerald lime — two whole limes with pebbled dimpled rind, deep green brightening to yellow-green on their lit crests, and one lime halved at centre, flesh brilliant lime-green, glossy and translucent with white segment membranes and a small white core. Leaves glossy deep green. Hero colour: brilliant lime green.\n\n=====\nHero fruit: ripe orange — two whole oranges with fine porous dimpled rind in warm burnt orange, dusted with sugar like a frosted dessert, and one halved at centre, flesh glowing deep amber-orange, glossy and translucent with pale segment membranes and a star-shaped white core. Leaves metallic silver-charcoal with gold and bronze veins. Hero colour: burnt orange.\n=====\nHero fruit: lemon — two whole lemons with bright yellow porous rind and pointed tips, heavily frosted, and one halved across the upper centre, flesh pale golden-yellow, glossy with white segment membranes and a small pale core. Leaves deep green and silver-frosted. Hero colour: bright lemon yellow.",
+      "author": {
+        "name": "Viki",
+        "handle": "churvikv",
+        "profile_url": "https://x.com/churvikv"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/churvikv/status/2127096298457174429",
+      "image": "examples/illustration-3d/x-01853.webp"
+    },
+    {
+      "id": "x-01854",
+      "category": "Photography",
+      "title": "Shearling Bomber Street-Style Stride",
+      "model": "Nano Banana 2.1",
+      "prompt": "A candid street-style editorial photograph captures a young man mid-stride walking right in a 45-degree turn, his weight shifted forward and shoulders slightly rotated toward the camera. He wears a matte black shearling-collar bomber jacket, charcoal heather grey wool trousers, round metal-framed dark sunglasses, and black leather gloves, with both gloved hands raised naturally to neck level to pull up and adjust his collar. His dark brown wavy hair reaches his upper ears in a tousled off-center part with a natural-glossy finish and light flyaways, framing a serious, neutral expression with slightly parted lips and eyes obscured behind dark lenses. Positioned centrally against a shallow European building entrance, he is framed asymmetrically by a weathered warm limestone beige facade with carved vertical molding and small metal medallions on the left, and a worn deep espresso brown paneled wooden door with a brass keyhole, scuffs, water stains, and an aged wrought-iron transom grille on the right. Soft, moderately directional natural overcast light from the front-left casts short, soft-edged gray shadows across the clothing folds and weathered surfaces while preserving subtle highlights on his cheekbone, hair, leather gloves, and stone edges, rendered in a desaturated, neutral monochromatic palette with a cool, sophisticated autumn-winter mood. Shot straight-on as a tack-sharp digital photograph on a 50mm lens at f/2.8, 1/250s, and ISO 400 with medium depth of field, subtle film grain, lifted blacks, and desaturated earth-tone color grading inspired by Parisian luxury menswear editorial photography, framed in a 3:4 vertical aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/pictsbyai/status/2127316200229077383",
+      "image": "examples/photography/x-01854.webp"
+    },
+    {
+      "id": "x-01855",
+      "category": "Photography",
+      "title": "Italian Harbor Promenade Lifestyle Portrait",
+      "model": "Nano Banana 2.1",
+      "prompt": "A medium lifestyle portrait centers a young man standing on an Italian coastal harbor promenade, facing the camera with a slight torso turn and level shoulders. He has short-to-medium dark brown hair tapered at the ears, parted left of center with a matte finish and windblown flyaways on the right, and wears black wayfarer sunglasses, a deep navy zip-up vest over a heather gray crewneck sweater, wide-leg indigo denim jeans, and a gold dress watch with a black leather strap. His expression is confident and composed with neutral eyebrows and slightly parted lips, while his arms are casually folded across his torso, his relaxed right hand gripping his left upper forearm with naturally curved fingers and an upward-pointing thumb. He stands on irregular cool gray stone pavers with metal drainage grates to the lower right; behind him, a worn off-white wooden rowboat, moored white motorboats on rippled water, and a dark wood park bench with seated people occupy the midground, framed by weathered multi-story terracotta, coral, ochre, and cream plaster buildings with dark green shutters and white café awnings on the right and a lush Mediterranean hillside of pine and cypress trees with a small stone tower on the left. Late afternoon natural daylight from the upper right casts soft, open-shade light with gray shadows across the foreground and crisp warm sunlight onto the background facades, preserving highlights on his hand, watch bezel, and the blue sky's clouds within a complementary slate gray, navy, and terracotta palette that evokes a calm, sophisticated coastal afternoon. Captured straight-on as a realistic digital photograph on a 35mm lens at f/4, ISO 100, and 1/500s with medium depth of field, tack-sharp subject focus, minimal digital noise, and natural color grading with subtly muted blues and warm highlights, framed in a 2:3 aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/pictsbyai/status/2127678588212162797",
+      "image": "examples/photography/x-01855.webp"
+    },
+    {
+      "id": "x-01856",
+      "category": "Photography",
+      "title": "Emerald Gloom Cinematic Movie Still Style",
+      "model": "Midjourney",
+      "prompt": "Cinematic movie still, mysterious and gloomy atmosphere, desaturated deep emerald and dark jade tones, pale aquamarine highlights, soft diffused natural lighting, realistic volumetric shadows, ultra-photorealistic style, shot using an ARRI Alexa Mini camera, sophisticated cinematic color grading, subtle film grain, intricate environmental details, realistic material textures, atmospheric depth, immersive composition, premium feature-film cinematography.",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/92digitalartArt/status/2127795626695934189",
+      "image": "examples/photography/x-01856.webp"
+    },
+    {
+      "id": "x-01857",
+      "category": "Photography",
+      "title": "Steel-Blue Gloom Cinematic Movie Still Style",
+      "model": "Midjourney",
+      "prompt": "Cinematic movie still, mysterious and gloomy atmosphere, desaturated steel-blue and midnight-blue tones, glacial silver highlights, soft diffused natural lighting, realistic volumetric shadows, ultra-photorealistic style, shot using an ARRI Alexa Mini camera, sophisticated cinematic color grading, subtle film grain, intricate environmental details, realistic material textures, atmospheric depth, immersive composition, premium feature-film cinematography.",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/92digitalartArt/status/2127507966395887721",
+      "image": "examples/photography/x-01857.webp"
+    },
+    {
+      "id": "x-01858",
+      "category": "Photography",
+      "title": "Red Vintage Scooter on Wet Cobblestones",
+      "model": "FLUX 3",
+      "prompt": "\"A red vintage scooter parked on a rain-wet cobblestone street with reflections, 50mm lens.",
+      "author": {
+        "name": "Sparkian",
+        "handle": "SparkianAI",
+        "profile_url": "https://x.com/SparkianAI"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/SparkianAI/status/2127809963506721145",
+      "image": "examples/photography/x-01858.webp"
+    },
+    {
+      "id": "x-01859",
+      "category": "Photography",
+      "title": "Red Parka Portrait Beside a Snowman",
+      "model": "Midjourney",
+      "prompt": "Cozy winter portrait — smiling woman in bright red parka & knit scarf beside a classic snowman, gentle snowfall, snowy pines, soft serene light",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/King4Prompts/status/2127109335872622667",
+      "image": "examples/photography/x-01859.webp"
+    },
+    {
+      "id": "x-01860",
+      "category": "Video",
+      "title": "Rainy Tokyo Night Walk to a Ramen Shop",
+      "model": "Grok Imagine",
+      "prompt": "Photoreal live-action cinematic video, 15 seconds, 16:9, no on-screen text, no logos, no watermark.  A continuous nighttime sequence on a rainy Tokyo street. Heavy rain. Wet asphalt with strong neon and traffic reflections. Taxis and a city bus passing, stacked vertical Japanese signage glowing red and white, traffic lights, a crosswalk, and other pedestrians with umbrellas in the background.  Main subject: a young Japanese woman in her early-to-mid 20s, long wet black hair, dark coat, shoulder bag, no umbrella. Rain soaks her hair and coat as she walks. Natural skin and fabric texture, no plastic look.  Shot 1: medium-wide tracking shot at chest height. She walks through the wet intersection as a taxi turns behind her. Camera tracks laterally with her, stable cinematic motion, shallow depth of field on the background traffic.  Shot 2: she reaches a brightly lit open-front ramen shop. Warm interior light against the cold blue-cyan rain outside. Hanging noren curtains, menu boards in the window, people standing under the awning. She brushes wet hair from her face and turns toward the glass.  Shot 3: through the steamy window, chefs in white uniforms and headbands work over large pots and woks, steam rolling upward. She stands in the foreground in profile, watching.  Shot 4: tight close-up of her wet face, rain on her skin and hair, looking slightly off camera, then a short profile as city lights and a passing car bloom in the bokeh. Slow push-in.  Lighting: moody night cinematography, cyan-teal rain and streetlight mixed with warm tungsten and red-orange neon from the shop signs. Natural color, gentle contrast, true-to-life texture, no oversharpening.  Audio: heavy rain on her coat and the pavement, distant traffic and engines, muffled street voices, then broth bubbling and kitchen clatter at the window. No music, no dialogue, no voiceover.",
+      "author": {
+        "name": "星砚AI手记",
+        "handle": "saber_kurama",
+        "profile_url": "https://x.com/saber_kurama"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/saber_kurama/status/2127764765770650034",
+      "image": "examples/video/x-01860.webp"
+    },
+    {
+      "id": "x-01861",
+      "category": "Video",
+      "title": "Forest Temple Warrior vs Thirty Soldiers",
+      "model": "Grok Imagine",
+      "prompt": "Create an exactly 10-second, 16:9, 24fps, ultra-realistic, photorealistic, high-budget Hollywood fantasy martial arts action sequence featuring one exceptionally powerful warrior battling thirty enemy soldiers in an explosive, continuous combat sequence before confronting a colossal final boss during the final three seconds. Use ultra-realistic live-action fantasy cinematography, physically accurate human anatomy, realistic facial expressions, natural skin textures, intricate costume details, cinematic lighting, atmospheric depth, and breathtaking photorealistic visual effects. Set the battle inside an enormous abandoned ancient forest temple reclaimed by nature, featuring towering trees, massive exposed roots, hanging vines, moss-covered stone ruins, shallow reflective streams, drifting leaves, floating particles, and dramatic sunlight filtering through dense foliage. Use a sophisticated color palette of emerald green, sage green, mint cyan, ivory white, muted gold, and deep charcoal shadows. The main character is a fearless adult male martial arts warrior with tousled silver-mint hair, intense amber eyes, and an athletic, highly trained physique, wearing a flowing ivory combat jacket, dark teal trousers, wrapped forearms, and a short emerald scarf. Maintain identical facial identity, hairstyle, physique, and costume throughout the entire video. He fights exclusively with supernatural martial arts, including powerful punches, palm strikes, spinning kicks, evasive movements, and rapid dashes. His special ability, VERDANT PULSE, generates physically convincing elemental effects directly connected to every body movement: punches create compressed emerald energy shockwaves, palm strikes release expanding golden spiritual seals, spinning kicks generate sharp cyan wind blades, rapid dashes leave mint-colored afterimages and displace surrounding leaves, foot impacts create powerful ripples across water and cracks across stone, defensive movements produce translucent petal-shaped energy shields, and maximum-power attacks combine swirling roots, wind pressure, water ribbons, and luminous botanical particles. All visual effects must obey realistic direction, velocity, momentum, and physical interactions. Thirty masked spirit soldiers wearing detailed charcoal armor, dark purple scarves, and carved wooden oni-inspired masks surround him and attack simultaneously from multiple directions using swords, spears, and supernatural projectiles. Show aggressive coordinated combat, realistic weapon collisions, powerful impacts, convincing enemy reactions, and dynamic environmental destruction. The FINAL BOSS is an enormous eight-meter-tall corrupted forest guardian with massive stone armor, twisted ancient roots, gigantic armored fists, glowing violet eyes, and a crown of broken branches. Its movements must demonstrate immense weight, realistic momentum, devastating physical impact, and terrifying scale.",
+      "author": {
+        "name": "Dayu Dolma",
+        "handle": "gektimbul",
+        "profile_url": "https://x.com/gektimbul"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/gektimbul/status/2127968688301355353",
+      "image": "examples/video/x-01861.webp"
+    },
+    {
+      "id": "x-01862",
+      "category": "Video",
+      "title": "Snowboarder Rail Grind and Big Air",
+      "model": "Seedance 2.0",
+      "prompt": "Cinematic vertical video of a young East Asian woman with long straight black hair snowboarding at a high-alpine ski resort on a bright sunny day. She wears a vibrant turquoise-blue ski jacket, black snow pants, white helmet, reflective orange-tinted goggles, and black gloves.  \nOpening shot: medium close-up of her standing on a groomed snow slope with dramatic snow-capped mountain peaks and a clear blue sky behind her. She smiles brightly, adjusts her white helmet and goggles with both gloved hands, then clasps her hands excitedly in front of her chest while saying “I’m so excited!”  \nSmooth transition into dynamic action: first-person and tracking shots of her carving down wide, groomed powder runs with visible ski tracks. She approaches a long yellow-and-black rail, grinds it with perfect balance, arms out for style.  \nShe then hits a large snow jump, launching into a high aerial with a stylish mid-air grab and rotation, snowboard visible against the deep blue sky and distant mountain ranges. Snow particles and powder spray trail behind her as she flies. Bright sunlight creates lens flares and sharp shadows on the pristine white snow.  \nHigh-energy, professional ski-film aesthetic, smooth camera movement, crisp details, vibrant colors, 15-second duration.",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2127950126794842326",
+      "image": "examples/video/x-01862.webp"
+    },
+    {
+      "id": "x-01863",
+      "category": "Video",
+      "title": "Riders on Neon Dragon-Birds Over a Glowing Jungle",
+      "model": "Seedance 2.0",
+      "prompt": "A breathtaking cinematic fantasy adventure featuring two young riders flying on magnificent exotic dragon-like birds through a magical tropical jungle at night. The creatures have enormous colorful wings with glowing turquoise, purple, and pink feathers, bright golden eyes, and long elegant tails. Bioluminescent plants illuminate the jungle, glowing rivers flow beneath them, and magical fireworks sparkle across the night sky. The riders move swiftly through the forest, dodging giant trees and flying through misty waterfalls. The colorful creatures spread their massive wings and dive gracefully above the glowing water, leaving trails of sparkling magical particles. Spectacular aerial camera shots, smooth cinematic motion, vibrant neon colors, realistic feather details, magical atmosphere, high-quality 3D CGI, 4K fantasy movie style.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/draavenai/status/2127626086968393842",
+      "image": "examples/video/x-01863.webp"
+    },
+    {
+      "id": "x-01864",
+      "category": "Video",
+      "title": "Baby Dragon Sneezes on a Birthday Cake",
+      "model": "Gemini Omni Flash",
+      "prompt": "# global_caption\n\ncore_caption:一段12秒、由2个镜头组成的写实段落：一只巴掌大的幼龙，长着苔绿色鳞片和过大的琥珀色眼睛，在夜晚一张温暖的木质厨房餐桌上，悄悄靠近一个小圆形香草生日蛋糕，插着一根点燃的条纹蜡烛；它打了个喷嚏，喷出一团火把蜡烛烧化，随后心虚地舔了一口糖霜，情绪从好奇转为不好意思。\nformat_and_structure:12秒，16:9，实时速度。2个镜头，在7.5秒处硬切。\nnarrative_and_emotional_design:幼龙对点燃的蜡烛很好奇，接着火苗弄痒了它的鼻子，它打喷嚏喷出火焰，然后意识到自己闯了祸，便尝一口糖霜来掩饰；情绪由它的眼睛、身体姿态和尾巴，以及温暖的烛光和火光来传达。\nvisual_design:写实生物质感，温馨的家庭氛围；琥珀色、奶油色和苔绿色的色调，中等反差，饱和度柔和；主光来自唯一的蜡烛火苗和上方一盏暖色吊灯，桌面上阴影柔和；镜头1为50mm焦距效果，镜头2为85mm焦距效果，景深较浅；细腻的鳞片质感，有光泽的糖霜质感，吊灯光线里漂浮着少量灰尘颗粒。\naudio_design:安静的夜间厨房环境声，冰箱低沉的嗡嗡声；拟音包括小爪子踩在木头上的声音、一声嗅闻、一个小喷嚏伴随短促的火焰呼啸声，然后是一下轻舔；无音乐；无对白。\n\ncontinuity_requirements:一只巴掌大的幼龙，长着苔绿色鳞片和过大的琥珀色眼睛，在两个镜头中保持相同的体型、奶油色腹部、小犄角和收拢的半透明翅膀 | 一个小圆形香草生日蛋糕始终放在同一个白盘子里，位于餐桌上同一位置 | 喷嚏之后，两个镜头中蜡烛都是一滩融化的蜡，糖霜表面都烤成金棕色 | 四肢、翅膀和尾巴在每个动作和剪切中保持形状\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_dragon\nreference_type:character\nlabel:幼龙\nrole:唯一的角色，好奇又笨拙。\ndescription:一只巴掌大的幼龙，长着苔绿色鳞片和过大的琥珀色眼睛\nappearance_or_design:从鼻尖到尾尖约12厘米；层层叠叠的苔绿色鳞片，柔软的奶油色腹部，两只小小的圆犄角，过大的圆形琥珀色眼睛和又大又黑的瞳孔，短小的半透明膜翼收拢在背上，一条末端圆润的短尾巴，四只深色小爪子。\n\n## reference_bank2\n\nreference_identifier:ref_cake\nreference_type:object\nlabel:生日蛋糕\nrole:幼龙好奇的对象。\ndescription:一个小圆形香草生日蛋糕，插着一根点燃的条纹蜡烛\nappearance_or_design:一个直径15厘米的圆形蛋糕放在白色陶瓷盘上，光滑的白色糖霜，边缘有一圈裱花，正中插着一根细细的蓝白条纹蜡烛，火苗小而稳定。\n\n## reference_bank3\n\nreference_identifier:ref_kitchen\nreference_type:setting\nlabel:厨房餐桌\nrole:整场戏的舞台。\ndescription:夜晚一张温暖的木质厨房餐桌\nappearance_or_design:前景是一张磨旧的蜂蜜色木质桌面，蛋糕盘在正中，上方画面外一盏暖色吊灯亮着，背景是昏暗的厨房和柔和虚化的橱柜。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_sneeze\n\ntime_range_seconds:0.0 | 7.5\nscene_reference_identifier:ref_kitchen\nshot_caption:一只巴掌大的幼龙，长着苔绿色鳞片和过大的琥珀色眼睛，穿过桌面悄悄爬向一个小圆形香草生日蛋糕，插着一根点燃的条纹蜡烛；它伸长脖子嗅了嗅火苗，接着朝蜡烛打了个喷嚏，喷出一小团橙色火焰；蜡烛化成一滩蜡，糖霜表面变成金棕色；幼龙瞪大眼睛僵在原地，一直保持到剪切。\ncamera_lighting_and_composition:中景，右前方，桌面高度的低平视，50mm焦距效果，中等景深；固定机位，幼龙位于画面左侧三分之一，蛋糕位于右侧三分之一；焦点在幼龙身上；蜡烛从画面右侧照亮幼龙的脸，吊灯提供柔和的暖色顶光；火焰喷出时画面短暂被橙色光充满，随后光线恢复。\nmotion_and_physical_logic:从0.2秒起，幼龙迈着小心翼翼的小步前进，翅膀收拢，尾巴低垂。2.4秒时它停在盘子边缘，把脖子伸向火苗。3.6秒时鼻孔张合两次。4.6秒时头猛地向后一缩再向前，打出一个喷嚏，喷出一小股锥形橙色火焰，持续0.6秒。蜡烛软化塌成一滩，在5.8秒前完成，同时一缕细烟从糖霜上升起。从6.3秒起，幼龙低伏着身体一动不动，眼睛瞪得很大。\n\nreference_identifiers:ref_dragon | ref_cake | ref_kitchen\n\naudio_event_identifiers:audio_kitchen_bed | audio_claws | audio_sneeze\n\n## shot_timeline2\n\nshot_identifier:shot_02_guilty\n\ntime_range_seconds:7.5 | 12.0\nscene_reference_identifier:ref_kitchen\nshot_caption:切到特写：一只巴掌大的幼龙，长着苔绿色鳞片和过大的琥珀色眼睛，待在烤焦的蛋糕旁；它左右瞄了瞄，用一只爪子挖起一小块烤过的糖霜舔了一下；它满足地眯起眼睛，最后一秒保持这副心满意足的表情。\ncamera_lighting_and_composition:特写，正前方，桌面高度平视，85mm焦距效果，景深较浅；固定机位，伴随轻微而平稳的推进；焦点在幼龙的眼睛上；上方吊灯的暖光，身后烟雾泛着柔和的光；幼龙的头部占据画面中央，烤过的糖霜边缘沿画面底部。\nmotion_and_physical_logic:7.8秒时它的眼睛快速瞟向左边，8.4秒时瞟向右边。9.0秒时它伸出一只前爪挖起糖霜，在9.8秒前送到嘴边，一条小小的粉色舌头舔了一下。10.4秒时它眯起眼睛，尾巴卷了一下又放松。从11.1秒起保持不动。\n\nreference_identifiers:ref_dragon | ref_cake | ref_kitchen\n\naudio_event_identifiers:audio_kitchen_bed | audio_lick\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_kitchen_bed\nevent_type:ambient\n\ntime_range_seconds:0.0 | 12.0\nsource_reference_identifier:ref_kitchen\naudio_caption:安静的夜间厨房，冰箱持续低沉地嗡嗡作响，声音近而私密。\nsynchronization_note:贯穿两个镜头，剪切前后不变。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_claws\nevent_type:foley\n\ntime_range_seconds:0.2 | 2.4\nsource_reference_identifier:ref_dragon\naudio_caption:小爪子轻轻敲在木头上的声音。\nsynchronization_note:每一声都落在幼龙的一次落脚上。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_sneeze\nevent_type:sound effect\n\ntime_range_seconds:4.6 | 5.8\nsource_reference_identifier:ref_dragon\naudio_caption:一个尖细的小喷嚏，紧接着一声短促柔和的火焰呼啸和微弱的蜡液滋滋声。\nsynchronization_note:喷嚏声落在4.6秒头部猛缩的瞬间，呼啸声跟随火焰喷出。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_lick\nevent_type:foley\n\ntime_range_seconds:9.8 | 10.4\nsource_reference_identifier:ref_dragon\naudio_caption:一下细小湿润的舔舐声和一声满足的轻微吱叫。\nsynchronization_note:落在舌头碰到爪子的瞬间。\n\ngeneration_requirements:剪切：一次，在7.5秒 | 角色：一只幼龙，画面中没有人 | 对白句数：0。音乐：无 | 可见文字数量：0 | 写实，温馨的家庭氛围",
+      "author": {
+        "name": "Pan",
+        "handle": "sebatheepan",
+        "profile_url": "https://x.com/sebatheepan"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/sebatheepan/status/2127735308951155182",
+      "image": "examples/video/x-01864.webp"
+    },
+    {
+      "id": "x-01865",
+      "category": "Video",
+      "title": "Floating Sea Bubble in Space",
+      "model": "Grok Imagine",
+      "prompt": "Floating sea bubble in space",
+      "author": {
+        "name": "Cathy has this",
+        "handle": "lighthouse42f",
+        "profile_url": "https://x.com/lighthouse42f"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/lighthouse42f/status/2127876176433832088",
+      "image": "examples/video/x-01865.webp"
+    },
+    {
+      "id": "x-01866",
+      "category": "Video",
+      "title": "Riding the Surf",
+      "model": "Grok Imagine",
+      "prompt": "Riding the surf",
+      "author": {
+        "name": "Cathy has this",
+        "handle": "lighthouse42f",
+        "profile_url": "https://x.com/lighthouse42f"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/lighthouse42f/status/2127889524814684628",
+      "image": "examples/video/x-01866.webp"
+    },
+    {
+      "id": "x-01867",
+      "category": "Video",
+      "title": "1950s Putz Houses",
+      "model": "Grok Imagine",
+      "prompt": "1950s Putz houses",
+      "author": {
+        "name": "Cathy has this",
+        "handle": "lighthouse42f",
+        "profile_url": "https://x.com/lighthouse42f"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/lighthouse42f/status/2127885034862612548",
+      "image": "examples/video/x-01867.webp"
+    },
+    {
+      "id": "x-01868",
+      "category": "Video",
+      "title": "Bald Boxer Fights Two Ninjas",
+      "model": "Grok Imagine",
+      "prompt": "A brolic black bald boxer fights two ninjas",
+      "author": {
+        "name": "Ronic (Roronoa)",
+        "handle": "RCrewss",
+        "profile_url": "https://x.com/RCrewss"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/RCrewss/status/2127836270797987906",
+      "image": "examples/video/x-01868.webp"
+    },
+    {
+      "id": "x-01870",
+      "category": "Video",
+      "title": "Plane Climbing in a Straight Line",
+      "model": "Grok Imagine",
+      "prompt": "The plane climbs in a straight line",
+      "author": {
+        "name": "elon rockafeller",
+        "handle": "TonyStark_420",
+        "profile_url": "https://x.com/TonyStark_420"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/TonyStark_420/status/2127932664720314564",
+      "image": "examples/video/x-01870.webp"
+    },
+    {
+      "id": "x-01871",
+      "category": "Video",
+      "title": "School Parking Lot at Christmas Time",
+      "model": "Grok Imagine",
+      "prompt": "School parking lot at Christmas time",
+      "author": {
+        "name": "Cathy has this",
+        "handle": "lighthouse42f",
+        "profile_url": "https://x.com/lighthouse42f"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/lighthouse42f/status/2127878996398575764",
+      "image": "examples/video/x-01871.webp"
+    },
+    {
+      "id": "x-01872",
+      "category": "Video",
+      "title": "Night Bridge Collapse Bus Rescue",
+      "model": "MAGI-2",
+      "prompt": "Cinematic thriller sequence set on a massive rusty steel arch bridge over dark, churning river water at night during heavy rain. Warm amber streetlights glow through mist and rain. A yellow bus labeled \"14\" drives across the wet asphalt road while deep cracks spread across the pavement. A male construction worker in a white hard hat and high-visibility orange safety vest runs toward the bus and urgently helps passengers exit one by one while a female officer in a dark blue uniform sits in the driver's seat. As the road fractures violently and snaps cables, a huge slab of the bridge deck collapses into the dark river with a massive splash while the bus stops right at the edge. The officer steps out into the rain toward the worker. Moody color grading with deep teal shadows and warm amber highlights, realistic water spray, dramatic camera movements, high-tension live-action film look.\n2. Scene-by-Scene Prompts\nOpening & Structural Tension (00:00 – 00:03):\nHigh-angle wide shot of a dark rusty steel arch bridge over turbulent river water at night in pouring rain, a yellow bus with bright headlights crossing the wet deck, cutting to a tight close-up of rain-soaked heavy steel bolts and rivets on the bridge structure with warm bokeh lights in the background, cinematic thriller lighting.\nEvacuation & Cracks (00:04 – 00:12):\nLow-angle tracking shot on a cracked wet bridge road at night in heavy rain as a male worker in a white hard hat and orange reflective vest runs up to a yellow bus, helping passengers climb out onto the asphalt while a female officer in a dark uniform watches from the driver's seat, urgent dialogue, dramatic rain and mist.\nThe Collapse & Near Miss (00:13 – 00:25):\nIntense dramatic action sequence on a crumbling steel bridge at night in heavy rain: deep fissures open in the road, a snapped cable whips across, the yellow bus numbered \"14\" halts near the edge as the officer grips the steering wheel, and a massive section of fractured roadway plunges into the dark river below with a huge splash of water and debris.\nAftermath & Relief (00:26 – 00:29):\nMedium shot in pouring rain at night as the female uniform officer steps out of the yellow bus and walks forward past the worker near the front of the bus, soaking wet, moody teal and amber cinematic lighting, followed by a clean black title card reading \"IRON BRIDGE\" in bold white sans-serif letters.",
+      "author": {
+        "name": "Hope Ai",
+        "handle": "Hope_Ai01",
+        "profile_url": "https://x.com/Hope_Ai01"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/Hope_Ai01/status/2127865733858394435",
+      "image": "examples/video/x-01872.webp"
+    },
+    {
+      "id": "x-01873",
+      "category": "Video",
+      "title": "Rain-Soaked City Mech Armor-Up Battle",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city street surrounded by ruined buildings rubble abandoned buses, and distant mountains under an overcast sky a young East Asian woman with long dark hair wearing a white and blue cropped sporty jacket black crop top dark shorts blue straps, and chunky sneakers fights a heavy grey armored robot in close combat, delivering a high kick and dodging punches before dropping into a low crouch on the wet asphalt as three heavy grey armored robots advance toward her. A rapid armor up sequence builds white black and bright orange mecha plating over her body and limbs, her hair transforms into long flowing silver white hair and a sleek white mecha helmet with glowing pink visor and sharp red fins locks onto her head now fully armored as a agile white and orange mech warrior she clashes fists with the heavy grey robots with glowing energy impacts and sparks fires a shoulder-mounted rotary gatling gun with flying brass casings, fires a multi-tube pod weapon launching a robot backward across the wet street, and draws a glowing red energy katana to slice through a robot. The camera pulls back to show her standing victorious on the wet road surrounded by defeated grey robots lying on the ground, then zooms in on her upper armor as her helmet retracts to reveal her smiling face and she flashes a peace sign with her armored hand. Photorealistic CGI high speed dynamic camera movement dramatic action lighting, crisp reflections on wet pavement, 24fps cinematic film look.",
+      "author": {
+        "name": "Lavinia",
+        "handle": "laviniavelle",
+        "profile_url": "https://x.com/laviniavelle"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/laviniavelle/status/2127273617645789496",
+      "image": "examples/video/x-01873.webp"
+    },
+    {
+      "id": "x-01874",
+      "category": "Video",
+      "title": "Subway Martial Arts Action-Comedy",
+      "model": "Seedance 2.5",
+      "prompt": "Create an ultra-realistic, cinematic action-comedy scene inside a modern subway train. A stylish young woman wearing a brown-and-red striped sweater, a short black skirt, and black shoes is sitting beside a middle-aged man dressed in a bright pink tracksuit and a white baseball cap. Other passengers are sitting and standing nearby, looking at their phones.\n\nSuddenly, the woman stands up and begins an unexpected martial arts fight against the surrounding passengers. She performs powerful, fast, and perfectly coordinated kicks, punches, spinning attacks, and impressive acrobatic movements. Several men react with shock and attempt to defend themselves, while one man dramatically falls backward onto the subway floor.\n\nShow realistic body movements, dynamic fighting choreography, natural facial expressions, and surprised reactions from the passengers. The camera follows the action with smooth cinematic tracking shots, quick cuts, and occasional slow-motion sequences during powerful kicks.\n\nVisual Style: Ultra-photorealistic, Hollywood action movie quality, realistic physics, detailed subway interior, dramatic cinematic lighting, natural motion blur, sharp focus, and professional action cinematography.\n\nVideo Format: Vertical 9:16, 4K resolution, realistic movement, seamless character consistency, and highly detailed environments.",
+      "author": {
+        "name": "Aiza",
+        "handle": "AizaAi12",
+        "profile_url": "https://x.com/AizaAi12"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/AizaAi12/status/2127584002148343998",
+      "image": "examples/video/x-01874.webp"
+    },
+    {
+      "id": "x-01875",
+      "category": "Video",
+      "title": "Spicy Hot Pot 3D Animated Comedy",
+      "model": "Seedance 2.5",
+      "prompt": "Create a high-quality cinematic 3D animated comedy short featuring a cute young woman with large expressive eyes, black hair tied in a messy bun, wearing a red cardigan, sitting in a traditional Chinese hot pot restaurant. She happily eats extremely spicy red hot pot food with chopsticks, surrounded by steaming broth, fresh ingredients, warm lanterns, and a cozy restaurant atmosphere.\n\nCut to a young man with messy brown hair wearing dark blue pajamas, sleeping peacefully in his bedroom at night. As the story progresses, he experiences exaggerated funny reactions, turning bright red from the intense spicy sensation. Show expressive facial animations, exaggerated reactions, funny physical comedy, and smooth cinematic transitions.\n\nReturn to the girl enjoying her spicy meal with a playful smile, eating noodles and drinking from a bottle. End with a humorous bedroom scene featuring the boy and girl.\n\nPixar-inspired 3D animation, ultra-detailed characters, expressive facial emotions, realistic food textures, cinematic lighting, smooth character movements, vibrant colors, professional animated movie quality, vertical 9:16 aspect ratio.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2127953993012044018",
+      "image": "examples/video/x-01875.webp"
+    },
+    {
+      "id": "x-01876",
+      "category": "Video",
+      "title": "Rainy Street Anime Katana Duel",
+      "model": "Seedance 2.5",
+      "prompt": "Create a cinematic, high-quality Japanese anime sword-fighting action sequence in a dark, rainy urban street at night. Two skilled anime warriors are engaged in an intense katana battle.\n\nCharacter 1: A young male warrior with spiky black hair with red highlights, wearing a black outfit, holding a sharp katana.\n\nCharacter 2: A mysterious female warrior with long flowing dark purple hair, wearing a stylish black and purple outfit, holding a katana.\n\nScene starts with a dramatic cinematic tracking shot through a deserted, rain-soaked Japanese city street. Both warriors run toward each other at incredible speed. Close-up shots reveal their intense facial expressions and determined eyes. They suddenly clash swords, creating bright sparks and powerful impact effects.\n\nShow fast-paced sword attacks, incredible dodges, aerial flips, dynamic fighting choreography, water splashes, flying debris, and dramatic slow-motion moments. Their long hair and clothes move naturally with the wind and action.\n\nCamera uses smooth tracking shots, dramatic close-ups, wide-angle action shots, fast camera movements, cinematic zoom-ins, and dynamic angle transitions. End with both warriors crossing swords in a powerful final clash, sparks flying between their blades.\n\nVisual style: Premium Japanese anime movie animation, ultra-detailed character designs, dark atmospheric lighting, realistic rain effects, cinematic composition, fluid motion, sharp details, dramatic shadows, 4K quality, 24 FPS, vertical 9:16 format.\n\nMaintain consistent character appearance, clothing, hairstyles, and weapons throughout the entire sequence.",
+      "author": {
+        "name": "Zaviaan",
+        "handle": "zaviaanroy",
+        "profile_url": "https://x.com/zaviaanroy"
+      },
+      "type": "video",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/zaviaanroy/status/2127930135349498124",
+      "image": "examples/video/x-01876.webp"
+    },
+    {
+      "id": "x-01877",
+      "category": "Photography",
+      "title": "Sunlit Apartment Sofa Lifestyle Portrait",
+      "model": "Midjourney",
+      "prompt": "Warm lifestyle portrait — young woman relaxing on a leather sofa in a sunlit apartment, green knit top & white pants, phone and magazine in hand, bookshelf, plants and pink-blossom park view",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-02",
+      "tweet_url": "https://x.com/King4Prompts/status/2127834982433652813",
+      "image": "examples/photography/x-01877.webp"
     }
   ]
 }
