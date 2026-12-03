@@ -1,6 +1,6 @@
-# Illustration & 3D — 472 community examples
+# Illustration & 3D — 485 community examples
 
-[← Back to Community Examples](../EXAMPLES.md) · Page 2 / 4: [1](./x-illustration-3d.md) · **2** · [3](./x-illustration-3d-3.md) · [4](./x-illustration-3d-4.md)
+[← Back to Community Examples](../EXAMPLES.md) · Page 2 / 5: [1](./x-illustration-3d.md) · **2** · [3](./x-illustration-3d-3.md) · [4](./x-illustration-3d-4.md) · [5](./x-illustration-3d-5.md)
 
 Community results kept as posted. Each card credits its creator and links to the original post.
 

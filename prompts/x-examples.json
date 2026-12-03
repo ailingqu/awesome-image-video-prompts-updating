@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 1861,
+    "count": 1904,
     "by_category": {
-      "Photography": 639,
-      "Illustration & 3D": 472,
-      "Product & Brand": 225,
+      "Photography": 648,
+      "Illustration & 3D": 485,
+      "Product & Brand": 226,
       "Food & Drink": 157,
-      "Poster Design": 170,
-      "UI & Graphic": 52,
-      "Video": 146
+      "Poster Design": 175,
+      "UI & Graphic": 55,
+      "Video": 158
     },
-    "updated": "2026-12-02"
+    "updated": "2026-12-03"
   },
   "examples": [
     {
@@ -26914,6 +26914,694 @@
       "added": "2026-12-02",
       "tweet_url": "https://x.com/King4Prompts/status/2127834982433652813",
       "image": "examples/photography/x-01877.webp"
+    },
+    {
+      "id": "x-01878",
+      "category": "Video",
+      "title": "Young Warrior and the Silver Dragon",
+      "model": "Seedance 2.0",
+      "prompt": "A breathtaking cinematic fantasy adventure featuring a brave young woman with long flowing dark brown hair, wearing a beautiful dark leather warrior outfit, standing on a rocky mountain cliff beside a tiny adorable blue baby dragon. In front of them stands a gigantic majestic silver-white dragon with enormous wings, glowing golden eyes, detailed icy scales, and powerful horns. Towering ancient mountains rise above a sea of clouds under a beautiful golden sunset. The young woman gently reaches toward the giant dragon as the little blue dragon watches curiously. Suddenly, the giant dragon spreads its massive wings and takes flight through the misty mountains. The woman and her little dragon companion follow on an incredible aerial adventure. Epic fantasy atmosphere, realistic dragon scales, cinematic camera movements, breathtaking aerial shots, magical clouds, ultra-detailed 3D CGI, 4K movie quality.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/draavenai/status/2127999873693942223",
+      "image": "examples/video/x-01878.webp"
+    },
+    {
+      "id": "x-01879",
+      "category": "Video",
+      "title": "Pink Perfume on Dark Marble",
+      "model": "Seedance 2.0",
+      "prompt": "A luxurious cinematic perfume commercial featuring a beautiful pink perfume bottle placed on a dark marble platform. Elegant golden cap reflecting warm light, delicate white smoke swirling gracefully around the bottle, tiny golden particles floating in the air. Soft golden-hour lighting, shallow depth of field, premium luxury fragrance aesthetic, realistic glass and material textures, slow cinematic camera movement, sophisticated atmosphere, ultra-realistic 4K product advertising.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AIwithRubii/status/2128005922807239079",
+      "image": "examples/video/x-01879.webp"
+    },
+    {
+      "id": "x-01880",
+      "category": "Video",
+      "title": "Boulder Drop into a Fjord",
+      "model": "Kling 3.0",
+      "prompt": "image: three hikers in winter jackets pushing a huge lichen-covered boulder at the edge of a snowy cliff above a deep blue fjord, overcast light\n\nvideo: they shove it over the edge, a drone follows the boulder down the rock face trailing dust until it hits the water in a giant white splash. 19 seconds",
+      "author": {
+        "name": "Adam James Hill",
+        "handle": "adam_james_hill",
+        "profile_url": "https://x.com/adam_james_hill"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/adam_james_hill/status/2128176661757640714",
+      "image": "examples/video/x-01880.webp"
+    },
+    {
+      "id": "x-01881",
+      "category": "Video",
+      "title": "Riding Two Dolphins Across a Pool",
+      "model": "Kling 3.0",
+      "prompt": "image: a girl in a black one-piece swimsuit running along the edge of a turquoise dolphin pool, sunny day, handheld phone footage\n\nvideo: she jumps onto two dolphins, they push her across the water by her feet, she lands back on the deck and a dolphin leaps high behind her. 20 seconds",
+      "author": {
+        "name": "Adam James Hill",
+        "handle": "adam_james_hill",
+        "profile_url": "https://x.com/adam_james_hill"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/adam_james_hill/status/2128243495479427395",
+      "image": "examples/video/x-01881.webp"
+    },
+    {
+      "id": "x-01882",
+      "category": "Video",
+      "title": "Farmhouse Kitchen Goodbye Dialogue",
+      "model": "Grok Imagine",
+      "prompt": "A wide shot from the side of two people sitting across a wooden kitchen table in a small farmhouse kitchen in soft morning light: on the left, an older man with short silver hair and a trimmed silver beard, in a dark green flannel shirt, facing screen right; on the right, a young woman with auburn hair in a single braid, in a faded blue denim jacket, facing screen left. A window behind the table lets in pale daylight, a red kettle sits on the stove, both people rest both hands around their own white mugs, with natural human proportions, two arms and two legs each, fingers relaxed and naturally shaped. Both people sit still with lips closed as a wall clock ticks softly and birds chirp outside. Hard cut to a medium shot from a front three-quarter angle of only the older silver-bearded man in the dark green flannel shirt, facing screen right at the same wooden table in the same soft morning light, both hands resting around his white mug, with natural human proportions and relaxed, naturally shaped fingers. The older silver-bearded man in the dark green flannel shirt asks in a deep, gravelly, quiet voice, \"You're really going, aren't you?\" The same clock ticks and the same birds chirp. The view cuts instantly to a tight close-up from a front angle of only the young auburn-braided woman in the faded blue denim jacket, facing screen left in the same farmhouse kitchen and the same soft morning light. After a short pause, the young auburn-braided woman in the faded blue denim jacket answers in a soft, clear, higher voice, \"I leave on Friday.\" Then the young auburn-braided woman closes her lips and holds still, with natural facial proportions and smooth, subtle movement, as the same clock ticks and the same birds chirp.",
+      "author": {
+        "name": "M I K E",
+        "handle": "michaelricks",
+        "profile_url": "https://x.com/michaelricks"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/michaelricks/status/2128272829686628383",
+      "image": "examples/video/x-01882.webp"
+    },
+    {
+      "id": "x-01883",
+      "category": "Video",
+      "title": "Painterly Anime Rooftop Sword Duel",
+      "model": "Grok Imagine",
+      "prompt": "[GLOBAL STYLE & CINEMATOGRAPHY] 15 seconds, 16:9, peak theatrical anime action, PG-13. Dark-fantasy impasto painterly anime with bold tactile brushwork, hard-edged chiaroscuro shading, graphic color blocks, and razor-sharp silhouettes, fused with STUDIO TRIGGER graphical intensity, REDLINE extreme fisheye perspective and perpetual dynamic Dutch angles, Yutaka Nakamura geometric impact cubes and debris, Wuxia acrobatic agility, and Xianxia calligraphic energy ribbons. Characters, steel blades, and architecture share cohesive 3D volumetric depth with stable surface brushwork; faces, sword-gripping hands, and solid metal blades remain sharply readable throughout extreme velocity.\nSetting: A monumental ancient East Asian city beneath brooding cold blue-gray storm clouds after rain—massive white fortress walls, cascading wet dark-gray tiled roofs, a wide rain-slicked central stone courtyard, and faint warm distant lanterns. Distant towering city walls preserve strict spatial orientation as combat drives continuously across high rooftops, vertical white wall faces, and the wet central courtyard. Base palette of ink black, slate blue-gray, cold white, and deep umber, dynamically lit by alternating magenta-white-hot flames and icy-cyan cold light illuminating fierce profiles, wet roof tiles, and white walls. Cinematic physical materials, global illumination, contact shadows, and volumetric steam; sharp metallic blade reflections; thick translucent ice blades with branching internal fractures. All environmental scars—frost trails, scorch marks, cracked walls, and shattered roof tiles—persist permanently.\n\n[CHARACTERS & BROAD FIRE/ICE BLADE CURTAINS (Text-Locked, No Reference Images)] Fighter A | Crimson-Clad Long-Haired Flame Swordsman: Tall, sharp-featured swordsman with long black hair tied high whipping violently in the wind, wearing a tailored deep crimson outer robe, pale waist sash, wide black trousers, leg wraps, and dark combat boots. Wields one solid curved dark-steel katana with a warm gold-rimmed guard, dark wrapped hilt, and scabbard fixed at his waist; primarily right-handed, gripping the same hilt two-handed for heavy cleaves. A’s VFX: Every single swing unleashes a massive, torso-high, painterly calligraphic ribbon of magenta white-hot fire—a blinding white-hot tearing edge directly along the steel blade, trailing layered bright pink, magenta, and deep crimson fire sheets with flying orange-gold sparks and sharp stylized cross starburst glints. Horizontal slashes spread wide fire curtains, upward cuts lift slanted flame walls, downward cleaves drive vertical fire blades, and backhand cuts slice fresh fire through lingering embers. \"Backflame Counter\" snaps immediately into a reverse horizontal cut after deflecting; \"White-Hot Uprising\" pries guards open from below; \"Dragon-Flame Heavy Cleave\" briefly shapes only the leading edge of a single powerful slash into a roaring giant fiery dragon head trailing a wide flame ribbon, detonating on contact.\n\nFighter B | White-Haired Ice Swordsman: Lean, stoic young swordsman with spiky short white hair and sharp teal-green eyes, wearing a black high-collar inner robe, sleeveless white outer haori, and dark waist sash. Wields one solid gleaming silver curved katana with a cold white edge, ornate metal guard, pale wrapped hilt, and a slender metal chain with an ornament fixed permanently to the pommel, lagging naturally with every turn. B’s VFX: Every swing projects an equally massive, torso-high curtain of icy blades—a razor-cold white edge along the steel trailing sheets of translucent icy-blue blades, deep teal fissures, jagged frost teeth, and sharp ice-white starburst glints. Horizontal slashes sweep wide ice arcs, upward cuts raise frost-blade walls, downward cleaves pull giant slanted ice blades that shatter older thin ice arcs on contact with crisp brittle weight. \"Frost-Step Counter\" slides along a short freezing trail while unleashing a wide ice slash; \"Cold-Tide Uprising\" lifts frost blades from low stance; \"Ice-Dragon Heavy Cleave\" briefly shapes only the leading edge of a single heavy slash into a colossal ice dragon head (pointed snout, swept-back horns, layered cheek blades, open jaws) trailing a broad ice-blade wake as B surges behind it, shattering completely on impact.\nClashes: Every blade contact detonates a volumetric fire-and-ice burst—briefly expanding white-hot core, rolling magenta fire wave, exploding icy-blue shards and geometric debris, and directional steam. Bursts erupt outward around the combatants, keeping crisp silhouettes and solid steel blades clearly readable at the center.\n[CORE COMBAT RULES, SPEED RAMPING & AUDIO] Pure 1v1 swordsmanship duel starting mid-air in full attack from frame one. Extreme speed ramping throughout: screaming-fast combat exchanges (slash → parry → counter-cut → deflect → chase → sidestep → riposte at 5–8 crisp beats per second, instant redirection on contact, massive blade curtains on every swing) alternating with 3 exquisitely clear ultra-short slow-motion highlight beats (never frozen slides—suspended geometric tiles, drifting water droplets, and lagging hair/cloth stay alive). Ultimate dragon-head slashes unleash directly inside real sword swings without charging pauses and shatter on contact.\nCamera races with ground-skimming rooftop tracking, REDLINE extreme fisheye wide-angles, perpetual Dutch angles, radical three-point perspective, huge foreground parallax, graceful slow-motion orbital moves around silhouettes, and 2-frame high-contrast black-and-white graphic impact frames at the climax. Entirely nonverbal and nonvocal—zero dialogue, narration, battle cries, music, BGM, subtitles, or on-screen text—featuring only crisp diegetic sound effects: wind shear, wet roof footsteps, sharp steel-on-steel clangs, brittle ice shattering, flame bursts, and bouncing geometric roof tiles. Bloodless, non-gory finish; battle decided before 14s, ending with B kneeling on one knee bracing himself on his blade (conscious, yielding) and A standing victorious on the higher ridge.\n\n[15-SECOND SHOT-BY-SHOT BREAKDOWN (1s PER SHOT)] 1 (0-1s) | FS, extreme fisheye rooftop tracking backward | Both fighters streak into the rain-slicked ancient city from above. B lunges mid-air, swinging his silver katana to unleash a colossal ice-dragon-head slash with layered frost blades surging at A as B charges behind it. A plants onto wet tiles and counters with a broad magenta white-hot flame curtain slicing into the ice dragon’s front edge, triggering the first volumetric fire-ice blast hurling Yutaka Nakamura geometric roof tiles outward. 2 (1-2s) | MS, dynamic Dutch angle side-track snapping into 0.4s ultra-clear slow motion | A follows with an upward flame curtain shattering the ice dragon head into spraying frost shards; B darts past the edge with a blistering horizontal slash. Time slams into exquisitely clear slow motion—the gleaming silver blade and frost edge pass mere inches from A’s stoic profile as his high-tied black hair and crimson robe whip back, geometric ice shards and orange-gold sparks hang suspended mid-air, and a sharp magenta cross starburst glints in A’s eye. 3 (2-3s) | CU to MS, rapid lateral track along clashing blades and hands | Time snaps back to screaming velocity. A deflects the silver blade and instantly fires a \"Backflame Counter\"; B pulls his wrist back to parry and flicks low; A checks it cleanly. Tight motion reveals gripping knuckles, sharp metallic glints along sliding steel, and huge fire-and-ice curtains erupting outward before whipping back to a two-shot. 4 (3-4s) | FS, ground-skimming track along wet dark-gray roof ridge | Six hyper-fast ridge exchanges: A chains horizontal sweep, reverse diagonal cleave, and \"White-Hot Uprising\" like sweeping calligraphic fire ribbons; B answers with sliding \"Frost-Step Counter\", cross-guard check, and low riposte, leaving a short frost path cracking behind his boots as sequential fire-ice bursts shatter rows of tiles. 5 (4-5s) | MS to FS, radical three-point low-angle upward surge | B’s \"Cold-Tide Uprising\" raises a towering frost-blade wall from low stance; A springs off shattered flying tiles into a graceful Wuxia aerial back handspring over the ice, snapping into a vertical white-hot downward cleave. B catches it diagonally, blasting a fan-shaped shockwave outward as momentum hurls both toward the massive white fortress wall on the right. 6 (5-6s) | FS, REDLINE extreme fisheye rebound along white fortress wall | A kicks vertically off the massive white wall, exploding plaster dust into a diving \"Flame-Step Cut\"; B vaults off a short ice ridge to meet him mid-air. Extreme fisheye exaggerates blade-and-wall foreground parallax as twin broad fire-and-ice curtains detonate against the wall, permanently scarring it with deep black scorch marks and jagged frost trails. 7 (6-7s) | MS, rapid aerial descent tracking with 0.3s crisp slow-motion silhouette | Plummeting from the white wall toward the wet central stone courtyard, they trade four rapid mid-air redirections. A razor-clear 0.3s slow-motion beat frames their intersecting graphic silhouettes against the cold blue-gray city—crimson cloth, flying black hair, white haori, and swinging pommel chain vividly lit by alternating magenta and icy-blue light—before slamming down. 8 (7-8s) | MS, ultra-low water-skimming lateral track across courtyard | Touching down, A slides into a ground-hugging wide fire sweep across wet flagstones as B’s \"Frost-Step Counter\" slices in. The blast throws a wide fan of rainwater and billowing steam, engraving permanent crossing frost strips and scorch trails across the stone. Both dart through the blast gap trading five blistering close-quarters cuts. 9 (8-9s) | FS, extreme wide snap-out then rapid push-in (Twin Dragon-Head Clash) | Gripping two-handed, A drives forward with \"Dragon-Flame Heavy Cleave\", roaring fiery dragon head fronting a huge magenta flame ribbon; B simultaneously unleashes \"Ice-Dragon Heavy Cleave\", open-jawed frost dragon head leading swept-back ice blades. Both dragon fronts collide dead-center, exploding into a monumental fan-shaped shockwave that fractures courtyard slabs and launches massive geometric stone blocks skyward. 10 (9-10s) | MS, racing past blast edge into close-quarters flurry | Both dragon slashes dissipate completely. B steps diagonally through shattered ice to seize initiative—horizontal slash, low flick, reverse cleave; A angles his guard, twists his hips to evade, and snaps a counter-cut. Minor battle wear persists (A’s crimson hem slightly frayed, B’s white haori singed at the edge) as layered broad blade curtains detonate continuously around them. 11 (10-11s) | FS, plunging bird’s-eye shifting to low-angle ascent | B cleaves downward with an angled ice-dragon slash sealing the ground; A deflects, sidesteps, slices open the outer ice edge with a diagonal flame cut, and bounds lightly across suspended geometric stone slabs and a low pillar with Wuxia agility up onto the highest roof ridge. B sprints up an icy trail right behind him, exchanging strikes all the way up the roof slope. 12 (11-12s) | MS, dynamic high-speed orbital track on high roof ridge | Landing on the high ridge, combat hits 6–8 beats per second: A chains tile-skimming sweeps, reverse uprisings, and spinning pressure cleaves, layering calligraphic white-hot fire over lingering embers. B’s guarding ice curtains erupt with dense branching fractures as he is driven step by step toward the roof’s edge. 13 (12-13s) | MCU to FS, 0.6s ultra-clear slow-motion orbital charge into extreme dive | Vaulting off a final parry beneath the cold storm clouds, time drops into an exquisitely clear 0.6s slow-motion orbital shot circling A’s elongated backlit silhouette—flowing black hair and deep crimson robe whipping dramatically as both hands lock onto his dark steel katana, immense calligraphic magenta white-hot fire condensing along the blade, and a blinding white-hot cross starburst glinting down the blade tip. Time snaps violently back to impossible speed as A dives in extreme fisheye perspective delivering his decisive \"White-Hot Final Cleave\". 14 (13-14s) | CU to FS, blade impact closeup → B&W graphic impact frames → whip pull-back | A’s massive \"White-Hot Final Cleave\" crashes into B’s two-handed guarding ice curtain—closeup reveals branching cracks violently spiderwebbing across the ice as B’s silver blade is forced outward. Two razor-sharp high-contrast black-and-white graphic impact frames flash instantaneously, followed by a roaring white-hot explosion of magenta flame waves, shattered cyan ice blades, and an entire row of geometric roof tiles rocketing toward the camera. B’s shoulders buckle and he skids off-balance down toward an adjacent lower roof slope (bloodless, impact fully absorbed by his blade and ice guard). 15 (14-15s) | FS, slow lateral pull-back framing both fighters to confirm victory | B slides down the lower tiled slope kicking up loose tiles, dropping onto one knee and planting his silver katana into the roof to brace himself—fully conscious, ceasing attack, pommel chain swaying gently. Above on the high ridge, A stands composed in recovery stance with his dark blade pointed down, gazing coolly at the kneeling B, unmistakably victorious. Dying magenta sparks fade, geometric tiles and ice shards bounce to rest, steam curls up from frost trails and scorch marks, and the ancient city settles back into cold blue-gray post-rain light with only wind and settling debris. dialogue, speech, narration, voiceover, battle cries, screaming, singing, lip-syncing, BGM, background music, melody, drums, choir, soundtrack, subtitles, captions, attack name text, comic onomatopoeia, watermarks, UI, logos. independent living dragons, looping coiled dragon bodies, autonomous homing energy creatures, riding dragons, old sword waves turning back to attack again (dragon heads exist only as the leading edge of a single heavy slash and shatter on contact). thin weak sword trails, sparse sparks, B having only tiny ice flakes without massive broad ice curtains, flat flashes without volumetric fire-ice bursts, fighters freezing to wait for VFX, explosions permanently hiding characters, prolonged pure-white screen washout. sluggish choppy slow motion, frozen slideshow stills, idle charging stances, pauses resetting combos, prolonged blade-locking push stalemate, prolonged energy beam stalemate, disconnected swings without parry-counter causality. third character, duplicate fighters, character design drift, swapped outfits or weapons, extra weapons, detached hilt chain, deformed anatomy, clipping limbs, flickering brushwork, glossy plastic 3D CGI, inconsistent art style. ungrounded teleportation, effortless mid-air hovering, dizzy chaotic camera spin, spatial jump cuts, extreme distant shots hiding swordplay, excessive camera shake obscuring action, sudden scene changes, self-healing architecture, vanishing scorch or frost marks. blood, gore, open wounds, organs, splatter, reversed or ambiguous winner (combat ends cleanly before 14s with B conscious on one knee defeated and A standing victorious).",
+      "author": {
+        "name": "小宇Chengzi",
+        "handle": "Chengzilhy",
+        "profile_url": "https://x.com/Chengzilhy"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Chengzilhy/status/2128319506699399396",
+      "image": "examples/video/x-01883.webp"
+    },
+    {
+      "id": "x-01884",
+      "category": "Video",
+      "title": "3D Animated Family Rainy-Day Story",
+      "model": "Seedance 2.5",
+      "prompt": "Create an enchanting, heartwarming, cinematic 3D animated family story in a high-quality Pixar-inspired animation style, vertical 9:16 format.\n\nCHARACTER CONSISTENCY:\nMOM: A cheerful mother with a messy auburn bun, warm hazel eyes and a dusting of freckles. She wears a denim apron over a white shirt and rolled-up jeans.\nDAD: A gentle father with short curly black hair, dark brown eyes and a warm smile. He wears a teal sweater and khaki trousers.\nDAUGHTER: A curious 7-year-old girl with long straight black hair in a side braid, bright brown eyes and a small gap-toothed smile. She wears a lavender raincoat, striped leggings and yellow wellington boots.\nGRANDPA: A kind elderly man with white hair, a bushy white moustache, round spectacles and a green knitted vest.\nMaintain identical faces, hairstyles, body proportions and character designs throughout.\n\nSCENE 1 – THE SEED\nAt Grandpa's sunny countryside cottage, he places a tiny glowing seed in the girl's palm and whispers that it needs love to grow.\n\nSCENE 2 – PLANTING TOGETHER\nIn the backyard garden, the girl digs a small hole with a tiny shovel. Dad helps her pat the soil while Mom waters it with a little can.\n\nSCENE 3 – WAITING PATIENTLY\nEach morning the girl checks the pot, her face full of hope. Nothing grows yet. Her shoulders droop.\n\nSCENE 4 – GRANDPA'S ADVICE\nOn the porch swing, Grandpa tells her that good things take time. He hands her a small watering can with a smile.\n\nSCENE 5 – SINGING TO THE SOIL\nThe girl hums a gentle tune beside the pot while Dad strums a ukulele and Mom hangs washing nearby. Fireflies drift around them.\n\nSCENE 6 – THE BIG STORM\nDark clouds roll in. Rain pounds the garden. The girl rushes out in her raincoat and shields the pot with her arms as the family runs to help.\n\nSCENE 7 – THE QUIET AFTERMATH\nThe storm passes. The family gathers around the muddy pot, holding their breath. Soft golden light breaks through the clouds.\n\nSCENE 8 – A TINY MIRACLE\nA small green sprout pushes through the soil, glittering with raindrops. The girl gasps and the whole family cheers.\n\nSCENE 9 – GROWING TOGETHER\nSeasons pass in a smooth transition. The sprout grows into a tall tree with glowing blossoms as the girl grows slightly taller beside it.\n\nSCENE 10 – THE TREE SWING\nDad hangs a wooden swing from a strong branch. The girl swings high while petals fall around her and Grandpa laughs.\n\nFINAL SCENE – A PICNIC UNDER THE TREE\nThe whole family shares a picnic beneath the blossoming tree at golden hour. The girl rests her head on Grandpa's shoulder. The camera slowly rises through the glowing branches into a sky full of floating petals.\n\nVISUAL STYLE:\nHigh-end 3D animated movie quality, expressive faces, realistic fabric textures, lush gardens, glowing magical particles, soft cinematic lighting, smooth camera transitions, depth of field, vibrant warm colors and emotional storytelling.\n\nIMPORTANT: Every scene must flow naturally into the next. Keep the same characters and outfits throughout, with the raincoat and boots only in Scenes 6 and 7 and light summer clothes in the final two scenes. Avoid facial changes, distorted hands, random clothing changes and character duplication. Make it look like a professional animated family movie.",
+      "author": {
+        "name": "Abkr Sadiq | AI",
+        "handle": "abs_crea8or",
+        "profile_url": "https://x.com/abs_crea8or"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/abs_crea8or/status/2128043611862323389",
+      "image": "examples/video/x-01884.webp"
+    },
+    {
+      "id": "x-01885",
+      "category": "Video",
+      "title": "Baby Dragon Emerging from a Storybook",
+      "model": "Seedance 2.5",
+      "prompt": "Create a magical, ultra-realistic fantasy cinematic video set in a beautiful enchanted garden during golden hour.\n\nA young woman with long brown hair, wearing a simple elegant outfit, sits beside a large open ancient storybook on a wooden table. A cute, adorable pink baby dragon with tiny horns, soft pink scales, large expressive eyes, and delicate wings magically emerges from the book.\n\nInitially, the girl looks surprised and gently raises her finger to her lips, asking the little dragon to stay quiet. The baby dragon curiously interacts with the magical book, moving its tiny claws across the pages.\n\nSuddenly, the dragon comes fully alive, spreads its beautiful wings, and jumps out of the book. It playfully flaps its wings, walks around the table, opens its mouth, and expresses excitement.\n\nThe girl watches the adorable creature with amazement and happiness. The dragon explores the garden, moves around the books, and creates a magical fairytale atmosphere.\n\nIn the final scene, the girl stands up and walks peacefully through the garden while the adorable pink dragon remains nearby.\n\nVisual Style: Ultra-photorealistic 3D animation, magical fantasy atmosphere, cinematic storytelling, warm golden-hour sunlight, realistic dragon movements, detailed pink scales, expressive facial animations, soft depth of field, beautiful autumn garden, professional camera movements, 4K quality.\n\nImportant: Maintain consistent character appearance, dragon design, clothing, environment, and lighting throughout the entire video. Smooth transitions, natural movements, realistic physics, and no sudden scene changes.",
+      "author": {
+        "name": "Aiza",
+        "handle": "AizaAi12",
+        "profile_url": "https://x.com/AizaAi12"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AizaAi12/status/2127720399345418324",
+      "image": "examples/video/x-01885.webp"
+    },
+    {
+      "id": "x-01886",
+      "category": "Video",
+      "title": "Bowling with a Purple Dragon",
+      "model": "Seedance 2.5",
+      "prompt": "Create an ultra-realistic, cinematic fantasy video featuring a young woman and a large, adorable purple-blue dragon playing bowling together in a beautiful medieval garden.\n\nThe scene begins with the woman arranging wooden bowling pins on a green grassy lawn while the friendly dragon watches curiously beside her. The dragon lowers its large spiky head toward the bowling pins, carefully examining them.\n\nNext, the dragon playfully pushes a bowling ball with its front claw, sending the ball rolling across the grass and knocking down several wooden bowling pins. The woman reacts with excitement and laughter.\n\nShow the dragon and woman enjoying their playful game together. The woman picks up a bowling pin while the dragon gently interacts with her. In the final scene, the dragon sits proudly beside the woman, spreading its beautiful purple wings as they prepare for another round of bowling.\n\nVisual Style: Ultra-realistic 3D animation, cinematic fantasy atmosphere, detailed dragon scales, expressive golden eyes, beautiful purple wings, natural character movements, realistic physics, warm golden-hour sunlight, lush green garden, smooth camera movements, professional cinematic shots, highly detailed textures, 4K quality.\n\nImportant: Maintain consistent character appearance, dragon design, clothing, environment, and proportions throughout the entire video. Make all movements smooth, natural, playful, and believable.",
+      "author": {
+        "name": "Aiza",
+        "handle": "AizaAi12",
+        "profile_url": "https://x.com/AizaAi12"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AizaAi12/status/2128308211673710870",
+      "image": "examples/video/x-01886.webp"
+    },
+    {
+      "id": "x-01887",
+      "category": "Video",
+      "title": "Mother and Baby 3D Short Film",
+      "model": "Seedance 2.5",
+      "prompt": "Create a Ultra-realistic clinematic vedio in vertical 9:16 format.\n\nCreate a heart-touching cinematic 3D animated short film about a mother and her little baby. The mother lovingly hugs her baby before leaving for work. The baby watches her leave with tears in his eyes. The mother works hard at her office but misses her child. Later, she returns home and hugs her baby tightly. Show beautiful emotional facial expressions, realistic movements, soft cinematic lighting and detailed 3D animation. Make viewers feel the love between mother and child. Vertical 9:16, ultra HD, emotional storytelling.",
+      "author": {
+        "name": "Amira Noor",
+        "handle": "AmiraNoor996",
+        "profile_url": "https://x.com/AmiraNoor996"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AmiraNoor996/status/2128314570066288826",
+      "image": "examples/video/x-01887.webp"
+    },
+    {
+      "id": "x-01888",
+      "category": "Video",
+      "title": "Dark Fantasy Battle in Three Shots",
+      "model": "Seedance 2.5",
+      "prompt": "DARK FANTASY CINEMATIC BATTLE | 30 SECONDS\n\nCreate a photorealistic, AAA-quality dark-fantasy battle cinematic in 16:9, lasting 30 seconds, divided into 3 shots of 10 seconds each. Maintain consistent characters, environment, and visual style throughout.\n\nCHARACTERS:\n\nHeroine: Young pale-skinned woman with long straight black hair, emotionless expression, and a tattered black hooded cloak. Wields an exceptionally long, thin katana. Agile, fast, and deadly.\n\nWraith: Floating skeletal spirit with a bone-white skull, glowing molten-orange ribcage, black smoky body, torn rags, rusted chains, long claws, and glowing red eyes.\n\nENVIRONMENT & STYLE:\n\nDestroyed medieval shoreline, ankle-deep grey seawater, broken wooden barricades, wrecked sailing ship, scattered debris, and a distant dark pagoda. Overcast sky with dramatic sunlight breaking through clouds. Desaturated teal-grey color grading, crushed blacks, orange glow exclusively from the wraith, anamorphic lens, realistic water physics, cinematic motion blur.\n\nSHOT 1 (0–10s): The heroine kneels in shallow water with her katana drawn. The wraith dives toward her through black smoke. She dodges, rolls, and counters with a powerful sword strike, piercing its glowing ribcage. Orange embers explode as they clash.\n\nSHOT 2 (10–20s): The wraith unleashes a shockwave, throwing her across the water. She recovers into a crouch, black energy swirling around her hand. She charges forward and clashes with the creature mid-air. The wraith dissolves into black ash, reforms behind her, and launches a giant black smoke projectile, creating a massive water explosion.\n\nSHOT 3 (20–30s): The heroine leaps through the water spray and delivers a powerful katana slash. The wraith transforms into a gigantic skeletal demon covered in chains and burning debris. Its red eyes ignite as it charges directly toward the camera through the water. The heroine raises her sword. Dramatic camera push-in followed by a hard cut to black.\n\nSOUND DESIGN: Epic orchestral soundtrack, deep taiko drums, metallic sword clashes, rattling chains, demonic screams, explosive water impacts, powerful bass, and cinematic atmospheric effects. No dialogue.\n\nQUALITY: Ultra-realistic AAA game cinematography, fluid combat choreography, realistic physics, consistent character identity, detailed VFX, dramatic camera movements, no flickering, no distorted anatomy, no subtitles, no watermark.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2127808545953640756",
+      "image": "examples/video/x-01888.webp"
+    },
+    {
+      "id": "x-01889",
+      "category": "Video",
+      "title": "Golden Hour Tropical Coastline Aerial",
+      "model": "Seedance 2.5",
+      "prompt": "TROPICAL PARADISE | GOLDEN HOUR COASTLINE\n\nDuration: 30 Seconds | Cinematic Realism | 16:9\n\nCreate a breathtaking 30-second ultra-realistic cinematic aerial video of a tropical beach during golden hour.\n\nSCENE & CAMERA MOVEMENT\n\n0–8 seconds: Begin with a low-flying drone shot just above the ocean surface, smoothly tracking parallel to the shoreline. Gentle turquoise waves roll toward the golden sandy beach, creating delicate white foam and realistic water reflections.\n\n8–16 seconds: The drone continues gliding forward along the waterline, gradually revealing a beautiful tropical coastline. Tall palm trees sway gently in the ocean breeze, while traditional beach huts sit beneath the lush greenery. Warm sunlight illuminates the landscape.\n\n16–23 seconds: The camera subtly rises while maintaining its forward movement, revealing magnificent lush green mountains stretching along the coastline. A couple walks peacefully along the distant shoreline, leaving subtle footprints in the wet sand.\n\n23–30 seconds: Transition into a wider cinematic aerial view, smoothly revealing the entire tropical coastline, rolling ocean waves, palm-lined beach, beach huts, and dramatic green mountains. The golden sunlight creates a dreamy, peaceful atmosphere as the shot continues its elegant forward glide.\n\nVISUAL STYLE & QUALITY\n\n- Photorealistic cinematic travel cinematography.\n- Natural golden-hour lighting and warm sunlight.\n- Crystal-clear turquoise ocean with realistic wave physics.\n- Detailed tropical vegetation and lush mountain textures.\n- Subtle atmospheric haze and natural reflections.\n- Smooth, stabilized drone movement with no sudden camera transitions.\n- Wide-angle composition with realistic depth and scale.\n- Premium luxury travel documentary aesthetic.\n- Natural environmental ambience: gentle waves, ocean breeze, distant seabirds.\n\nCONTINUITY & MOTION\nMaintain consistent geography, lighting, ocean direction, and environmental details throughout all 30 seconds. Keep the drone movement fluid and physically realistic. All elements should have subtle natural motion.\n\nNEGATIVE PROMPT: CGI appearance, artificial colors, oversaturated water, distorted mountains, duplicated palm trees, unnatural waves, floating objects, jerky camera movement, flickering, warped people, excessive motion blur, unrealistic lighting, text, logos, watermarks.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2128174107506467056",
+      "image": "examples/video/x-01889.webp"
+    },
+    {
+      "id": "x-01890",
+      "category": "Poster Design",
+      "title": "FOCUS Camera Lens Fashion Campaign",
+      "model": "GPT Image 2",
+      "prompt": "A Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model in white shorts and fitted crop top sitting confidently on the lens, one leg bent and one extended downward, sleek ponytail, athletic yet elegant pose, minimal dark studio background, bold oversized typography “FOCUS” behind the model in modern condensed font, glossy reflective floor, cinematic lighting with soft highlights and deep shadows, ultra-clean composition, high-end editorial aesthetic, product integrated naturally with model posture, sharp details",
+      "author": {
+        "name": "Aniya",
+        "handle": "aniyaintel",
+        "profile_url": "https://x.com/aniyaintel"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/aniyaintel/status/2127973365331980596",
+      "image": "examples/poster-design/x-01890.webp"
+    },
+    {
+      "id": "x-01891",
+      "category": "Illustration & 3D",
+      "title": "Watercolor Travel-Journal City Page",
+      "model": "GPT Image 2.6",
+      "prompt": "Create an exquisite vintage watercolor travel-journal illustration celebrating [CITY NAME], [COUNTRY], capturing its architectural beauty, cultural identity and everyday atmosphere.\n\n1. EDITORIAL TITLE\n\nAt the top left, feature the destination name in large, expressive hand-painted black lettering:\n\n[DESTINATION NAME]\n\nUnderneath, add a short, poetic travel tagline, such as:\n\n“Tradition Today, Memories Forever.”\n\nUse elegant, widely spaced uppercase typography.\n\nAdd a small handwritten introductory note describing the spirit of the destination.\n\n2. DOMINANT ARCHITECTURAL SCENE\n\nCreate a breathtaking hand-painted watercolor illustration featuring the destination’s most recognisable landmark as the dominant architectural subject.\n\nInclude:\n\n* One iconic architectural landmark.\n* One or two complementary buildings or structures.\n* A recognisable city skyline or natural landscape.\n* Authentic architectural proportions, details and materials.\n\nPreserve the true identity of every landmark.\n\n3. HUMAN STORIES AND LOCAL LIFE\n\nBring the scene to life with small, beautifully illustrated human figures.\n\nInclude people walking through historic streets, local artists sketching architecture, visitors exploring landmarks and people wearing culturally appropriate traditional clothing.\n\nKeep the figures natural, delicate and proportionate to the surroundings.\n\n4. CULTURAL DETAILS\n\nAdd small illustrated cultural elements around the main scene:\n\n* Traditional local food and beverages.\n* Flowers, trees and native plants.\n* Local street-life details.\n* Traditional clothing or accessories.\n* Small architectural sketches and cultural objects.\n\n5. TRAVEL JOURNAL ANNOTATIONS\n\nInclude delicate handwritten notes, tiny arrows pointing towards landmarks, miniature architectural drawings, small location stamps and little descriptive labels.\n\nAdd a small secondary illustration in one corner showing a famous local food or drink on a plate or traditional serving tray.\n\nMake the annotations feel like personal notes written by a traveller or artist.\n\n6. ARTISTIC STYLE\n\nFine black ink architectural linework combined with loose, expressive watercolor washes.\n\nDelicate pen-and-ink outlines, subtle coloured-pencil details, transparent watercolor layering, soft pigment bleeding, natural paper grain and beautifully imperfect hand-drawn textures.\n\nInspired by vintage European travel sketchbooks, architectural watercolor paintings and sophisticated illustrated travel magazines.\n\n7. COLOUR PALETTE\n\nUse a soft, destination-inspired palette with warm ivory, muted sage, dusty pink, faded terracotta, pale sky blue and gentle earthy browns.\n\nAllow the colours to blend naturally without looking overly saturated.\n\n8. BACKGROUND AND COMPOSITION\n\nWarm ivory handmade paper background.\n\nVertical 4:5 editorial composition.\n\nKeep the upper portion relatively airy for typography and handwritten notes. Let the main architectural illustration occupy the central and lower portions.\n\nAdd small independent sketches around the edges to create the feeling of an artist’s illustrated travel diary.\n\n9. FINAL RESULT\n\nAn elegant, nostalgic, museum-quality watercolor travel journal page that tells the story of a destination through its architecture, people, culture and little everyday moments.\n\nEvery destination must have authentic landmarks and its own distinctive cultural identity.\n\nNo photorealism, no 3D rendering, no generic architecture, no excessive decoration, no watermarks.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2128003382581534844",
+      "image": "examples/illustration-3d/x-01891.webp"
+    },
+    {
+      "id": "x-01892",
+      "category": "Photography",
+      "title": "Alpine Ski Suit Editorial Portrait",
+      "model": "Nano Banana 2",
+      "prompt": "Waist-up editorial portrait of a confident woman standing on a snowy mountain slope, body slightly turned to the side, head angled away from the camera, strong profile emphasis. One hand resting casually in the pocket, the other holding a glossy black ski helmet close to the hip. Outfit: fitted black ski suit with a structured silhouette, matte fabric, integrated belt cinched at the waist. Clean white sporty stripes on shoulders and sleeves, subtle technical details and zippers visible. Minimalistic, high-end alpine aesthetic. Hair: long hair pulled into a high sleek ponytail, smooth texture, no flyaways, polished and practical. Makeup: sharp winged eyeliner, defined lashes, soft contour, neutral nude lips, cool-toned winter glow. Expression: calm, focused, slightly distant, confident and composed. Location: high-altitude snowy mountains, wide alpine landscape with ski lifts and distant slopes visible, clear blue sky, crisp winter air. Lighting: bright natural daylight, clean winter sun, cool highlights with soft shadows sculpting the face. Photography style: Pinterest alpine luxury, modern winter editorial, fashion-meets-sport aesthetic. Soft sculpted face, rosy cheeks, glossy lips, clean defined brows. Neutral cool daylight with balanced shadows. Added fine film grain, realistic skin pores, subtle glow. Ultra-detailed",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2127983599525712109",
+      "image": "examples/photography/x-01892.webp"
+    },
+    {
+      "id": "x-01893",
+      "category": "Photography",
+      "title": "Black Cat Mask Studio Portrait",
+      "model": "Nano Banana 2",
+      "prompt": "A black-and-white studio portrait of a woman wearing a glossy black cat mask with prominent ears and a sparkling diamond choker necklace.  Subject: A young woman with long dark hair, fair skin, and a direct, confident gaze.  Clothing: She wears a black lace glove on her left hand and a multi-row diamond or crystal choker around her neck; the rest of her attire is bare shoulders.  Action: Her head is tilted slightly to the side, and her gloved hand rests gently against her collarbone in a poised gesture.  Environment: A plain, neutral gray studio background with no distinct objects or scenery.  Camera: Close-up framing focusing on the face and upper chest, utilizing a shallow depth of field that keeps the eyes sharp while softening the hair edges.  Lighting: Soft, diffused studio lighting creates gentle shadows and highlights the sheen on the mask and the sparkle of the jewelry without harsh contrast.  Style Details: High-contrast black-and-white photography with a polished, high-fashion aesthetic.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2128149694182572079",
+      "image": "examples/photography/x-01893.webp"
+    },
+    {
+      "id": "x-01894",
+      "category": "Photography",
+      "title": "Pink Sunset Beach Portrait",
+      "model": "Nano Banana 2",
+      "prompt": "A beautiful young woman with straight hair falling over her shoulders and back sits on a sandy beach. A red plumeria flower is tucked behind her right ear. Her eyes are closed, her face is turned slightly to the right, illuminated by soft pink sunset light. The overall lighting is a delicate pink sunset, creating warm highlights on her cheekbones, lips, and hair.\n\nShe is wearing a light pink strapless top and matching light pink trousers — the clothing must be strictly preserved.\n\nPose: medium shot, with emphasis on the upper body and hair.\n\nThe background is enhanced with more palm trees: several tall palms and their branches fill the upper part of the frame, especially along the edges, creating a denser natural frame around the head. In the background is a calm blue ocean, while a distant pier or jetty is visible on the right horizon. The sky is soft pink at sunset, clear and gentle. The sand is light golden with long diagonal shadows cast by the palm trees.\n\nThe hair is voluminous, lively, slightly tousled, and falls freely over the body, with some strands falling over the left side of the face.\n\nEyes: expressive black winged eyeliner, long extended black eyelashes. Lips: with a defined, slightly darker outline and glossy lipstick (glossy lips, slightly overlined).\n\nNails: long, pointed, dusty pink.\n\nShot as if taken on an iPhone 15: slight digital noise, soft sharpness, barely noticeable grain, a candid lifelike frame effect, soft flash, natural skin and hair detail.\n\nThe overall mood is calm, summery, and romantic, with soft pink sunset light and an enhanced tropical atmosphere created by the abundance of palm trees.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2128323350837547102",
+      "image": "examples/photography/x-01894.webp"
+    },
+    {
+      "id": "x-01895",
+      "category": "Photography",
+      "title": "Pink Macrame Mirror Selfie",
+      "model": "Nano Banana 2",
+      "prompt": "Cinematic close-up portrait of a girl. She is standing in her bedroom taking a photo in the mirror on a phone in a pink case. Face is visible looking at the camera. Detailed. She is wearing a long pink T-shirt and over it a woven macrame mesh made of pink threads, woven to the edge of the T-shirt. Long loose hair, and on top a pink denim beanie hat with cat ears. White watch on hands. Background window with curtains, bed made with a beige bedspread. Day lighting. Format 9:16. Eyelashes are lush. She made duck lips and closed one eye. Hair is shiny and straight.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2128119495566705121",
+      "image": "examples/photography/x-01895.webp"
+    },
+    {
+      "id": "x-01896",
+      "category": "Photography",
+      "title": "Hotel Dressing Room Menswear Editorial",
+      "model": "Nano Banana Pro",
+      "prompt": "Create an ultra-realistic premium cinematic fashion editorial photograph featuring a stylish young adult male model.\n\nMODEL & APPEARANCE:\n\nA handsome young adult male model with a slim, well-proportioned physique, fair natural skin tone, thick voluminous messy dark-brown hair with subtle warm highlights, clean-shaven face, and naturally defined facial features. He wears oversized glossy black rectangular sunglasses with dark lenses and maintains a confident, sophisticated expression.\n\nOUTFIT STYLE:\n\n- Premium oversized white formal dress shirt with a structured pointed collar.\n- Elegant slim black necktie with a subtle textured finish.\n- Shirt naturally relaxed with realistic fabric folds.\n- Minimal silver ring on one finger.\n- No additional accessories.\n\nPOSE & BODY LANGUAGE — SEATED CLOSE-UP:\n\nThe model is sitting elegantly on a luxurious dark-brown leather armchair inside a premium vintage hotel dressing room.\n\nHis body is slightly angled toward the camera, with relaxed shoulders and a sophisticated posture.\n\nHis right hand gently holds and adjusts his black necktie near the collar, while his left arm rests naturally on the armrest.\n\nHis head is slightly tilted upward and turned toward the left. His lips are slightly parted, creating a confident, effortless luxury editorial expression.\n\nCAMERA & FACE FRAMING:\n\n- Tight medium close-up portrait, focusing primarily on the face, shoulders, chest and necktie.\n- Face prominently occupies the frame.\n- Camera positioned slightly below eye level.\n- Capture realistic facial details, hairstyle, sunglasses and natural skin texture.\n- Beautiful shallow depth of field with softly blurred background.\n- Face and sunglasses in extremely sharp focus.\n\nLOCATION & BACKGROUND:\n\nA sophisticated luxury hotel dressing room or premium boutique fitting room. Warm brown wooden wall panels, elegant clothing racks with premium brown formal jackets hanging behind the model, a large mirror, and beautiful beige textured curtains on the right side.\n\nLIGHTING & CAMERA:\n\n- Warm direct camera flash photography.\n- Soft golden ambient lighting.\n- Natural shadows and realistic skin texture.\n- Subtle film grain.\n- Vintage 35mm fashion photography aesthetic.\n- Professional editorial color grading.\n- Cinematic background blur.\n- Sharp focus on the model's face.\n\nIMAGE QUALITY:\n\nUltra-photorealistic, premium luxury fashion campaign, realistic fabric details, accurate anatomy, natural hands and fingers, professional photography, high dynamic range, 2K detail.\n\nCOMPOSITION:\n\nVertical 4:5 portrait aspect ratio. Model seated naturally in the center. Prioritize facial close-up and upper-body details. Maintain elegant negative space and realistic proportions.",
+      "author": {
+        "name": "Hassan",
+        "handle": "Hasn4834",
+        "profile_url": "https://x.com/Hasn4834"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Hasn4834/status/2128148710123295163",
+      "image": "examples/photography/x-01896.webp"
+    },
+    {
+      "id": "x-01897",
+      "category": "Photography",
+      "title": "Two Worlds Joined by One Object",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a square premium surreal editorial photograph. Join [WORLD A] and [WORLD B] through one recognizable [CONNECTING OBJECT]. Example: desert sand opens into turquoise ocean along a single brass zipper. Credible textures, matched golden side light, coherent scale and minimal composition. No people or headline. Small semi-transparent Ksa8Turky signature at lower left. Surreal art, not documentary photography.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/ksa8Turky/status/2128265202710052905",
+      "image": "examples/photography/x-01897.webp"
+    },
+    {
+      "id": "x-01898",
+      "category": "Poster Design",
+      "title": "Country Panorama in a Glass Arch",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a luxurious, dreamy country travel-art collection in the exact visual language of an elegant premium tourism campaign: a large transparent crystal/glass architectural frame or arched glass display standing on a glossy reflective surface, containing a highly detailed cinematic illustration of the destination. For [COUNTRY], feature its most iconic landmarks, historic architecture, distinctive landscapes, local transportation, cultural elements, national flag, flowers and recognizable scenery arranged as one seamless poetic panorama. Use warm golden-hour sunlight, soft atmospheric haze, pastel cream, champagne, muted blue and sage tones, delicate clouds, subtle birds, realistic glass refraction and rainbow prism highlights along the edges. Create a perfect mirror reflection beneath the glass structure, extending the entire composition downward with beautifully softened reflections. Add elegant editorial typography at the top reading “[COUNTRY]”, with smaller refined text “THE SOUL OF [COUNTRY]” and “A JOURNEY THROUGH TIME • 2026” beneath it. Sophisticated luxury travel magazine aesthetic, photorealistic yet painterly, cinematic depth, fine-art composition, extremely detailed architecture, serene atmosphere, premium advertising photography, symmetrical balanced framing, soft film grain, 8K, vertical 4:5, no clutter, no modern UI elements, no extra text.",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2128043240775667733",
+      "image": "examples/poster-design/x-01898.webp"
+    },
+    {
+      "id": "x-01899",
+      "category": "Photography",
+      "title": "Backstage Film Actress Close-Up",
+      "model": "Seedream 5.5",
+      "prompt": "Vertical 3:4 backstage documentary close-up portrait of a 26-year-old East Asian film actress turning slightly from the side toward the lens, chin level, relaxed natural half-smile. Distinct sculpted facial structure, prominent high cheekbones and a clean angular slightly square jawline, balanced firm chin. Wide-set narrow almond eyes with a slight upward outer corner, relaxed upper eyelids and fine straight natural lashes, natural dark eyebrows with visible individual hairs. Straight defined nose, full plush lips slightly parted with muted matte terracotta lipstick. Matte unretouched warm-ivory skin with visible fine pores and subtle natural skin texture. Loose dark wavy hair parted off-center with a few natural strands near her cheek, wearing a minimalist dark charcoal square-neck knit top. Even overcast daylight from a large studio window against a softly blurred pale gray interior wall and window frame. 50mm f/2.0 lens, Kodak Portra 160 natural daylight film grain, raw unretouched editorial photograph.",
+      "author": {
+        "name": "无敌的阿杰",
+        "handle": "AJCreatesAI",
+        "profile_url": "https://x.com/AJCreatesAI"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AJCreatesAI/status/2127970147558432947",
+      "image": "examples/photography/x-01899.webp"
+    },
+    {
+      "id": "x-01900",
+      "category": "Illustration & 3D",
+      "title": "Brass Mechanical Octopus in a Pool",
+      "model": "Nano Banana Pro",
+      "prompt": "An enormous mechanical octopus emerging from the surface of a perfectly still swimming pool, its intricate brass tentacles holding completely ordinary household objects like priceless museum artifacts.\n\nStyle: surreal industrial design, hyperrealistic 3D",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AllaAisling/status/2127374836091793548",
+      "image": "examples/illustration-3d/x-01900.webp"
+    },
+    {
+      "id": "x-01901",
+      "category": "Illustration & 3D",
+      "title": "Upside-Down Race in a Space Station",
+      "model": "Nano Banana Pro",
+      "prompt": "A professional racing driver navigates an impossible track built across the enormous curved interior of a rotating space station, with the vehicle racing upside down through a series of illuminated tunnels.\n\nStyle: premium science-fiction motorsport film",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AllaAisling/status/2128101121897984228",
+      "image": "examples/illustration-3d/x-01901.webp"
+    },
+    {
+      "id": "x-01902",
+      "category": "Photography",
+      "title": "Watchmaker's Clock Without Hands",
+      "model": "Nano Banana Pro",
+      "prompt": "An elderly watchmaker surrounded by hundreds of unfinished clocks, carefully building one final clock that has no hands, only a tiny moving photograph inside.\n\nStyle: poetic cinematic fine art",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AllaAisling/status/2127738733738996165",
+      "image": "examples/photography/x-01902.webp"
+    },
+    {
+      "id": "x-01903",
+      "category": "Product & Brand",
+      "title": "Levitating Ingredients Product Shot",
+      "model": "Nano Banana Pro",
+      "prompt": "A premium advertising photograph of [PRODUCT] surrounded by its essential ingredients suspended in a carefully orchestrated three-dimensional arrangement, each ingredient positioned at a different depth, crisp micro-details, directional studio lighting, elegant negative space, refined color harmony, high-end commercial art direction.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/AllaAisling/status/2128265706215231651",
+      "image": "examples/product-brand/x-01903.webp"
+    },
+    {
+      "id": "x-01904",
+      "category": "Photography",
+      "title": "Night Street Portrait in a Black Blazer",
+      "model": "Nano Banana 2.1",
+      "prompt": "A candid nocturnal street portrait of a young man with warm tan skin and short curly dark brown hair above the ears featuring messy natural curls, flyaways, moderate volume, and a matte finish, positioned off-center to the right under the rule of thirds. Wearing an oversized black blazer over a bright white wide-collared dress shirt unbuttoned at the chest and black trousers, he stands facing the camera with level shoulders, shifted weight, and both hands tucked casually inside his trouser pockets, offering a subtle, relaxed open smile showing his upper teeth while squinting against the light with relaxed eyebrows. Behind him stands a dark, worn ornate wrought-iron gate with repeating scrollwork, flanked on the left by a tall weathered cool light gray classical stone column marked by raw rough concrete textures, water stains, and dark vertical streaks, while a worn reflective brass intercom panel and a small red-brown address plaque sit on the gate beside him above a dark gray grid-patterned cobblestone pavement. A single harsh, direct front on-camera flash creates high-contrast low-key lighting with specular highlights across his face, white collar, brass intercom, and stone pillar, casting short, harsh deep black shadows into the dark courtyard behind him, all anchored in a desaturated monochromatic palette of deep charcoal black, weathered stone gray, bright white, and warm skin tones accented by a glowing retro orange vertical 7-segment LED date stamp reading '98 6 22 in the bottom-left corner. Captured straight on with a 1990s 35mm point-and-shoot camera using a 35mm lens and ISO 400 color negative film at f/5.6 and 1/60s, the photograph exhibits medium depth of field, slightly soft sharpness, moderate-to-heavy analog film grain, subtle vignetting, and lifted greenish-brown shadows for a raw, nostalgic European late-night aesthetic, framed in a 3:4 vertical aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/pictsbyai/status/2128028644530413663",
+      "image": "examples/photography/x-01904.webp"
+    },
+    {
+      "id": "x-01905",
+      "category": "Poster Design",
+      "title": "Speculative City Blueprint Posters",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, 16:9, do this for 4 cities: Act as a rendering engine executing SpeculativeBlueprintRenderer($ subject).\ninfer($ subject) -> BlueprintSpec(architecture_vocabulary, transport_systems, key_metrics, spatial_layout)\ntypography = build_monumental_type(word=\"$subject\", style=\"bold, geometric, acting as a structural frame/mask for the city\")\ncityscape = generate_line_art_city(spec, style=\"precise technical drafting, isometric/perspective depth, dense skybridges and mega-towers\", shading=\"none\")\nhud = generate_technical_annotations(spec, elements=[\"compass rings\", \"topographic maps\", \"leader lines with AI-inferred bilingual annotations\", \"data tables of AI-inferred metrics\"])\nrender(compose(typography, cityscape, hud), color_mode=\"1-bit monochrome (pure black ink on white)\", texture=\"clean vector drafting\")\nInvariants: The city must be rendered purely in line art (no shading/gradients). The monumental typography must interact with or frame the city. The HUD must feature AI-inferred architectural metrics and mapping.\nForbidden: No color, no grayscale shading, no photorealism, no empty spaces, no generic sci-fi cities (all architecture must be semantically inferred from $ subject), no missing technical annotations.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2127787052527763811",
+      "image": "examples/poster-design/x-01905.webp"
+    },
+    {
+      "id": "x-01906",
+      "category": "Illustration & 3D",
+      "title": "Classic Books Made of Paper",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, 16:9, do this for shahnameh and 3 other non-copyrighted books: B₁  MATERIAL MONISM (The Paper Law)   100% of the visible mass is aged paper (sepia, cream, parchment). \n      The figure, the props, and the book are all constructed from paper layers. NO skin tones, NO cloth textures, NO plastic. \n      ¬B₁ = realistic human skin / mixed media / plastic shine.\nB₂  Z-DEPTH STRATIFICATION   True physical layering. Foreground (uncut page frame), Midground (the carved figure emerging), \n      Background (the deepest recesses of the carved text). The figure is carved *from* or breaking *through* the pages, not pasted on top.\n      ¬B₂ = flat image / figure floating above the book / no depth.\nB₃  TYPOGRAPHIC INTEGRATION   The \"clever words\" are either printed on the visible uncut pages or physically cut out of the \n      paper layers as negative space. NO digital text overlays. \n      ¬B₃ = floating digital text / modern fonts / text ignoring the paper grain.\nB₄  RAKING LIGHT PHYSICS (Chiaroscuro)   A single, soft directional light source at a low angle to the paper surface. \n      This casts deep, sharp, layered shadows into the carved recesses, emphasizing the Z-depth. \n      ¬B₄ = flat even lighting / soft ambient occlusion without directional shadows / multiple light sources.\nB₅  SCULPTURAL MACRO AESTHETIC   Shot like a physical art object. Macro photography feel, shallow depth of field focusing on \n      the figure, slight dust motes or paper grain texture visible. \n      ¬B₅ = wide-angle shot / digital 3D render look / perfectly clean CGI.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2127843423885639878",
+      "image": "examples/illustration-3d/x-01906.webp"
+    },
+    {
+      "id": "x-01907",
+      "category": "Poster Design",
+      "title": "Surreal Storybook Moon Landing Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "do this for moon landing:  SELECT editorial_header, op_art_environment, kawaii_mask_hero, smiling_ephemera \nFROM Surreal_Storybook_Posters\nWHERE subject = '[TOPIC]';\n\n/* VISUAL RENDER LOGIC */\n-- EDITORIAL_HEADER: Top-left clean space. Bold condensed black uppercase title '[TOPIC]' with a 2-word conceptual subtitle in 1 bold muted spot color.\n-- OP_ART_ENVIRONMENT: Background built from hypnotic black-and-white optical-illusion concentric striped spirals, curved geometric staircases, or undulating moiré waves creating intense depth.\n-- KAWAII_MASK_HERO: Center foreground. A cute, flat gouache character representing [TOPIC] with simple dot-eyes and rosy cheeks; their torso/clothing acts as a clipping window revealing a vibrant, densely packed 2D scene of [TOPIC].\n-- SMILING_EPHEMERA: Cute floating props related to [TOPIC] with tiny dot-eyes, little stick arms, and smiley faces hovering around the optical-illusion spirals.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2128108420372787533",
+      "image": "examples/poster-design/x-01907.webp"
+    },
+    {
+      "id": "x-01908",
+      "category": "UI & Graphic",
+      "title": "Encyclopedic Orbital Diagrams",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, 16:9, AI picks topics: \nTOPIC = $input  # Change only this line.\n\nclass Encyclopedic_Orbitals:\n\n    def __init__(self, topic):\n        self.topic = topic\n\n        self.identity = AI_INFER(\n            topic,\n            select=\"\"\"\n            Identify the most recognizable silhouette,\n            structure, appearance, or conceptual metaphor.\n\n            Preserve defining features for people,\n            animals, machines, places, and objects.\n\n            For abstract concepts, create a distinctive\n            visual embodiment of the idea.\n            \"\"\"\n        )\n\n        self.micro_world = AI_INFER(\n            topic,\n            generate=\"\"\"\n            Invent 25-40 recognizable miniature pictograms\n            directly related to the topic.\n\n            Include meaningful objects, components,\n            people, discoveries, actions, environments,\n            symbols, and associated visual concepts.\n\n            Make each miniature drawing different.\n\n            Organize them into 4-6 thematic families.\n\n            Do not use generic decorative icons.\n            \"\"\"\n        )\n\n        self.geometry = AI_INFER(\n            topic,\n            determine=\"\"\"\n            The most appropriate geometric relationships\n            for explaining or celebrating this topic.\n\n            Choose orbital systems, construction circles,\n            radial connections, measured trajectories,\n            proportional diagrams, or abstract networks.\n\n            Use geometry as a composition system.\n            Do not invent measurements or scientific facts.\n            \"\"\"\n        )\n\n    def render(self):\n        return generate_images(\n            count=4,\n            aspect_ratio=\"4:5\",\n            output=\"four independent finished illustrations\",\n\n            art_direction=f\"\"\"\n            Reinterpret {self.topic} as an exquisite,\n            intellectually playful encyclopedia plate.\n\n            Combine refined architectural illustration,\n            vintage scientific diagrams, mathematical\n            drafting, and miniature hand-drawn pictograms.\n\n            Subject identity: {self.identity}\n            Miniature visual universe: {self.micro_world}\n            Geometric organization: {self.geometry}\n\n            Create a visually sophisticated system\n            where tiny illustrated details collectively\n            explain the larger central subject.\n\n            Elegant, imaginative, and highly collectible.\n            \"\"\",\n\n            hero_illustration=\"\"\"\n            One beautiful central subject occupies\n            approximately 45-60% of the composition.\n\n            Draw with precise thin charcoal contours.\n\n            Preserve the subject's defining silhouette.\n\n            Use delicate interior linework,\n            simplified architectural planes,\n            occasional fine hatching, and sparse\n            flat areas of muted color.\n\n            Maintain elegant recognizable proportions.\n\n            Avoid generic cartoon stylization.\n\n            For a person, retain recognizable facial\n            anatomy through refined editorial line art.\n\n            For a nonphysical topic, create one\n            compelling central visual metaphor.\n            \"\"\",\n\n            orbital_micro_doodles=\"\"\"\n            Surround the main subject with dozens\n            of tiny individual illustrations.\n\n            Each miniature is a subject-specific\n            hand-drawn pictogram.\n\n            Construct them with extremely fine ink lines.\n\n            Vary their size, orientation, and detail.\n\n            Arrange groups along:\n            - Large compass-drawn circles\n            - Curved orbital trajectories\n            - Fine dotted paths\n            - Radial diagram structures\n            - Delicate connecting branches\n            - Small geometric clusters\n\n            Allow some doodles to break away\n            from their geometric arrangements.\n\n            Create a sense of discovery as the\n            viewer inspects smaller details.\n\n            Maintain clear separation between\n            individual miniature illustrations.\n\n            No generic evenly spaced icon grid.\n            \"\"\",\n\n            mathematical_architecture=\"\"\"\n            Draw extraordinarily precise geometry\n            that intersects the illustration.\n\n            Use huge thin circular arcs extending\n            beyond the boundaries of the canvas.\n\n            Include occasional:\n            - Perfect construction circles\n            - Tiny black control points\n            - Dotted semicircular trajectories\n            - Hairline crosshairs\n            - Delicate geometric subdivisions\n            - Sparse measurement-like ticks\n            - Elegant tangent lines\n\n            Layer these behind and around the subject.\n\n            Maintain extreme delicacy.\n\n            The geometry must feel like the invisible\n            architecture holding the artwork together.\n            \"\"\",\n\n            visual_hierarchy=\"\"\"\n            Three levels of visual complexity:\n\n            MACRO:\n            One recognizable central illustration.\n\n            MESO:\n            Monumental circular construction geometry\n            and a few graceful color ribbons.\n\n            MICRO:\n            Dozens of tiny hand-drawn illustrations\n            distributed throughout the design.\n\n            Balance detailed information against\n            generous areas of empty background.\n\n            Never allow the miniature pictograms\n            to overwhelm the subject.\n            \"\"\",\n\n            color_palette=\"\"\"\n            Background: warm ivory       # F6F1E5\n            Main ink: charcoal           # 26282A\n            Fine diagram ink: gray       # 9FA5A0\n\n            Muted accent colors:\n            Apricot orange               # E9A35D\n            Sage green                   # 9EAE98\n            Dusty teal                   # 80A8AC\n            Warm terracotta              # C9876D\n\n            Use accent colors in large restrained\n            shapes, not on every miniature doodle.\n\n            Introduce one soft circular color field\n            behind a meaningful focal element.\n\n            Add one or two broad flowing ribbons\n            only when useful to the composition.\n\n            Maintain an overwhelmingly cream\n            and fine-charcoal appearance.\n            \"\"\",\n\n            typography=\"\"\"\n            Optional tiny technical annotations.\n\n            Use only short, meaningful,\n            factually grounded labels.\n\n            Delicate handwriting or understated\n            vintage scientific lettering.\n\n            Never fill the composition with text.\n\n            No mandatory numbers or equations.\n            \"\"\",\n\n            rendering=\"\"\"\n            Pure flat editorial illustration.\n\n            Fine precision penwork contrasting\n            with slightly imperfect micro-doodles.\n\n            Subtle paper grain.\n\n            No photographic lighting.\n            No thick cartoon outlines.\n            No glossy rendering.\n            No dimensional 3D shading.\n\n            Every mark should feel thoughtfully drawn.\n            \"\"\",\n\n            controlled_variation=\"\"\"\n            Generate four distinct interpretations.\n\n            Preserve:\n            Elegant technical drawing,\n            intricate miniature pictograms,\n            delicate circular geometry,\n            cream paper, and muted spot colors.\n\n            Vary:\n            Central viewpoint, diagram topology,\n            icon families, orbital arrangement,\n            and large compositional shapes.\n\n            Keep the same refined artistic identity.\n            \"\"\",\n\n            final_check=\"\"\"\n            Is the topic recognizable?\n            Are the micro-doodles topic-specific?\n            Does the geometry organize the composition?\n            Is the main illustration visually dominant?\n            Is there substantial negative space?\n            Are the line weights elegantly controlled?\n            Are all four versions compositionally distinct?\n\n            Reject generic clip art, unrelated diagrams,\n            invented measurements, and visual clutter.\n            \"\"\"\n        )\n\nEncyclopedic_Orbitals(TOPIC).render()",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2128292635139883453",
+      "image": "examples/ui-graphic/x-01908.webp"
+    },
+    {
+      "id": "x-01909",
+      "category": "Poster Design",
+      "title": "Concept Posters for Time and More",
+      "model": "GPT Image 2.6",
+      "prompt": "4 images, 4:5, do this for time and other concepts:-- UNIVERSAL INPUT\nTOPIC = [TOPIC];\n\nWITH semantic_dna AS (\n\n    SELECT\n        INFER_ICONIC_FORM(:TOPIC) AS hero,\n        INFER_COMPONENTS(:TOPIC) AS elements,\n        INFER_SYMBOLIC_CONTEXT(:TOPIC) AS symbolism,\n        INFER_NATIVE_GEOMETRY(:TOPIC) AS geometry,\n        INFER_RELEVANT_WORLD(:TOPIC) AS environment\n\n),\n\ngeometric_candidates AS (\n\n    SELECT\n        component,\n\n        GENERATE_TRANSFORMATIONS(\n            component,\n            ARRAY[\n                'recursive_nesting',\n                'impossible_intersection',\n                'spatial_fold',\n                'curved_perspective',\n                'dimensional_inversion',\n                'optical_repetition',\n                'paradoxical_continuity'\n            ]\n        ) AS transformations\n\n    FROM semantic_dna\n\n),\n\nranked_transformations AS (\n\n    SELECT\n        component,\n        transformation,\n\n        0.30 * SEMANTIC_RELEVANCE(transformation, :TOPIC)\n      + 0.25 * GEOMETRIC_COMPATIBILITY(transformation)\n      + 0.20 * VISUAL_PARADOX_STRENGTH(transformation)\n      + 0.15 * SUBJECT_RECOGNITION(transformation)\n      + 0.10 * ENGRAVING_DETAIL_POTENTIAL(transformation)\n\n        AS score\n\n    FROM geometric_candidates\n\n),\n\nworld_synthesis AS (\n\n    SELECT\n        COMBINE_SEMANTIC_STRUCTURES(\n            component,\n            transformation\n        ) AS impossible_world\n\n    FROM ranked_transformations\n    ORDER BY score DESC\n\n)\n\nSELECT RENDER_IMAGE(\n\n    subject => :TOPIC,\n\n    world => impossible_world,\n\n    composition => 'monumental surreal depth',\n\n    geometry => 'non-euclidean recursive structures',\n\n    optical_effects =>\n        'subject-derived high-contrast geometry',\n\n    rendering =>\n        'extremely intricate copperplate engraving',\n\n    ink => 'black',\n\n    paper => 'warm antique white',\n\n    shading =>\n        'fine directional hatching and stippling',\n\n    visual_density => 'extremely high',\n\n    typography => 'none'\n\n)\n\nFROM world_synthesis\n\nORDER BY\n    TOPIC_RECOGNITION DESC,\n    GEOMETRIC_ORIGINALITY DESC,\n    INTRICATE_DETAIL DESC\n\nLIMIT 1;\n\n-- No fixed subject objects.\n-- No mandatory cathedral or clock.\n-- Different topics must generate different worlds.\n-- Style remains monochrome impossible engraving.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2128116221984071910",
+      "image": "examples/poster-design/x-01909.webp"
+    },
+    {
+      "id": "x-01910",
+      "category": "Illustration & 3D",
+      "title": "Mid-Century Hidden Geometry Illustration",
+      "model": "GPT Image 2.6",
+      "prompt": "INPUT: [SUBJECT]\nFORMAT: 16:9\nCreate a sophisticated mid-century editorial flat illustration that translates [SUBJECT] into a relationship between simplified forms and an almost-hidden geometric construction system.\n\nFirst, analyze the subject and infer:\n\nthe primary recognizable silhouette\n\none meaningful secondary form, object, figure, machine, animal, instrument, or symbolic element\nthe core relationship between them: intimacy, opposition, protection, dependence, distance, tension, cooperation, etc.\nthe most expressive gesture or interaction\na restrained subject-derived palette of no more than 6 colors\nPrimary Illustration\n\nReduce the subject into approximately 5–12 large flat geometric masses.\n\nPreserve only the 1–2 visual cues necessary for immediate recognition.\n\nEliminate:\n\nphotorealistic detail\n\nrealistic texture\ncomplex facial rendering\nconventional shading\nexcessive contour lines\nCreate depth through overlap, scale, cropping, and negative space, not gradients or realistic lighting.\n\nUse broad, confident modernist shapes with clean but slightly humanized geometry.\n\nRelationship Geometry\n\nTranslate the inferred relationship into a subtle mathematical construction system.\n\nUse:\n\nintimacy → overlapping circular orbits\n\nopposition → intersecting axes\nprotection → enclosing concentric arcs\ndependence → shared central nodes\ndistance → separated parallel guides\ntension → stretched diagonals or opposing vectors\nmovement → directional arcs and trajectory lines\nThe geometry should feel as though an invisible force field is organizing the composition.\n\nDo not use arbitrary technical decoration.\n\nBackground\n\nCreate one oversized flat background shape derived from the subject's dominant form or emotional character.\n\nUse the warmest or most atmospheric color from the inferred palette.\n\nThe background should function as a large compositional field rather than scenery.\n\nConstruction Overlay\n\nAdd extremely thin charcoal construction lines:\n\ncircles\n\naxes\nproportional guides\ntangencies\ncenter points\narcs\nalignment marks\nvector paths\nKeep them at approximately 15% visual intensity.\n\nThey should be almost invisible at thumbnail size and become noticeable only on closer inspection.\n\nSome lines should disappear behind the flat portrait while others pass across it, creating the sensation of looking through a schematic window into the composition's hidden structure.\n\nColor\n\nUse no more than 6 restrained colors.\n\nFavor:\n\nwarm muted background tone\n\ndeep charcoal or near-black\ndusty subject-derived colors\none restrained contrasting accent\nAvoid neon saturation and unnecessary color variation.\n\nComposition\n\nBuild one unified 16:9 artwork.\n\nThe primary and secondary forms should clearly communicate their relationship through:\n\npositioning\n\noverlap\ndirection\nscale\nshared geometry\nAllow generous negative space.\n\nThe result should feel carefully designed rather than densely illustrated.\n\nFinal Aesthetic\n\nmid-century editorial illustration\n× modernist poster design\n× relational diagram\n× hidden geometric construction sheet\n× flat symbolic portraiture\n\nThe final image should read instantly as a bold simplified illustration, while the underlying geometry reveals a second layer of meaning on closer inspection.\nAvoid: photorealism, gradients, heavy shadows, generic infographic icons, random geometry, excessive detail, 3D rendering, decorative clutter, and literal diagram labels.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2128073188345024938",
+      "image": "examples/illustration-3d/x-01910.webp"
+    },
+    {
+      "id": "x-01911",
+      "category": "UI & Graphic",
+      "title": "Bauhaus Diagram Typography",
+      "model": "GPT Image 2.6",
+      "prompt": "4 images, 16:9, Ai picks different topics: class BauhausDiagramEngine:\n    def __init__(self, SUBJECT):\n        self.subject = SUBJECT\n        self.inference = infer(SUBJECT)      # geometry, icons, logic, phrase\n\n    def build_typography(self):\n        # B₂: Letters are constructed from domain icons\n        return construct_letters(self.inference.phrase, using=self.inference.icons)\n\n    def add_technical_overlay(self, base):\n        # B₃: Engineering annotations\n        return overlay(base, elements=[\n            measurement_lines(self.inference.geometry),\n            cross_sections(self.inference.icons),\n            mathematical_notation(self.inference.logic)\n        ])\n\n    def render(self):\n        return vector_print(\n            composition=self.add_technical_overlay(self. build_typography()),\n            palette=\"black_ink_on_ivory\",      # B₄\n            style=\"mid_century_technical\",     # B₅\n            texture=\"flat_lithograph\"\n        )\n\n    def verify(self, img):\n        assert is_geometric_abstraction(img),          \"B₁: Bauhaus Geometry\"\n        assert letters_are_built_from_icons(img),      \"B₂: Typographic Architecture\"\n        assert has_technical_annotations(img),         \"B₃: Technical Overlay\"\n        assert is_black_on_ivory(img),                 \"B₄: Limited Palette\"\n        assert is_mid_century_modern(img),             \"B₅: Vibe\"",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/Gdgtify/status/2127770443285188641",
+      "image": "examples/ui-graphic/x-01911.webp"
+    },
+    {
+      "id": "x-01912",
+      "category": "Illustration & 3D",
+      "title": "Jolly Eccentric Christmas Character",
+      "model": "Midjourney",
+      "prompt": "A whimsical, strange-but-jolly Christmas character illustration with an eccentric silhouette, expressive cheerful face, and quirky festive details, surrounded by jingling bells and looping strings of glowing holiday lights. Rich storybook textures, playful composition, warm golden light, vibrant seasonal colors, and a cozy magical atmosphere. --ar 4:5 --raw --sref 3680881069 2400992988 3638114904 --stylize 300 --hd",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128142396672086263",
+      "image": "examples/illustration-3d/x-01912.webp"
+    },
+    {
+      "id": "x-01913",
+      "category": "Illustration & 3D",
+      "title": "Knit Penguin with a Candy Cane",
+      "model": "Midjourney",
+      "prompt": "A cheerful penguin at the North Pole, wearing a festive Christmas hat and scarf, standing beside an oversized striped candy cane. Full-body, charming storybook composition with glistening snow, tiny flakes drifting through the air, and distant icy scenery; soft cool-blue twilight with warm highlights, crisp details, playful holiday mood, polished illustration. --ar 3:2 --raw --sref 235121329 --stylize 300 --hd",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2127885456251781251",
+      "image": "examples/illustration-3d/x-01913.webp"
+    },
+    {
+      "id": "x-01914",
+      "category": "Illustration & 3D",
+      "title": "Candy Canes with Antlers in a Crystal Bowl",
+      "model": "GPT Image 2.6",
+      "prompt": "Low-angle fantasy illustration of a Christmas-themed still life: glossy, sparkling candy canes with expressive eyes, pipe-cleaner antlers, and round red-ball noses crowd a glittering crystal candy bowl. Intricate glass facets catch warm golden fairy lights, with frosted evergreen accents and soft festive bokeh in the background; rich jewel tones, crisp candy textures, magical whimsical mood, polished storybook detail.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2127583461309591795",
+      "image": "examples/illustration-3d/x-01914.webp"
+    },
+    {
+      "id": "x-01915",
+      "category": "Illustration & 3D",
+      "title": "Christmas Village in a Snow Globe",
+      "model": "Higgsfield Soul 2.0",
+      "prompt": "A beautifully detailed miniature Christmas village nestled inside a crystal-clear snow globe, with tiny warmly lit cottages, snow-covered rooftops, and delicate evergreen trees. Ultra-glossy, glittering fantasy illustration with sparkling snow swirling through the globe, luminous golden window light, soft cool reflections on the glass, and a dreamy shallow depth of field; the globe rests on sparkling white snow against a softly blurred winter forest, creating a magical, cozy holiday atmosphere.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128173348282581071",
+      "image": "examples/illustration-3d/x-01915.webp"
+    },
+    {
+      "id": "x-01916",
+      "category": "Illustration & 3D",
+      "title": "Zombie Cowboy Under a Saguaro",
+      "model": "GPT Image 2.6",
+      "prompt": "Pop surrealism meets dark fantasy: a weathered zombie cowboy sits slumped against the base of a towering saguaro cactus in a vast desert at night, strumming a battered guitar while a large scorpion perches on his boot. Moonlight and a subtle eerie glow cast dramatic shadows across the sand, with vivid dreamlike colors, surreal details, richly textured character design, and cinematic wide-angle composition.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128217645312880997",
+      "image": "examples/illustration-3d/x-01916.webp"
+    },
+    {
+      "id": "x-01917",
+      "category": "Illustration & 3D",
+      "title": "Peacock-Winged Snail in a Rose Garden",
+      "model": "GPT Image 2.6",
+      "prompt": "Enchanting fantasy illustration of a delicate snail with elegant wings woven from vivid peacock feathers, their iridescent eyespots shimmering across holographic surfaces. Glittering gemstones and diamonds surround the snail, while luminous butterflies drift through the air; a lush rose garden of velvety blooms and dew-covered leaves fills the background. Dramatic low-angle view, intricate textures, soft magical glow, sparkling highlights, rich jewel-toned colors, dreamy atmosphere, highly detailed storybook art.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128308241721397551",
+      "image": "examples/illustration-3d/x-01917.webp"
+    },
+    {
+      "id": "x-01918",
+      "category": "Illustration & 3D",
+      "title": "Black Bear Holding a Wildflower",
+      "model": "Midjourney",
+      "prompt": "A cute black bear with plush, softly detailed fur, centered in a balanced composition, gently holding a delicate wildflower between its paws while a tiny blue songbird perches on its head. Bright, natural daylight filters softly across the scene, bringing out subtle fur textures and pastel color accents; a softly blurred woodland background creates gentle depth and keeps focus on the charming subjects. Whimsical, heartwarming storybook illustration, expressive and tender, polished high detail, soft edges, harmonious colors. --ar 4:5 --sref 1027314528 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128247840942285071",
+      "image": "examples/illustration-3d/x-01918.webp"
+    },
+    {
+      "id": "x-01919",
+      "category": "UI & Graphic",
+      "title": "Icy Holiday Alphabet A to Z",
+      "model": "GPT Image 2.6",
+      "prompt": "A grid of the English alphabet from A to Z, arranged in five rows against a solid white background. Each letter is rendered in a bold, serif typeface with an icy holiday style, featuring translucent blue-white ice, delicate snowflake patterns, frosted edges, and subtle silver accents. The letters have a subtle drop shadow, giving them a slight three-dimensional appearance. The layout is clean and symmetrical, with consistent spacing between each character.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2128111953012740264",
+      "image": "examples/ui-graphic/x-01919.webp"
+    },
+    {
+      "id": "x-01920",
+      "category": "Illustration & 3D",
+      "title": "Art Nouveau Barred Owl",
+      "model": "Recraft 4.1 Pro",
+      "prompt": "[Barred Owl on a snowy branch] Highly detailed, luminous high-fantasy illustration with ornate Art Nouveau influences, intricate golden filigree, delicate metallic outlines, iridescent stained-glass textures, shimmering mosaic surfaces, translucent opalescent details and jewel-like embellishments. A rich, saturated jewel-tone color palette of deep sapphire blue, brilliant turquoise, emerald green, royal violet, amethyst and luminous champagne gold, accented with pearlescent ivory and soft lavender. Ethereal golden illumination, radiant internal glows, sparkling magical particles, prismatic reflections and dramatic contrasts between deep, rich shadows and brilliant highlights. Exquisitely intricate craftsmanship, luxurious decorative detailing, dimensional textures and a dreamlike, enchanted atmosphere. Magical, whimsical, elegant and otherworldly, with the visual richness of an illuminated fairytale and the brilliance of handcrafted stained glass.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-03",
+      "tweet_url": "https://x.com/heathergreen/status/2127810960467640688",
+      "image": "examples/illustration-3d/x-01920.webp"
     }
   ]
 }
