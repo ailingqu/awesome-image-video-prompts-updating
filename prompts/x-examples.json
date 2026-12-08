@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 1990,
+    "count": 2043,
     "by_category": {
-      "Photography": 676,
-      "Illustration & 3D": 507,
-      "Product & Brand": 230,
-      "Food & Drink": 158,
-      "Poster Design": 181,
-      "UI & Graphic": 56,
-      "Video": 182
+      "Photography": 690,
+      "Illustration & 3D": 527,
+      "Product & Brand": 232,
+      "Food & Drink": 159,
+      "Poster Design": 187,
+      "UI & Graphic": 57,
+      "Video": 191
     },
-    "updated": "2026-12-05"
+    "updated": "2026-12-08"
   },
   "examples": [
     {
@@ -28978,6 +28978,854 @@
       "added": "2026-12-05",
       "tweet_url": "https://x.com/AIwithRubii/status/2128744235797274945",
       "image": "examples/video/x-02007.webp"
+    },
+    {
+      "id": "x-02008",
+      "category": "Video",
+      "title": "Mother and Daughter Morning Routine 3D Short",
+      "model": "Seedance 2.5",
+      "prompt": "Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughter.\n\nThe story begins in a cozy pink bedroom during the early morning. A cute little toddler with curly brown hair is sitting on her pink bed, yawning and rubbing her sleepy eyes. Her mother, a beautiful young woman with long, voluminous reddish-brown curly hair tied in a messy bun, gently wakes her up.\n\nThe mother lovingly helps her daughter get dressed, puts on her shoes and socks, and prepares a small yellow backpack for her. The little girl looks adorable in her red-and-white checkered dress with white bows in her curly hair.\n\nNext, the mother takes her daughter through the hallway toward the front door. A father stands nearby holding a coffee mug and smartphone, smiling as they leave for the day.\n\nThe scene transitions to a beautiful, warm kitchen with cream-colored cabinets, wooden countertops, indoor plants, soft golden lighting, and a cozy family atmosphere.\n\nThe mother prepares fresh food while her little daughter happily helps her by holding a small green bowl and collecting cherry tomatoes. They share sweet smiles and playful moments together.\n\nLater, the mother sits alone on a wooden kitchen chair, looking tired and emotional, resting her face in her hands. Her little daughter quietly approaches her, holding a beautiful red rose and a handmade card that says \"I LOVE MOM.\"\n\nThe little girl gently hugs her mother. The mother smiles emotionally, embraces her daughter tightly, and kisses her lovingly.\n\nVisual Style: High-quality Pixar-inspired 3D animation, adorable expressive characters, realistic curly hair, detailed facial expressions, cinematic camera movements, warm golden lighting, beautiful cozy interiors, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation, professional animated movie quality.\n\nFormat: Vertical 9:16, cinematic storytelling, smooth transitions, consistent character appearance throughout the entire video.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2129175607296843964",
+      "image": "examples/video/x-02008.webp"
+    },
+    {
+      "id": "x-02009",
+      "category": "Video",
+      "title": "Escalator Encounter Pixar-Style Short",
+      "model": "Seedance 2.5",
+      "prompt": "Create a beautiful, emotional, cinematic 3D animated short film in a high-quality Pixar-inspired animation style, vertical 9:16 format, ultra-detailed characters, expressive facial animations, realistic movements, cinematic lighting and smooth camera transitions.\n\nScene 1 – The Shopping Mall:\nTwo women are coming down parallel escalators inside a luxurious modern shopping mall with a beautiful glass ceiling. One woman is modestly dressed in a blue sweater and dark trousers, carrying a simple brown grocery bag filled with fresh vegetables and food items. The other woman is elegantly dressed in a stylish beige coat over a black dress, carrying several expensive shopping bags. Show their contrasting lifestyles through cinematic wide shots.\n\nScene 2 – The Humble Mother's Happiness:\nShow a close-up of the modest woman holding her grocery bag lovingly. She smiles gently while walking home. Her face expresses warmth, kindness and happiness. Use soft cinematic lighting and emotional camera movements.\n\nScene 3 – The Elegant Woman:\nShow the glamorous woman walking confidently through the shopping mall, carrying luxury shopping bags. Her elegant appearance contrasts with the humble woman's simple lifestyle.\n\nScene 4 – A Loving Family Reunion:\nThe modest woman arrives home and opens the front door. Two adorable little children eagerly wait for her. They run toward her with excitement. She puts down her grocery bag, kneels down and warmly hugs both children. Their father appears behind them, smiling lovingly. The entire family shares a beautiful, heartwarming group hug. Show genuine happiness, affectionate expressions and natural body movements.\n\nScene 5 – A Lonely Return Home:\nCut to the glamorous woman arriving at her luxurious but dark and silent home at night. She opens the front door and walks inside carrying her expensive shopping bags. The house is beautifully furnished but completely empty. No family members are waiting for her.\n\nScene 6 – The Emotional Ending:\nShe slowly places her shopping bags on the floor, sits alone on a luxurious sofa and covers her face with her hands, feeling lonely and emotionally broken. Use a slow cinematic camera push-in, soft dramatic lighting and a deeply emotional atmosphere. End with a powerful contrast between material wealth and genuine family happiness.\n\nVisual Style: Premium Pixar-inspired 3D animation, expressive characters, realistic fabric textures, detailed environments, cinematic depth of field, warm and cool lighting contrast, smooth character animation, consistent character identities throughout all scenes.\n\nCamera: Cinematic wide shots, medium shots, emotional close-ups, smooth tracking shots and gentle camera transitions.\n\nAudio: Emotional cinematic background music, subtle mall ambience, footsteps, door opening, children's joyful voices and natural environmental sound effects.\n\nQuality: 4K, highly detailed 3D animation, professional cinematic storytelling, consistent characters, smooth motion, no subtitles, no text overlays, no watermark.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2130125401888547178",
+      "image": "examples/video/x-02009.webp"
+    },
+    {
+      "id": "x-02010",
+      "category": "Video",
+      "title": "Handmade Leather Boot Making Process",
+      "model": "Seedance 2.0",
+      "prompt": "Create a cinematic, ultra-realistic video showing the complete handmade leather boot-making process. Begin with premium brown leather pieces arranged on a dark workbench. Show skilled hands cutting leather, stitching detailed patterns, assembling the boot, attaching the sole, polishing the leather, and revealing the finished elegant brown leather ankle boots. Use close-up macro shots, realistic hand movements, warm studio lighting, a dark luxury background, smooth cinematic transitions, and professional product photography. Vertical 9:16, 4K, highly detailed, realistic craftsmanship.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AIwithRubii/status/2129445035057820046",
+      "image": "examples/video/x-02010.webp"
+    },
+    {
+      "id": "x-02011",
+      "category": "Video",
+      "title": "Golden Hour Fashion Campaign Walk",
+      "model": "Seedance 2.0",
+      "prompt": "A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AIwithRubii/status/2129869933492195369",
+      "image": "examples/video/x-02011.webp"
+    },
+    {
+      "id": "x-02012",
+      "category": "Video",
+      "title": "Animated Greek Red-Figure Vase Battle",
+      "model": "Wan 3.0",
+      "prompt": "Animated ancient Greek red figure vase painting, terracotta figures on a black background, fine black linework, meander key border that scrolls with the action, flat side-view poses, slightly curved amphora surface. Color grade: terracotta orange, glossy black, cream highlights.\n\nSUBJECT: A colossal bronze giant warrior with a single glowing vein running from his neck to his ankle, sealed by a bronze nail in his heel. A warship with oars and a ram carrying heroes with round shields and spears, and a sorceress at the prow.\n\nSHOT 1 (0 to 3s): Wide shot, the giant rips a boulder from the cliff and hurls it, the boulder crashing beside the ship in a stylized splash.\n\nSHOT 2 (3 to 5s): Medium shot, the rowers pull with all their strength, the ship surging forward, heroes raising shields as rocks rain down.\n\nSHOT 3 (5 to 8s): Low angle shot, the giant wades into the sea toward the ship and raises his fist overhead to smash it.\n\nSHOT 4 (8 to 10s): Close-up, the sorceress at the prow stretches out her hand and her eyes glow, lines of power reaching across the waves toward the giant.\n\nSHOT 5 (10 to 12s): Close-up, the giant staggers and his heel scrapes a sharp rock, the bronze nail popping out in a burst of glowing liquid.\n\nSHOT 6 (12 to 15s): Wide shot, the giant falls slowly backward into the sea like a toppling statue, a huge stylized wave rising, as the ship sails past him and the meander border spins to a stop.\n\nAUDIO: Waves, a rhythmic rowing chant, grinding rock, a heavy bronze clang with each step, boulders splashing, shouting heroes, a humming spell, a metallic ping and rushing hiss, a colossal crash, lyre and drums.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2129396407014420977",
+      "image": "examples/video/x-02012.webp"
+    },
+    {
+      "id": "x-02013",
+      "category": "Video",
+      "title": "The Duel of Silence Martial Arts Fantasy",
+      "model": "Wan 3.0",
+      "prompt": "Ultra-photorealistic stylized cinematic martial arts fantasy. A monumental circular white marble chamber with seamless walls and a shallow layer of fine white powder covering the floor.\n\nTwo unarmed warriors face each other. A muscular male warrior wears flowing crimson robes. A slender female warrior wears fitted black martial arts clothing. Distinct faces, contrasting silhouettes, consistent character designs.\n\nSound manifests as transparent refractive pressure waves that physically displace powder, clothing and air. No colored magical energy or conventional weapons.\n\nSHOT 1 | 0-1.5s | EXTREME LOW FLOOR-LEVEL ANGLE\nThe crimson warrior violently stamps his foot. A powerful circular acoustic shockwave erupts across the white floor, throwing powder upward in a rapidly expanding ring.\n\nSHOT 2 | 1.5-3s | HIGH-SPEED PERPENDICULAR TRACKING\nThe black-clad warrior leaps sideways as the pressure wave sweeps beneath her feet. She lands naturally, pivots toward her opponent and claps her hands together.\n\nSHOT 3 | 3-4.5s | EXTREME LOW FRONTAL ANGLE\nHer clap generates a concentrated transparent pressure wave that races directly toward the crimson warrior. He braces himself as the impact drives him backward across the powder-covered floor.\n\nSHOT 4 | 4.5-6s | VERTICAL OVERHEAD ANGLE\nBoth warriors strike their palms together simultaneously. Two enormous concentric acoustic waves collide between them, forming intricate interference patterns in the airborne white powder.\n\nSHOT 5 | 6-8s | LOW FRONT THREE-QUARTER ANGLE\nThe crimson warrior unleashes a thunderous roar. A colossal expanding pressure wave advances toward the black-clad warrior, violently displacing powder and whipping her clothing backward.\n\nSHOT 6 | 8-10s | EXTREME CLOSE-UP HAND-LEVEL ANGLE\nThe black-clad warrior calmly raises one index finger vertically against her lips. The approaching pressure wave contracts toward her fingertip, collapsing into a tiny transparent sphere of compressed sound. All audio abruptly disappears.\n\nSHOT 7 | 10-13s | STATIC PERPENDICULAR PROFILE ANGLE\nThe crimson warrior desperately attempts another roar, but produces neither sound nor pressure wave. His expression changes from fury to disbelief. Recognizing his defeat, he slowly lowers himself onto both knees. The black-clad warrior remains standing, completely calm.\n\nSHOT 8 | 13-15s | STATIC SYMMETRICAL WIDE ANGLE\nFINAL FRAME: The victorious black-clad warrior stands motionless with one finger against her lips. The crimson warrior kneels before her with his head lowered. Suspended white powder settles gently around them. The chamber remains completely intact. Absolute silence. Hold this powerful resolved composition through 15 seconds.\n\nExceptional martial arts choreography, sophisticated acoustic refraction, physically coherent pressure-wave propagation, realistic powder displacement, natural fabric movement, restrained performances and monumental minimalist production design.\n\nExactly eight distinct hard-cut camera setups. Two consistent warriors. Both remain unarmed. Maintain opposing positions throughout the duel. Every pressure wave originates directly from its corresponding physical sound.\n\nThe final silent gesture absorbs all acoustic energy. From 10 seconds onward, the crimson warrior cannot generate further sound or shockwaves.\n\nNo energy beams, glowing magic, explosions, structural destruction, teleportation, extra fighters, gore, backward locomotion, camera drift, zoom-outs, famous faces or on-screen text.\n\nAudio: amplified footstep impacts, sharp handclaps, deep acoustic resonance, powerful pressure-wave collisions and one thunderous roar. All sound stops abruptly during shot 6 and remains completely absent through 15 seconds. No music or dialogue.",
+      "author": {
+        "name": "DeCat",
+        "handle": "DeCat2025",
+        "profile_url": "https://x.com/DeCat2025"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/DeCat2025/status/2129740936557002924",
+      "image": "examples/video/x-02013.webp"
+    },
+    {
+      "id": "x-02014",
+      "category": "Video",
+      "title": "Gold Treasure Escape From a Ship",
+      "model": "Seedance 2.5",
+      "prompt": "22-SECOND CINEMATIC ACTION PROMPT | GOLD TREASURE ESCAPE FROM A SHIP\n\nScene 1 (0–5 seconds) — Running Through the Ship:\nBegin with a dynamic handheld tracking shot inside a massive luxury cargo ship. A character sprints through a long metallic corridor while carrying an enormous overflowing sack of gold coins. The camera operator runs closely behind him, capturing natural handheld shake and fast movement. The heavy sack bounces against his back as gold coins spill onto the metal floor, rolling and scattering behind him. Show the ship's industrial interior, massive steel structures, pipes, and dim overhead lights.\n\nScene 2 (5–9 seconds) — Reaching the Ship's Deck:\nThe camera follows him continuously as he rushes through a heavy metal doorway and emerges onto the enormous open deck of the ship. Reveal the vast ocean surrounding the vessel, strong winds, towering ship structures, and waves crashing against its sides. The camera moves from behind him to a dynamic side angle as he runs toward the ship's railing, tightly holding the overflowing sack.\n\nScene 3 (9–13 seconds) — Jumping Into the Ocean:\nHe reaches the railing, takes a powerful leap over it, and jumps from the massive ship into the ocean below. The camera quickly tracks his movement, tilting downward to follow his entire fall. Capture the enormous ship towering above him in the background before he crashes into the water with a dramatic, realistic splash.\n\nScene 4 (13–17 seconds) — Underwater Camera Transition:\nThe camera immediately dives beneath the ocean surface, following him in one continuous movement. Capture the turbulent water, rushing bubbles, and gold coins escaping from the sack and floating around him. Sunlight filters through the surface while the enormous dark silhouette of the ship remains visible above.\n\nScene 5 (17–22 seconds) — Underwater Escape:\nContinue with a smooth underwater tracking shot from behind and slightly below the character as he swims deeper into the ocean, holding the sack tightly. Golden coins drift around him while bubbles rise toward the surface. Finish with a cinematic wide shot showing the character swimming away beneath the massive ship.\n\nCamera & Visual Direction: Photorealistic cinematic action, authentic handheld running footage, dynamic tracking shots, realistic jumping and falling physics, seamless above-water-to-underwater camera transition, detailed ocean simulation, natural lighting, realistic gold reflections, atmospheric ship sounds, wind, footsteps, ocean splashes, and underwater bubbles. Maintain consistent character appearance, clothing, sack size, and physical continuity throughout all 22 seconds. No abrupt cuts, teleportation, or artificial-looking movement.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2129994635191947682",
+      "image": "examples/video/x-02014.webp"
+    },
+    {
+      "id": "x-02015",
+      "category": "Video",
+      "title": "The Architecture of a Kiss",
+      "model": "Wan 3.0",
+      "prompt": "Ultra-photorealistic cinematic romantic experimental fantasy. An endless architectural void containing two enormous disconnected ivory stone platforms suspended above darkness. Monumental geometric structures float in impossible orientations.\n\nA handsome man with very dark blond hair, a short slightly graying beard and an elegant black coat stands on the left platform. A beautiful woman with long straight hazel hair and a flowing burgundy dress stands on the right platform. Both are adults with distinctive natural faces.\n\nSHOT 1 | 0-1.5s | EXTREME LOW FOOT-LEVEL ANGLE\nThe woman takes one determined step toward the enormous empty abyss. Directly beneath her advancing foot, a suspended stone slab rotates upward into a solid horizontal walkway. Her foot lands securely upon it.\n\nSHOT 2 | 1.5-3s | PERPENDICULAR SIDE-PROFILE TRACKING\nThe man walks naturally from screen left toward screen right. Each forward step rotates another monumental architectural segment into alignment beneath his feet.\n\nSHOT 3 | 3-4.5s | VERTICAL OVERHEAD ANGLE\nBoth lovers advance toward the center from opposite directions. Hundreds of suspended geometric structures fold into two intricate interconnected pathways, progressively narrowing the immense distance between them.\n\nSHOT 4 | 4.5-6s | LOW FRONTAL TRACKING\nThe woman continues walking forward. Enormous architectural arches rotate around her pathway, transforming the surrounding void into an extraordinary corridor. Her burgundy dress moves naturally behind her.\n\nSHOT 5 | 6-8s | EXTREME LOW CENTRAL AXIS ANGLE\nThe two advancing pathways meet precisely at the center. Their final stone segments interlock, creating one continuous solid bridge. The lovers approach each other, maintaining uninterrupted eye contact.\n\nSHOT 6 | 8-10s | INTIMATE PERPENDICULAR TWO-SHOT\nThey reach each other and stop. The man gently places his hands around her waist. She places her hands against his chest. Behind them, enormous architectural structures remain suspended in incomplete geometric formations.\n\nSHOT 7 | 10-13s | STATIC INTIMATE THREE-QUARTER ANGLE\nThe lovers share a tender, natural kiss. At the exact moment their lips meet, every remaining architectural structure rotates into its final position. Golden sunlight penetrates the previously dark void.\n\nSHOT 8 | 13-15s | STATIC MAJESTIC SYMMETRICAL WIDE ANGLE\nFINAL FRAME: The lovers remain embracing at the exact center of an immense perfectly symmetrical architectural world. The previously disconnected structures now form one magnificent cathedral-like geometric composition. Every arch, staircase and column converges toward their shared position. Warm sunlight illuminates the couple. All architectural movement is complete. Hold this emotionally powerful composition through 15 seconds.\n\nExceptional cinematic realism, monumental impossible architecture, precise geometric transformations, sophisticated ivory stone textures, realistic human anatomy, natural fabric movement and breathtaking volumetric sunlight.\n\nExactly eight distinct hard-cut camera setups. One consistent man and one consistent woman. Preserve their faces, clothing, height relationship and body proportions.\n\nThe man always advances from screen left toward the center. The woman always advances from screen right toward the center. Both walk naturally forward on solid horizontal surfaces.\n\nEvery architectural movement is directly triggered by a forward step or the final kiss. Stable ground contact throughout. Architectural structures never intersect either character.\n\nThe final kiss completes the previously incomplete architectural world.\n\nNo duplicated characters, reversed walking, floating people, distorted anatomy, unnatural kissing, merged faces, random transformations, glowing magical particles, camera drift, zoom-outs, famous faces or on-screen text.\n\nAudio: natural footsteps, deep resonant stone movement, intricate mechanical architectural resonance, gentle fabric movement and a final harmonious architectural vibration. Quiet natural ambience during the final embrace. No music or dialogue.",
+      "author": {
+        "name": "DeCat",
+        "handle": "DeCat2025",
+        "profile_url": "https://x.com/DeCat2025"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/DeCat2025/status/2129785192781090969",
+      "image": "examples/video/x-02015.webp"
+    },
+    {
+      "id": "x-02016",
+      "category": "Video",
+      "title": "Couture Android in a Midnight Atelier",
+      "model": "Grok Imagine",
+      "prompt": "Cinematic shot in a dim couture atelier at night, lit by a single brass desk lamp, with dress forms in shadow. The porcelain-faced android, with gold seam lines and a platinum chignon, wears a silk robe and sketches a gown with a gold pencil while translucent holographic fabric swatches of silk, lace and brocade float and glow softly around her. She pauses, selects one swatch with her fingertips and smiles. Intimate, refined and photorealistic. Slow fade to black at the end.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130091738752774408",
+      "image": "examples/video/x-02016.webp"
+    },
+    {
+      "id": "x-02017",
+      "category": "Illustration & 3D",
+      "title": "Layered Paper-Cut Illustration Template",
+      "model": "AI image model",
+      "prompt": "Layered paper-cut illustration of [subject], built with overlapping shapes in soft [color1] and [color2], handcrafted textures, subtle shadows between layers, clean vector edges, centered on a matte cream background, whimsical and modern visual storytelling.",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "profile_url": "https://x.com/azed_ai"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/azed_ai/status/2129168417769111769",
+      "image": "examples/illustration-3d/x-02017.webp"
+    },
+    {
+      "id": "x-02018",
+      "category": "Food & Drink",
+      "title": "Exploding Food Commercial Shot Template",
+      "model": "AI image model",
+      "prompt": "Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "profile_url": "https://x.com/azed_ai"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/azed_ai/status/2129532314514501885",
+      "image": "examples/food-drink/x-02018.webp"
+    },
+    {
+      "id": "x-02019",
+      "category": "Photography",
+      "title": "The Moment Before Photograph Template",
+      "model": "AI image model",
+      "prompt": "A hyperrealistic photograph capturing the fraction of a second before [SIGNIFICANT EVENT], every element positioned in anticipation, subtle tension in the composition, environmental details suggesting imminent movement, dramatic directional lighting, shallow depth of field, cinematic suspense, extraordinary photographic realism.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2129374009037123889",
+      "image": "examples/photography/x-02019.webp"
+    },
+    {
+      "id": "x-02020",
+      "category": "Photography",
+      "title": "Traces of Someone Editorial Photo Template",
+      "model": "AI image model",
+      "prompt": "A poetic editorial photograph of [EMPTY SPACE / LOCATION] containing only the objects and subtle traces left behind by an unseen person, carefully arranged environmental details, natural window light, delicate imperfections, muted color palette, atmospheric storytelling through absence, fine art documentary photography.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2129695994920972465",
+      "image": "examples/photography/x-02020.webp"
+    },
+    {
+      "id": "x-02021",
+      "category": "Illustration & 3D",
+      "title": "Porcelain Flower Horse Sculpture",
+      "model": "AI image model",
+      "prompt": "A magnificent white horse portrayed in a flowing sculptural composition made from hundreds of delicate white porcelain flowers.\n\nStyle: contemporary ceramic art",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2129573573995979082",
+      "image": "examples/illustration-3d/x-02021.webp"
+    },
+    {
+      "id": "x-02022",
+      "category": "Photography",
+      "title": "School Bus Before a Jungle Brutalist Building",
+      "model": "AI image model",
+      "prompt": "A classic yellow school bus parked in front of an enormous brutalist concrete building covered in lush tropical vegetation.\n\nStyle: architectural editorial photography",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2129911802842493277",
+      "image": "examples/photography/x-02022.webp"
+    },
+    {
+      "id": "x-02023",
+      "category": "Photography",
+      "title": "Meeting Point Conceptual Landscape Template",
+      "model": "AI image model",
+      "prompt": "A conceptual landscape photograph where [TWO CONTRASTING ENVIRONMENTS] meet along a visually striking natural boundary, distinct textures and atmospheric conditions blending at the intersection, dramatic environmental scale, realistic light interaction, carefully balanced composition, fine art landscape photography.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/AllaAisling/status/2130076387193004376",
+      "image": "examples/photography/x-02023.webp"
+    },
+    {
+      "id": "x-02024",
+      "category": "Illustration & 3D",
+      "title": "Miniature Christmas World of a Place",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.\n\nPLACE IDENTITY\n\nIncorporate authentic elements that make [PLACE NAME] instantly recognisable:\n\n* Famous landmarks and distinctive architecture.\n* Local culture, traditions and regional details.\n* Authentic buildings, streets and landscapes.\n* Traditional festive customs where applicable.\n* Subtle regional or national flag details.\n* Tiny people enjoying the Christmas atmosphere.\n\nCHRISTMAS ELEMENTS\n\nInclude beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.\n\nEDITORIAL DESIGN\n\nAt the top, write the destination name in elegant vintage typography:\n\n“CHRISTMAS IN [PLACE NAME]”\n\nAdd a delicate handwritten subtitle:\n\n“A Little Winter Magic From [PLACE NAME]”\n\nInclude vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.\n\nART STYLE\n\nExquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.\n\nUse a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.\n\nFINAL PRESENTATION\n\nPremium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.\n\nFORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2129790917641187490",
+      "image": "examples/illustration-3d/x-02024.webp"
+    },
+    {
+      "id": "x-02025",
+      "category": "Poster Design",
+      "title": "A Day In Travel Journal Spread",
+      "model": "GPT Image 2.6",
+      "prompt": "A DAY IN [CITY / COUNTRY / LANDMARK]\nCreate a beautifully detailed, handmade travel journal spread documenting a memorable day in [DESTINATION NAME], designed like a personal scrapbook diary in an open spiral-bound notebook.\nShow a two-page spread on cream-white lined notebook paper, filled with authentic handwritten journal entries, instant photographs, little sketches, decorative stickers and collected memories.\nLEFT PAGE – THE DAY\n•A handwritten heading: “A Day in [DESTINATION]”\n•A small date written underneath.\n•A personal diary entry describing the atmosphere, beauty and little experiences of the destination.\n•Two or three Polaroid-style photographs showing recognizable scenery, streets, landscapes or iconic architecture.\n•Small hand-drawn arrows pointing towards photographs with handwritten captions.\n•Cute illustrations inspired by the destination, such as its famous architecture, local food, flowers, cultural symbols or landmarks.\n•A tiny collected souvenir, postcard or keepsake placed on the page.\nRIGHT PAGE – LITTLE MEMORIES\n•More instant photographs capturing different perspectives of the destination.\n•A longer handwritten reflection about the experience.\n•A small heading such as “Little Things I Loved” or “Wish I Could Stay Longer”.\n•Tiny doodles, decorative washi tape, hearts, stars, arrows and playful handwritten annotations.\n•A few illustrated elements inspired by the local culture and identity of the destination.\nVISUAL DETAILS\n•Realistic spiral-bound notebook with visible paper texture and blue horizontal ruling.\n•Natural, imperfect handwritten black-ink lettering.\n•Polaroid photographs with white borders, slightly tilted and taped onto the pages.\n•Small colourful illustrations and hand-drawn details.\n•Soft vintage scrapbook aesthetic.\n•Warm natural daylight and subtle shadows.\n•A few pressed flowers or travel keepsakes around the notebook.\n•Authentic, personal, nostalgic and artistic composition.\nIMPORTANT: Every photograph, handwritten caption, illustration and decorative element must be inspired by the actual [DESTINATION]. Include its recognizable landmarks, architecture, landscapes and cultural identity. Avoid generic travel imagery and preserve the real appearance of famous places.\nThe final image should look like a real traveller’s personal memory journal, lovingly created by hand, rather than a digitally designed travel poster.\nTop-down flat-lay photography, highly detailed, realistic mixed-media scrapbook aesthetic, vertical 4:5 composition.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2129064618261967303",
+      "image": "examples/poster-design/x-02025.webp"
+    },
+    {
+      "id": "x-02026",
+      "category": "Poster Design",
+      "title": "Little Memories Travel Scrapbook Collage",
+      "model": "GPT Image 2.6",
+      "prompt": "LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]\n\nCreate a beautiful, richly detailed travel memory scrapbook collage celebrating [DESTINATION NAME], designed like a personal collection of photographs, souvenirs and handwritten memories pinned onto a vintage scrapbook page.\n\nThe composition should feel spontaneous, nostalgic, youthful and deeply personal, as if someone has collected their favourite moments from an unforgettable journey.\n\nPHOTOGRAPH COLLECTION\n\nArrange 10–14 different photographs of varying sizes across a warm, pale beige or soft cream background.\n\nInclude a beautiful mixture of:\n\nIconic landmarks and famous architectural attractions.\nBeautiful city streets, colourful buildings and local neighbourhoods.\nScenic landscapes, mountains, beaches or countryside.\nLocal food, cafés, traditional markets and cultural experiences.\nFamous monuments photographed from different perspectives.\nLocal transportation, street scenes and everyday life.\nSeasonal beauty, gardens, flowers and atmospheric views.\nSmall travel moments that capture the personality of the destination.\n\nSCRAPBOOK DETAILS\n\nMix Polaroid photographs, instant-film frames and small rectangular photo prints.\nArrange photographs organically, with different sizes and slightly overlapping edges.\nAdd handwritten captions, dates, little travel notes and personal observations around the pictures.\nInclude tiny doodles of hearts, stars, flowers, smiley faces and arrows.\nAdd destination-inspired stickers, miniature souvenirs, postcards, stamps and decorative illustrations.\nInclude one central handwritten note or small paper card featuring the destination’s name.\nAdd little phrases such as “Best day ever!”, “Wish I could stay”, “Little adventures”, “Memories forever” and “Until next time”.\nUse delicate washi tape, tiny paper clips and subtle scrapbook textures.\n\nVISUAL AESTHETIC\n\nA genuine handmade travel journal meets a nostalgic Pinterest scrapbook moodboard.\n\nUse natural-looking photographs, imperfect handwritten annotations, subtle paper shadows, vintage textures and a harmonious colour palette inspired by the destination.\n\nKeep the arrangement full of personality but visually balanced. Every photograph should feel like a different captured memory rather than a repetitive collection of tourist pictures.\n\nIMPORTANT\n\nEvery photograph and decorative illustration must represent the actual [DESTINATION NAME]. Preserve the real appearance of its famous landmarks, architecture, cultural symbols and geographical features. Avoid imaginary attractions, generic buildings and repeated photographs.\n\nThe final result should resemble a traveller’s personal memory collection, lovingly assembled over time.\n\nTop-down flat-lay composition, highly detailed, realistic photographic scrapbook, vertical 4:5 format, high resolution.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2129458766630490500",
+      "image": "examples/poster-design/x-02026.webp"
+    },
+    {
+      "id": "x-02027",
+      "category": "Photography",
+      "title": "Minimalist Travel Photography Diptych",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a stunning minimalist travel photography diptych celebrating [CITY / COUNTRY / LANDMARK NAME], presented as two large, vertically oriented photographs placed side by side in a clean horizontal composition.\n\nFRAME 1 – THE ARCHITECTURAL WONDER (LEFT)\n\nCapture the most iconic architectural landmark of [DESTINATION] from a dramatic low-angle perspective, looking upwards towards its magnificent structure.\n\nHighlight its authentic architectural details, intricate carvings, columns, textures, symmetry and distinctive design. Let the monument dominate the frame against a beautiful, clear blue sky.\n\nFRAME 2 – THE OPEN SKY (RIGHT)\n\nCapture an expansive dreamy blue sky filled with soft, scattered white clouds. Include a tiny airplane flying across the sky, creating a beautiful feeling of freedom, travel and distance.\n\nKeep the composition minimal, peaceful and atmospheric.\n\nPHOTOGRAPHIC STYLE\n\n* Two equally sized vertical photographic panels.\n* Clean white separation between the frames.\n* Authentic architectural photography.\n* Beautiful natural daylight.\n* Deep sky blue, soft cloud white and warm stone tones.\n* Slightly muted vintage film aesthetic.\n* Fine film grain and subtle photographic texture.\n* Minimalist editorial travel magazine photography.\n* No unnecessary text, stickers, frames or decorations.\n\nIMPORTANT: Preserve the actual appearance and architectural identity of the destination’s most recognizable landmark. Avoid fictional structures or artificial architectural alterations.\n\nThe final composition should feel like a quiet travel memory: one frame celebrating the beauty of a place, the other celebrating the freedom of getting there.\n\nLandscape 4:3 composition, high-resolution, realistic professional travel photography.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2129555270863147074",
+      "image": "examples/photography/x-02027.webp"
+    },
+    {
+      "id": "x-02028",
+      "category": "Poster Design",
+      "title": "Hand-Painted City Travel Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a charming, colorful, hand-painted illustration of [CITY / DESTINATION], capturing its iconic architecture, local cafés, charming streets, and distinctive atmosphere in a whimsical European travel-journal aesthetic.\n\nComposition & Layout:\nDesign a vertical illustrated travel poster featuring a picturesque cityscape with recognizable landmarks in the background, surrounded by beautiful traditional buildings, boutique cafés, flower-filled balconies, charming storefronts, and outdoor seating. Include a few smaller architectural or café illustrations along the bottom to create a delightful illustrated travel-guide layout.\n\nVisual Elements:\n\n- Iconic landmarks of [CITY / DESTINATION].\n- Beautiful European-style buildings with decorative windows, shutters, and rooftops.\n- Cozy street cafés with colorful awnings, outdoor tables, and chairs.\n- Flower pots, blooming plants, balconies, and climbing greenery.\n- Tiny pedestrians, café visitors, and charming street details.\n- Handwritten destination title and small decorative typography.\n\nArt Style & Technique:\nUse a playful watercolor and gouache illustration style with visible brushstrokes, delicate ink outlines, imperfect hand-painted edges, soft color washes, and subtle paper texture. The artwork should feel like an illustrated travel diary or a page from a beautiful vintage European picture book.\n\nColor Palette & Lighting:\nUse soft pastel blue, warm cream, sunshine yellow, coral, terracotta, leafy green, and gentle sky-blue tones. Bright natural daylight, airy atmosphere, and cheerful springtime energy.\n\nTypography:\nPlace the destination name prominently near the top in elegant, casual handwritten lettering. Add a few small handwritten café signs and decorative labels that complement the illustration without overwhelming it.\n\nOverall Aesthetic:\nWhimsical, nostalgic, artistic, cozy, and effortlessly charming. Rich in little architectural details while maintaining a clean, balanced composition with plenty of warm white negative space.\n\nNegative Instructions: Avoid photorealism, 3D rendering, digital vector aesthetics, overly sharp outlines, dark colors, excessive details, distorted architecture, cluttered composition, generic landmarks, misspelled text, watermarks, and logos.\n\nFormat: Vertical 4:5 composition, high-resolution illustrated travel poster.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2129539720107688187",
+      "image": "examples/poster-design/x-02028.webp"
+    },
+    {
+      "id": "x-02029",
+      "category": "Poster Design",
+      "title": "Vintage Christmas Postcard Fashion Illustration",
+      "model": "GPT Image 2.6",
+      "prompt": "VINTAGE CHRISTMAS POSTCARD | WHIMSICAL WINTER FASHION ILLUSTRATION\n\nCreate a beautiful, nostalgic vintage Christmas postcard illustration featuring a stylish young woman in a magical, snow-covered winter landscape. The artwork should resemble a traditional mid-century European Christmas greeting card, combining hand-painted storybook illustration, retro folk art, and textured vintage printmaking.\n\n1. MAIN CHARACTER\n\n- Feature a charming, stylish young woman positioned prominently in the center.\n- Give her an expressive face, delicate features, rosy cheeks, and a warm, natural smile.\n- Long, beautifully illustrated hair with natural movement.\n- Dress her in fashionable, cozy winter clothing, such as an oversized fluffy fur coat, elegant winter jacket, or knitted outerwear.\n- Add a stylish winter accessory such as a fluffy fur hat, knitted beanie, or wool scarf.\n- Use a relaxed, graceful pose that conveys warmth and personality.\n- Preserve natural proportions and create a charming illustrated character.\n\n2. BACKGROUND & ENVIRONMENT\n\n- Create a beautiful winter landscape inspired by [LOCATION / SETTING].\n- Incorporate recognizable architectural landmarks, scenic mountains, evergreen forests, charming streets, or other location-specific elements where appropriate.\n- Cover the surroundings with soft, fluffy snow.\n- Include a winding pathway, road, or picturesque foreground element to create depth.\n- Add delicate falling snowflakes throughout the composition.\n- Include small festive elements such as a snowman, wrapped Christmas presents, wooden fences, or winter berry branches.\n\n3. TYPOGRAPHY & CHRISTMAS DETAILS\n\n- Place prominent handwritten lettering in the upper portion of the composition reading \"Merry Christmas!\"\n- Use elegant vintage red brush-script typography with natural handwritten imperfections.\n- Add a small hand-drawn heart, decorative snowflakes, tiny stars, and festive dots around the lettering.\n- Keep the typography beautifully integrated into the illustration without obstructing the main character.\n- Maintain excellent readability and authentic vintage postcard styling.\n\n4. ART STYLE & TEXTURE\n\n- Vintage European Christmas greeting card aesthetic.\n- Hand-painted gouache and colored-pencil illustration.\n- Whimsical children's storybook artwork.\n- Retro folk-art influences and traditional printmaking techniques.\n- Visible paper grain, distressed ink, subtle screen-print imperfections, and aged parchment texture.\n- Slightly imperfect hand-drawn outlines and delicate sketch details.\n- Warm, muted color palette featuring forest green, creamy ivory, terracotta red, warm beige, and snowy white.\n- Soft, nostalgic, cozy winter atmosphere.\n- Authentic traditional printed postcard appearance.\n\n5. COMPOSITION & QUALITY\n\n- Vertical portrait composition, 3:4 aspect ratio.\n- Main character prominently occupying the central foreground.\n- Balanced placement of typography, background scenery, and festive decorations.\n- Adapt the environment and decorative elements naturally to the selected location.\n- Intricate details without making the composition visually crowded.\n- Beautifully layered depth and natural illustration proportions.\n- Premium-quality editorial illustration with a cohesive vintage color palette.\n\nFINAL RESULT\n\nAn enchanting, nostalgic Christmas postcard that feels like a beautifully preserved vintage European holiday greeting card. Combine a fashionable illustrated character, a magical snowy setting, charming festive decorations, and elegant handwritten Christmas typography.\n\nIMPORTANT: Make the prompt adaptable to any person, winter outfit, city, village, mountain destination, or snowy landscape. Maintain the same cohesive vintage Christmas postcard aesthetic throughout.\n\nNo photorealism, no 3D rendering, no glossy digital appearance, no watermarks, and no modern graphic-design elements.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2129082233818595672",
+      "image": "examples/poster-design/x-02029.webp"
+    },
+    {
+      "id": "x-02030",
+      "category": "Product & Brand",
+      "title": "Cereal 3D Typography With Milk Splash",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a hyper-realistic 3D typography artwork featuring the word [CUSTOM WORD], with enormous dimensional letters made entirely from colorful [CEREAL TYPE]. Pack each letter with individually detailed cereal pieces, realistic crunchy textures, and vibrant colors.\n\nSuspend the typography above an oversized [BOWL COLOR] cereal bowl as a thick stream of [MILK/LIQUID TYPE] pours from above, creating dramatic splashes and droplets across the letters. Add floating cereal pieces and suspended liquid particles for extra depth and movement.\n\nUse a rich [BACKGROUND COLOR] studio backdrop, bold commercial lighting, extreme macro details, realistic liquid physics, and premium food-advertising photography. Keep the typography bold, perfectly readable, sculptural, and visually irresistible.\n\nCUSTOMIZE:\n\n- Custom Word: [________]\n- Cereal Type: [________]\n- Cereal Colors: [________]\n- Background Color: [________]\n- Bowl Color: [________]\n- Milk/Liquid Type: [________]\n- Typography Style: [________]\n- Splash Intensity: [________]\n- Overall Mood: [________]",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2129835366270321079",
+      "image": "examples/product-brand/x-02030.webp"
+    },
+    {
+      "id": "x-02031",
+      "category": "Illustration & 3D",
+      "title": "Christmas Paper Rose Gown Sculpture",
+      "model": "GPT Image 2.6",
+      "prompt": "Create an ultra-detailed, whimsical Christmas-themed 3D paper sculpture artwork featuring a beautiful young woman with long, flowing black hair, delicate facial features, and soft bangs. She wears an enormous red satin-inspired paper bow on her head, elegant red lace gloves, and a spectacular voluminous gown made entirely of hundreds of intricately layered red paper roses. Position her in the center, gently blowing a kiss with her eyes closed and hands raised near her lips.\n\nEnvironment & Composition: Surround her with a magical Christmas wonderland featuring a beautifully decorated snow-covered Christmas tree with red ornaments and warm golden lights on the left, a cute snowman wearing a black top hat and red scarf, adorable teddy bears and reindeer decorations, and neatly stacked red Christmas gift boxes with oversized bows on the right.\n\nArt Style & Texture: Everything, including the woman’s clothing, roses, Christmas decorations, and background, should have a cohesive handcrafted paper-sculpture aesthetic. Use intricate folded paper details, layered cut-paper textures, delicate creases, embossed surfaces, and realistic three-dimensional paper craftsmanship.\n\nColor Palette & Atmosphere: Rich crimson red, scarlet, warm ivory, and subtle golden accents. Create a magical festive atmosphere with delicate falling snow, soft diffused lighting, and beautiful depth.\n\nComposition: Vertical 3:4 portrait framing, symmetrical editorial composition, central subject, richly detailed foreground filled with red paper roses, and a beautifully layered Christmas backdrop.\n\nQuality: Hyper-detailed 3D paper craft, premium handcrafted Christmas art, intricate textures, cinematic lighting, sophisticated color grading, photorealistic paper materials, no text, no watermark.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2129914817301643375",
+      "image": "examples/illustration-3d/x-02031.webp"
+    },
+    {
+      "id": "x-02032",
+      "category": "Photography",
+      "title": "Haute Couture Atelier Behind the Scenes",
+      "model": "AI image model",
+      "prompt": "Style: Behind-the-scenes haute couture editorial, intimate designer atelier photography, refined fashion documentary.\n\nShot: Vertical 3:4, medium-long portrait, layered composition with a couture garment in the foreground.\n\nHair/outfit: Blonde hair loosely pinned with a few natural strands, elegant black fitted atelier dress, minimal earrings and refined makeup.\n\nPose/face expression: Standing on a fitting platform while a stylist's hands carefully adjust the drape of an elaborate ivory couture gown, subject looking calmly toward a mirror.\n\nSetting/light: Exclusive couture fitting salon with dress forms, fabric swatches, full-length mirrors and carefully arranged garment rails.\n\nPalette/framing: Ivory, black, warm wood and muted champagne; soft window light balanced with subtle studio fill.\n\nIdentity: Use the saved face reference as the ONLY facial identity source. Preserve exact facial proportions, green-grey eyes, natural freckles and realistic skin texture.\n\nPhotography Quality: High-end backstage editorial photography, authentic tailoring details, natural gestures, realistic mirror reflections and fine fabric texture.\n\nNegative: Messy workshop, random clutter, artificial posing, distorted hands, plastic skin, CGI.\n\nAspect Ratio: Vertical 3:4.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/antrospike/status/2130044689906635260",
+      "image": "examples/photography/x-02032.webp"
+    },
+    {
+      "id": "x-02033",
+      "category": "Photography",
+      "title": "Abandoned Swimming Hall Fashion Editorial",
+      "model": "AI image model",
+      "prompt": "Style: Architectural cinematic fashion editorial, minimalist contemporary photography, quiet atmospheric realism.\n\nShot: Vertical 3:4, full-body portrait, symmetrical composition with a slightly elevated camera position.\n\nHair/outfit: Blonde hair tied into a sleek low ponytail, elegant black one-piece swimsuit, oversized white linen shirt worn open and simple sandals.\n\nPose/face expression: Sitting on the edge of an empty indoor swimming pool, feet close to the water, looking down at the subtle ripples.\n\nSetting/light: Abandoned modern swimming hall with tiled walls, high windows, still turquoise water and geometric architectural lines.\n\nPalette/framing: Muted turquoise, pale concrete, charcoal and natural skin tones, balanced cool daylight.\n\nIdentity: Use the saved face reference as the ONLY facial identity source. Preserve exact facial proportions, green-grey eyes, natural freckles and realistic skin texture.\n\nPhotography Quality: Professional architectural fashion photography, realistic water reflections, natural skin details and precise perspective.\n\nNegative: Distorted pool geometry, fake water, excessive cyan, plastic skin, artificial HDR.\n\nAspect Ratio: Vertical 3:4.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/antrospike/status/2130022033140441436",
+      "image": "examples/photography/x-02033.webp"
+    },
+    {
+      "id": "x-02034",
+      "category": "Photography",
+      "title": "Botanical Couture Glasshouse Campaign",
+      "model": "AI image model",
+      "prompt": "Style: High-fashion botanical couture campaign, controlled set-design photography, refined luxury editorial.\n\nShot: Vertical 3:4, full-length portrait, slightly elevated viewpoint, deliberate framing through large glass panels.\n\nHair/outfit: Blonde hair in a sleek braided updo, emerald-green sculptural gown with a structured bodice, dramatic fabric volume and refined jewellery.\n\nPose/face expression: Standing centrally within a designed architectural composition, one hand resting lightly on a curved glass panel, composed expression.\n\nSetting/light: Purpose-built transparent conservatory set with oversized botanical installations, curved glass architecture and a carefully staged reflective floor.\n\nPalette/framing: Deep emerald, transparent glass, soft botanical green and natural skin tones; controlled daylight simulation with clean highlights.\n\nIdentity: Use the saved face reference as the ONLY facial identity source. Preserve exact facial proportions, green-grey eyes, natural freckles and realistic skin texture.\n\nPhotography Quality: Professional couture campaign photography, accurate glass refraction, detailed gown construction, controlled reflections and medium-format clarity.\n\nNegative: Ordinary greenhouse documentary scene, fake tropical plants, fantasy environment, excessive green colour cast, CGI.\n\nAspect Ratio: Vertical 3:4.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/antrospike/status/2130111367986237748",
+      "image": "examples/photography/x-02034.webp"
+    },
+    {
+      "id": "x-02035",
+      "category": "Illustration & 3D",
+      "title": "Autumn Watercolor Forest Path",
+      "model": "Grok Imagine",
+      "prompt": "A dreamy autumn watercolor fantasy of a glowing forest path carpeted in fallen maple leaves, with soft golden light filtering through amber trees and a gentle stream reflecting crimson and orange hues. Fluid wet-on-wet washes, luminous transparent layers, and delicate splatter of leaf shapes. Rich autumn palette of burnt orange, deep red, golden yellow, and soft violet shadows.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129915325953044972",
+      "image": "examples/illustration-3d/x-02035.webp"
+    },
+    {
+      "id": "x-02036",
+      "category": "Illustration & 3D",
+      "title": "Floating Porcelain Concourse Above the Ocean",
+      "model": "Grok Imagine",
+      "prompt": "Photorealistic ultra-detailed cinematic wide-angle shot of a grand ultra-futuristic floating porcelain-white concourse plaza suspended serenely above a turquoise ocean at golden hour, featuring monumental elegant curved architecture with shiny porcelain surfaces, exquisite gold detailing, and mirror-like metallic reflections, wide levitating pathways with crystal-clear cascading waterfalls and reflective water features, manicured sky gardens, graceful people in luxurious flowing futuristic clothing, dramatic volumetric god rays piercing through soft clouds, pristine utopian serenity with subtle iridescent shimmer, hyper-realistic materials, water reflections, and architectural precision, 8K resolution, cinematic masterpiece.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129999391578787980",
+      "image": "examples/illustration-3d/x-02036.webp"
+    },
+    {
+      "id": "x-02037",
+      "category": "Illustration & 3D",
+      "title": "Lone Figure Facing a Giant Cyberpunk Mech",
+      "model": "Grok Imagine",
+      "prompt": "Low ground-level Rückenfigur composition with a very small solitary figure viewed from behind in the foreground on a wet cyberpunk dystopian city street, dwarfed by and contemplating an enormous distant tall bipedal mech robot with dark metallic armor, weathered textures, slender torso, broad angular shoulders, long articulated legs, numerous hanging cables and wiring bundles, glowing red eyes, dramatic scale emphasis, cyberpunk neon signs and rainy atmosphere, highly detailed cinematic sci-fi concept art, dramatic atmospheric lighting, intricate mechanical illustration, cool blue-gray and neon palette with vibrant red-orange accents, photorealistic digital painting, moody retro-futuristic industrial aesthetic, high contrast, cinematic wide composition, clear visibility.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129984281652937164",
+      "image": "examples/illustration-3d/x-02037.webp"
+    },
+    {
+      "id": "x-02038",
+      "category": "Illustration & 3D",
+      "title": "Brooding Poet Charcoal Drawing",
+      "model": "Grok Imagine",
+      "prompt": "Brooding poet hunched over desk in cluttered attic, quill scratching furiously as shadows dance across smudged paper. Traditional charcoal drawing, monochromatic deep blacks, soft grays, subtle whites, velvety gradients and rough hatching. Faint sidelight high contrast.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129931434861441414",
+      "image": "examples/illustration-3d/x-02038.webp"
+    },
+    {
+      "id": "x-02039",
+      "category": "Illustration & 3D",
+      "title": "Victorian Paper Theater Bunny Shadow Box",
+      "model": "Grok Imagine",
+      "prompt": "Charming whimsical antique Victorian paper theater shadow box illustration with dimensional layered paper cutout aesthetic. A delightful plump bunny with soft rounded form, oversized sparkling eyes, and a joyful smile takes center stage, wearing a ruffled dress and holding a small bouquet. Intricately cut layered paper elements create depth with foreground flowers and butterflies, midground decorative arches and curtains, and background woodland scenery with tiny cottages and trees. Delicate hand-colored antique paper in soft muted tones of cream, dusty rose, sage green, lavender, and gold, with fine black ink details and subtle drop shadows between layers. Nostalgic, theatrical, and magical Victorian toy theater atmosphere, ultra-cute and enchanting.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129946532854239723",
+      "image": "examples/illustration-3d/x-02039.webp"
+    },
+    {
+      "id": "x-02040",
+      "category": "Illustration & 3D",
+      "title": "Flemish Baroque Cherry Blossom Valley",
+      "model": "Grok Imagine",
+      "prompt": "Grand Flemish Baroque oil painting of a monumental flowering cherry tree crowning a verdant hillside valley at golden hour. Dense masses of pastel pink sakura blossoms spread across the broad canopy above richly textured grasses and wildflowers. Peach and gold sunbeams stream through drifting clouds, illuminating the blossoms with opulent radiance. Layered landscapes recede into misty forests and distant mountains. Rich painterly textures, luminous color, theatrical atmosphere, abundant spring vitality, no animals, masterpiece.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/RockGrokAI/status/2129954092982100263",
+      "image": "examples/illustration-3d/x-02040.webp"
+    },
+    {
+      "id": "x-02041",
+      "category": "Illustration & 3D",
+      "title": "Impasto Squirrel in a Knit Toque",
+      "model": "Recraft V4.1 Pro",
+      "prompt": "A close-up, eye-level shot of a fluffy red squirrel perched on a snow-covered tree branch. The squirrel is wearing a cozy, navy blue Fair Isle knit toque and a matching tasseled scarf. The background is a soft-focus winter forest at sunset, with warm, golden light filtering through the trees, creating a glowing bokeh effect. Light snow is gently falling, and the overall atmosphere is warm, whimsical, and festive. Rendered in expressive impasto with thick, tactile paint strokes and richly layered texture, with distressed, uneven edges around the composition.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2129984290679034322",
+      "image": "examples/illustration-3d/x-02041.webp"
+    },
+    {
+      "id": "x-02042",
+      "category": "Illustration & 3D",
+      "title": "Garden Gnome in an Enchanted Forest",
+      "model": "Midjourney niji 8",
+      "prompt": "A charming garden gnome with a pointed red cap and flowing white beard sits on a moss-covered log in an enchanted forest, surrounded by luminous mushrooms, delicate wildflowers, and curling roots. Whimsical storybook illustration, low-angle view with the gnome as the focal point, towering trees framing the scene, soft shafts of golden light filtering through the canopy, subtle glowing fireflies, rich woodland textures, magical atmosphere, detailed painterly style. --ar 4:5 --sref 2945429303 2476117425 3514660648 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2130059788088119485",
+      "image": "examples/illustration-3d/x-02042.webp"
+    },
+    {
+      "id": "x-02043",
+      "category": "Illustration & 3D",
+      "title": "Little Bird on a Tiger Head",
+      "model": "Midjourney niji 8",
+      "prompt": "a small colorful bird rests gently on top of a tiger’s head, cute whimsical illustration, close-up portrait with both faces clearly visible, soft rounded features, expressive eyes, detailed striped fur and delicate feathers, warm harmonious colors, soft natural lighting, charming playful mood, clean polished storybook art --ar 4:5 --sref 172010408 1092926684 1891046452 2311148375 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2129954586458837138",
+      "image": "examples/illustration-3d/x-02043.webp"
+    },
+    {
+      "id": "x-02044",
+      "category": "Illustration & 3D",
+      "title": "Cat Tangled in Christmas Lights",
+      "model": "Midjourney niji 8",
+      "prompt": "adorable fluffy cat playfully tangled in glowing multicolored Christmas string lights, cozy festive illustration, expressive eyes and whimsical pose, warm holiday palette with gentle golden glow, charming storybook style, crisp details, soft shading, cheerful magical atmosphere --ar 5:6 --sref 3838834569 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2129697391804833977",
+      "image": "examples/illustration-3d/x-02044.webp"
+    },
+    {
+      "id": "x-02045",
+      "category": "Product & Brand",
+      "title": "Vintage Price Tags Flat Lay",
+      "model": "Recraft V4.1 Pro",
+      "prompt": "Top-down flat-lay of several vintage price tags arranged in a balanced, gently scattered composition on a completely plain, blank white background. Include a varied mix of paper tags, adhesive stickers, and hang tags with strings, each featuring distinctive 1960s or 1980s styling, nostalgic typography, retro colors, and subtle signs of age such as faded ink and softly worn edges. Crisp, clear details, soft even studio lighting, delicate natural shadows, clean product-photography aesthetic.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2129621893174976828",
+      "image": "examples/product-brand/x-02045.webp"
+    },
+    {
+      "id": "x-02046",
+      "category": "Illustration & 3D",
+      "title": "Iguana in Tropical Jungle Foliage",
+      "model": "Midjourney",
+      "prompt": "An iguana nestled among lush tropical jungle foliage, illustrated in rich natural detail, viewed from an extreme low angle close to the forest floor. Softly blurred leaves and vegetation frame the foreground, while layered tropical plants, vibrant flowers, and winding vines fill the background; clear dew droplets drip from the leaves. Dappled sunlight filters through the canopy, creating a humid, atmospheric mood, vivid greens, and subtle depth of field. --ar 4:5 --raw --profile fvb71h2 o1igf8b z99xr3x 6iey6wq --stylize 300 --hd",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/heathergreen/status/2129592197658062939",
+      "image": "examples/illustration-3d/x-02046.webp"
+    },
+    {
+      "id": "x-02047",
+      "category": "Photography",
+      "title": "Android Holding a Butterfly Under a Lone Tree",
+      "model": "AI image model",
+      "prompt": "Cinematic movie still of a sophisticated humanoid android with a partially exposed mechanical face and weathered synthetic skin, sitting on a wooden bench beneath an enormous solitary tree in the middle of a deserted countryside, gently holding a small living butterfly between its mechanical fingers, emotional three-quarter medium close-up, distant mountains disappearing into atmospheric haze, mysterious and gloomy atmosphere, desaturated muted ochre and olive-green tones, graphite-black shadows, muted pale-ivory highlights, soft diffused natural lighting, realistic volumetric shadows, ultra-photorealistic style, shot using an ARRI Alexa Mini camera, sophisticated cinematic color grading, subtle film grain, intricate environmental details, realistic material textures, atmospheric depth, immersive composition, premium feature-film cinematography",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/92digitalartArt/status/2129648209350005195",
+      "image": "examples/photography/x-02047.webp"
+    },
+    {
+      "id": "x-02048",
+      "category": "Photography",
+      "title": "Elderly Man Beneath the Milky Way",
+      "model": "AI image model",
+      "prompt": "A deeply emotional cinematic movie still of a solitary elderly man sitting on a wooden chair beside an empty matching chair on a remote grassy hillside beneath the magnificent Milky Way, holding a small bouquet of wildflowers in his lap, two steaming cups of tea resting on a tiny wooden table, endless mountains fading into the moonlit horizon, monumental panoramic back view, desaturated midnight-blue and muted silver tones, delicate celestial illumination, realistic atmospheric depth, intricate natural textures, subtle analog film grain, sophisticated cinematic color grading, shot using an ARRI Alexa Mini camera, ultra-photorealistic, breathtaking visual poetry, silent grief, everlasting love, premium feature-film cinematography.",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/92digitalartArt/status/2129846513710858610",
+      "image": "examples/photography/x-02048.webp"
+    },
+    {
+      "id": "x-02049",
+      "category": "Illustration & 3D",
+      "title": "Kawaii Capybara in a Strawberry Bathtub",
+      "model": "Midjourney niji 8",
+      "prompt": "A dreamy cinematic anime screenshot of an adorable fluffy baby capybara relaxing inside a strawberry-shaped bathtub filled with soft bubbles, tiny flowers and miniature rubber ducks, cozy botanical bathroom, charming full-body composition, premium contemporary kawaii anime aesthetic, incredibly soft fluffy fur, rounded adorable character design, delicate digital cel shading, desaturated cotton-pink and pistachio-green tones, lavender shadows, muted vanilla-cream highlights, soft ethereal lighting, intricate cozy environmental details, dreamy atmospheric depth, soothing visual harmony, enchanting wallpaper composition --niji 8",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/92digitalartArt/status/2129647097549091246",
+      "image": "examples/illustration-3d/x-02049.webp"
+    },
+    {
+      "id": "x-02050",
+      "category": "Illustration & 3D",
+      "title": "Corgi on a Floating Island With Sheep",
+      "model": "Midjourney niji 8",
+      "prompt": "A dreamy cinematic anime screenshot of a tiny fluffy corgi sitting on a floating grassy island surrounded by adorable cotton-like baby sheep, miniature waterfalls cascading into an endless sea of clouds, spectacular panoramic landscape, premium contemporary kawaii anime aesthetic, incredibly soft fluffy fur, rounded adorable character design, delicate digital cel shading, desaturated cotton-pink and pistachio-green tones, lavender shadows, muted vanilla-cream highlights, soft ethereal lighting, intricate cozy environmental details, dreamy atmospheric depth, soothing visual harmony, enchanting wallpaper composition --niji 8",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/92digitalartArt/status/2129646773388169369",
+      "image": "examples/illustration-3d/x-02050.webp"
+    },
+    {
+      "id": "x-02051",
+      "category": "Illustration & 3D",
+      "title": "Bunny Sleeping Inside a Pink Flower",
+      "model": "Midjourney niji 8",
+      "prompt": "A dreamy cinematic anime screenshot of an adorable fluffy white bunny sleeping inside an enormous pink flower in a peaceful meadow filled with tiny butterflies and rolling hills, panoramic wide-angle view, premium contemporary kawaii anime aesthetic, incredibly soft fluffy fur, rounded adorable character design, delicate digital cel shading, desaturated cotton-pink and pistachio-green tones, lavender shadows, muted vanilla-cream highlights, soft ethereal lighting, intricate cozy environmental details, dreamy atmospheric depth, soothing visual harmony, enchanting wallpaper composition --niji 8",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/92digitalartArt/status/2129646404704321936",
+      "image": "examples/illustration-3d/x-02051.webp"
+    },
+    {
+      "id": "x-02052",
+      "category": "Photography",
+      "title": "Christmas Fireplace Guitar Portrait",
+      "model": "AI image model",
+      "prompt": "Medium shot, young woman with wavy brown hair in a burgundy knit sweater playing acoustic guitar by a glowing fireplace, Christmas tree and fairy lights behind, warm firelight, soft bokeh",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/King4Prompts/status/2129947650636316729",
+      "image": "examples/photography/x-02052.webp"
+    },
+    {
+      "id": "x-02053",
+      "category": "Photography",
+      "title": "Magical Christmas Bakery Baker",
+      "model": "AI image model",
+      "prompt": "A cheerful baker in a cream bonnet and red velvet dress, flour on her nose, whisk wand in hand, in a magical Christmas bakery glowing with warm oven light and snowflakes. 35mm, knee-up portrait.",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/King4Prompts/status/2129826749148258807",
+      "image": "examples/photography/x-02053.webp"
+    },
+    {
+      "id": "x-02054",
+      "category": "Photography",
+      "title": "Miniature World Inside a Pocket Tin",
+      "model": "GPT Image",
+      "prompt": "Create a square premium miniature-world photograph. Inside an open unbranded [POCKET CONTAINER], build a believable miniature [INTERIOR WORLD], preserving the rim and hinge. Example: silver tin containing a burgundy velvet opera theater, brass balconies and tiny wooden stage. One matchstick outside provides scale. Realistic textures, warm interior light, soft neutral exterior light. No people or headline. Small semi-transparent Ksa8Turky signature.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/ksa8Turky/status/2130055499978825825",
+      "image": "examples/photography/x-02054.webp"
+    },
+    {
+      "id": "x-02055",
+      "category": "Illustration & 3D",
+      "title": "Layered Paper Relief Sculpture",
+      "model": "GPT Image",
+      "prompt": "Create a square premium paper-sculpture artwork of [SCENE], photographed as a physical layered relief. Visible paper thickness, cut edges, fibers and delicate shadows. Three restrained main colors, soft raking side light and one leading line. Example: indigo-lavender desert dunes, apricot sun, backlit star holes and copper paper path. No people or headline. Small semi-transparent Ksa8Turky at lower left.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/ksa8Turky/status/2129690595102785631",
+      "image": "examples/illustration-3d/x-02055.webp"
+    },
+    {
+      "id": "x-02056",
+      "category": "Photography",
+      "title": "Vintage Hotel Suite Fashion Portrait",
+      "model": "GPT Image 2",
+      "prompt": "Create an extraordinarily photorealistic cinematic fashion portrait of a beautiful adult woman in her mid-twenties, posing gracefully inside an opulent European hotel suite. The atmosphere evokes romantic femininity, vintage glamour, mysterious elegance, and the timeless sophistication of luxury eveningwear editorials. The image must resemble an authentic high-end fashion photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous porcelain-ivory skin, delicately sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full rose-pink lips. Her makeup features softly defined brows, delicate winged eyeliner, subtle rosy blush, and muted pink lipstick. Her expression is serene and quietly captivating as she gazes sideways. Preserve realistic skin texture and natural facial asymmetry.\n\nHair: Her extraordinarily long, thick, glossy dark chocolate-brown hair cascades toward her waist in magnificent, softly defined waves. Delicate wispy bangs frame her forehead, while voluminous cascading curls create a romantic vintage appearance.\n\nOutfit: She wears an exquisite deep amethyst-purple velvet evening gown featuring delicate spaghetti straps, a dramatically open back, and intricate crisscross lace-up detailing secured with a delicate bow at her lower back. The luxurious velvet follows her natural silhouette, creating luminous violet reflections, rich plum shadows, and elegant vertical folds.\n\nPose and Composition: Captured from a rear three-quarter angle, she stands with her head turned gracefully sideways. One arm curves above her head, fingers resting gently against her hair. Her posture remains relaxed and naturally elegant.\n\nEnvironment and Photography: An opulent European interior featuring cream-paneled walls, gilded mirrors, arched doorways, antique carved furniture, a burgundy velvet chair, decorative porcelain figurines, and a glowing ivory lampshade. Warm ambient lighting, subtle direct camera flash, realistic velvet textures, golden reflections, and delicate analog film grain. Shot with a 50mm portrait lens. Luxury vintage couture aesthetic, vertical 9:16 composition. No text, logos, watermarks, interface elements, or excessive retouching.",
+      "author": {
+        "name": "Ayushi Srivastava",
+        "handle": "punkhuri1",
+        "profile_url": "https://x.com/punkhuri1"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/punkhuri1/status/2129483005240676598",
+      "image": "examples/photography/x-02056.webp"
+    },
+    {
+      "id": "x-02057",
+      "category": "Illustration & 3D",
+      "title": "Surprise Fold Drawing",
+      "model": "GPT Image 2.6",
+      "prompt": "驚喜摺紙畫 Surprise Fold Drawing × Hidden Image Transformation × Mixed Media Art × Visual Surprise。\n\n每張獨立創作一幅具有三道等距橫摺線的驚喜摺紙畫。\n\n將紙張中間一半向背面完全收折，上下圖案精準拼合，形成一幅自然完整的畫作。展開紙張後，隱藏畫面自然接續上下圖案，形成另一幅出乎意料的完整畫作。\n\n折疊前後的上下圖案完全相同，所有跨摺線的輪廓、線條、色塊及背景精準銜接，保持畫面連續。\n\n自由抽取主體與反轉創意，融合多種相匹配的藝術風格及成像技法，兼具藝術美感、想像力與視覺反差。\n\n橫式 4:3，正上方俯拍，左側折疊，右側展開。左右紙張等寬，折疊高度為展開高度的一半。\n\n整組主體、藝術風格、創意反轉及展示環境自由變化，避免重複。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2130146832970072557",
+      "image": "examples/illustration-3d/x-02057.webp"
+    },
+    {
+      "id": "x-02058",
+      "category": "UI & Graphic",
+      "title": "Black and White Mascot Sticker Sheet",
+      "model": "Seedream 5.5",
+      "prompt": "SUBJECT = \"{SUBJECT}\"\n\n# DERIVE\nHEADLINE      = the single word that best captures SUBJECT\nMASCOT        = SUBJECT reduced to one bold, simple, personified object\nEMOTION       = the honest emotional tone of SUBJECT (joy, anger, calm, chaos, mischief, sorrow, etc.)\nSATELLITES    = 7 tiny icons: causes, effects, places, tools and people types connected to SUBJECT\nMOTION        = how SUBJECT moves (spin, rise, crash, drift, pulse)\n\n# STYLE (fixed)\nINSTRUCTION:\n- Pure black on white, sticker or emblem format, no grey, no gradients.\n- HEADLINE arched across the top in fat, puffy, rounded, slightly bouncy lettering.\n- MASCOT at the centre as a large solid-black silhouette with white negative-space details and a simple face expressing EMOTION.\n- A thick swoosh orbit ring wraps the mascot, shaped by MOTION.\n- SATELLITES are scattered around in a consistent bold-line icon style, with small sparkles and motion ticks.\n- Tone rule: a serious SUBJECT keeps a dignified expression; a playful one can be cheeky.\nOUTPUT: an instantly readable editorial icon that could headline a news story or a sticker sheet.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Gdgtify/status/2129108761482805299",
+      "image": "examples/ui-graphic/x-02058.webp"
+    },
+    {
+      "id": "x-02059",
+      "category": "Poster Design",
+      "title": "Bauhaus Op-Art Typography Grid",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, do this for 4 mindblowing topics: $ art_style = Bauhaus Op-Art Grid Fusion $ subject = ai inferred (e.g. the space between certainty and uncertainty) $ headline = ai inferred (e.g. BETWEEN REALITIES) $ typography = oversized ultra-condensed block lettering $ geometric_pattern = ai inferred (e.g. a warped mathematical grid of intersecting lines and circular nodes) $ visual_effect = ai inferred (e.g. typography fragmenting into a dimensional field of floating geometric particles) $ composition = ai inferred (e.g.  symmetrical rectangular layout with controlled visual distortion) $ color_palette = ai inferred (e.g.  warm white, vermilion red and midnight blue) $ texture =  clean two-color screen printing $ MOOD = ai inferred (e.g.  hypnotic, analytical and mysterious) $ background = ai inferred (e.g.  solid midnight blue)",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Gdgtify/status/2130035618822381611",
+      "image": "examples/poster-design/x-02059.webp"
+    },
+    {
+      "id": "x-02060",
+      "category": "Poster Design",
+      "title": "Optical Illusion Vector Field Posters",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, do this for an owl, eye, and tow other topics: <PERCEPTUAL_VECTOR_FIELD_ENGINE>\n\nINPUT :: SUBJECT=[...]\n\nPHASE_01 :: SEMANTIC GEOMETRY\n\nS = infer_native_geometry(SUBJECT)\n\nH = infer_recognizable_hero_form(SUBJECT)\n\nM = infer_subject_related_movement(SUBJECT)\n\nP = derive_geometric_pattern(S, M)\n\nPHASE_02 :: MOTION FIELD\n\nLet image-space position be:\n\np = (x,y)\n\nDefine a subject-adaptive vector field:\n\nF(p) =\n    α · directional_flow(p)\n  + β · local_rotation(p)\n  + γ · expansion_field(p)\n  + δ · surface_curvature(p)\n  + ε · semantic_attractor(p)\n\nWeights α,β,γ,δ,ε are selected from\nSUBJECT's visual and conceptual characteristics.\n\nNot every term must be active.\n\nPHASE_03 :: PHASE DISTORTION\n\nPattern phase:\n\nφ(p) = k · p + ψ(p)\n\nWhere:\n    k = local spatial-frequency vector\n    ψ = subject-derived nonlinear distortion\n\nPATTERN_FIELD = f(φ(p))\n\nGenerate repeating visual motifs whose\nphase shifts vary across the composition.\n\nAllow neighboring regions to create\ncontrasting directional motion cues.\n\nPHASE_04 :: NONLINEAR COORDINATE WARP\n\np' = p + λF(p)\n\nUse p' to deform the pattern over\nthe hero and surrounding field.\n\nPreserve the subject's recognizable structure.\n\nPHASE_05 :: OPTICAL INTERFERENCE\n\nI(p) = combine(\n    phase_shift(P),\n    alternating_luminance(P),\n    curvature_distortion(P),\n    spatial_frequency_gradient(P)\n)\n\nThe static pattern should suggest movement\nthrough contrast and visual repetition.\n\nPossible inferred sensations:\n    rippling\n    rotational drift\n    expansion\n    contraction\n    flowing motion\n    shifting depth\n    optical vibration\n\nPHASE_06 :: DEPTH FIELD\n\nZ(p) = infer_subject_surface_height(H)\n\nGEOMETRY_3D =\n    project_pattern_onto_surface(P, Z)\n\nEnhance depth through:\n    extruded boundaries\n    physically plausible shadows\n    varying surface orientation\n    precise perspective foreshortening\n    localized highlights\n\nPHASE_07 :: PERCEPTUAL OPTIMIZATION\n\nMAXIMIZE ::\n\n    subject_recognition\n  × meaningful_motion\n  × pattern_continuity\n  × optical_richness\n  × dimensional_coherence\n\nMINIMIZE ::\n\n    random_noise\n  + illegible_pattern_density\n  + surface_distortion\n  + decorative_mismatch\n\nPHASE_08 :: RENDER\n\nOne premium parametric 3D Op-Art image.\n\nExtremely crisp geometric construction.\nDeep repeating dimensional patterns.\nHigh-contrast complementary color relationships.\nIntense surface relief.\nHypnotic mathematical spatial flow.\nPrecise shadows and luminous edges.\n\nSTATIC_IMAGE = TRUE\nAPPARENT_MOVEMENT = OPTIMIZE\n\nNO mandatory center, pattern, palette or\nparticular motion direction.\n\nOUTPUT ::\nA mathematically inspired subject-specific\noptical illusion that feels animated\nwithout actually changing frames.\n\n</PERCEPTUAL_VECTOR_FIELD_ENGINE>",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-08",
+      "tweet_url": "https://x.com/Gdgtify/status/2129929419544211938",
+      "image": "examples/poster-design/x-02060.webp"
     }
   ]
 }
