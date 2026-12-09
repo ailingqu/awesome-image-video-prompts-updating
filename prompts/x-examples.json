@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2043,
+    "count": 2087,
     "by_category": {
-      "Photography": 690,
-      "Illustration & 3D": 527,
-      "Product & Brand": 232,
-      "Food & Drink": 159,
-      "Poster Design": 187,
+      "Photography": 703,
+      "Illustration & 3D": 541,
+      "Product & Brand": 234,
+      "Food & Drink": 160,
+      "Poster Design": 193,
       "UI & Graphic": 57,
-      "Video": 191
+      "Video": 199
     },
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "examples": [
     {
@@ -29826,6 +29826,710 @@
       "added": "2026-12-08",
       "tweet_url": "https://x.com/Gdgtify/status/2129929419544211938",
       "image": "examples/poster-design/x-02060.webp"
+    },
+    {
+      "id": "x-02061",
+      "category": "Video",
+      "title": "Iced Latte Coffee Jar Commercial",
+      "model": "Seedance 2.0",
+      "prompt": "Create a premium cinematic coffee advertisement featuring a rich brown coffee powder jar with a minimalist yellow label. Start with a close-up shot of the jar, then show coffee powder being scooped from the container. Transition to crystal-clear ice cubes dropping into a transparent glass, followed by fresh milk being poured in and rich espresso slowly flowing over it, creating beautiful natural coffee swirls and layered textures. End with an aesthetic product shot of the finished iced latte beside the coffee jar. Warm beige studio background, soft natural lighting, realistic liquid movement, elegant product photography, smooth cinematic transitions, ultra-realistic details, luxury commercial aesthetic, vertical 9:16.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/AIwithRubii/status/2130166141037486360",
+      "image": "examples/video/x-02061.webp"
+    },
+    {
+      "id": "x-02062",
+      "category": "Video",
+      "title": "Floating Sneaker Meadow Commercial",
+      "model": "Seedance 2.0",
+      "prompt": "A premium cinematic product advertisement featuring a stylish white athletic running sneaker with elegant blue accents, black toe detailing, and a modern chunky sole. The sneaker floats gracefully against a vibrant clear blue sky under bright golden sunlight. Smooth transition to extreme close-up shots highlighting the breathable mesh texture, detailed laces, and innovative sole design. The shoe gently lands on a lush green meadow filled with tiny delicate blue and white wildflowers. Grass and flowers move naturally in a soft breeze. A magical burst of flower petals surrounds the sneaker as it settles perfectly in the meadow. Finish with a stunning hero product shot, showcasing the sneaker from a clean side angle. Ultra-realistic commercial photography, cinematic camera movements, macro details, natural sunlight, soft lens flares, premium sports brand aesthetic, 4K quality, vertical 9:16.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/AIwithRubii/status/2130271182322905542",
+      "image": "examples/video/x-02062.webp"
+    },
+    {
+      "id": "x-02063",
+      "category": "Video",
+      "title": "Medieval Manuscript Kitchen Chaos",
+      "model": "HappyWan",
+      "prompt": "Animated medieval illuminated manuscript, flat perspective, burnished gold leaf that glints, aged vellum, cracked paint, vine border with margin creatures. Lapis, vermilion, forest green, gold, parchment.\n\nCAMERA: Completely static. A locked-off wide shot of the whole kitchen for all 15 seconds. All the action happens inside the frame.\n\nFOREGROUND: A piglet bursts out from under a table and runs left to right across the floor, with a fat cook chasing it holding a ladle.\n\nMIDGROUND: A dog grabs a string of sausages from a hook and runs the other way. The cook trips over the dog, and the ladle flies up into the air.\n\nBACKGROUND: Servants carry a tower of pies up the spiral staircase. The flying ladle knocks the top pie off, and it falls into the baker's flour bin.\n\nTHE CHAIN REACTION (10 to 15s): A huge cloud of flour explodes and fills the whole kitchen with white. When it clears, every cook is frozen and white with flour, the piglet is sitting on the royal platter where the boar should be, and a margin creature in the border holds up a tiny sign of applause.\n\nSOUND: Bubbling cauldrons, clanging pots, squealing piglet, barking, shouting, a pie splat, a soft whoomp of flour, then silence and one small oink. Lute and recorder in a fast comic jig.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/AllaAisling/status/2130459159405494619",
+      "image": "examples/video/x-02063.webp"
+    },
+    {
+      "id": "x-02064",
+      "category": "Video",
+      "title": "Mother and Toddler Dress-Up 3D Short",
+      "model": "Seedance 2.5",
+      "prompt": "Duration: 22 seconds\nAspect Ratio: 9:16 vertical\nStyle: High-quality 3D storybook animation, cute cartoon characters, Pixar-inspired visual storytelling, soft pastel colors, cinematic lighting, expressive facial animations, smooth character movements.\n\nMain Characters:\n\n- Mother: Young beautiful mother with brown hair tied in a messy bun, wearing a green knitted sweater and blue jeans.\n- Little Daughter: Adorable toddler girl with big expressive brown eyes, dark brown hair tied in a tiny ponytail, round cheeks and cute expressions.\n\nEnvironment: A cozy, beautifully decorated bedroom with a large wooden wardrobe, full-length standing mirror, soft cream-colored walls, warm sunlight coming through the window, a comfortable bed and colorful children's clothes.\n\nScene 1 (0–3 seconds):\nThe mother stands in the bedroom holding her adorable toddler daughter in her arms. The little girl wears a cute pink dress. The mother smiles lovingly while trying to get her daughter ready. The camera slowly moves closer, capturing their sweet expressions.\n\nScene 2 (3–5 seconds):\nCut to a close-up of the toddler's face. She suddenly crosses her little arms, pouts her lips and gives her mother an adorable stubborn expression. Her eyebrows move down and her cheeks puff up. The mother looks slightly confused.\n\nScene 3 (5–9 seconds):\nThe mother takes the toddler to the open wardrobe, which is filled with colorful dresses and children's clothes. She tries to choose an outfit for her daughter. But the stubborn toddler starts pulling clothes out of the wardrobe and throwing them onto the floor. The mother watches in disbelief as clothes begin piling up everywhere.\n\nScene 4 (9–13 seconds):\nA funny overhead camera shot reveals the toddler sitting happily in the middle of a huge colorful mountain of clothes. Dresses, shirts and tiny outfits are scattered all around her. She plays with the clothes while the mother stands nearby, completely overwhelmed. Show playful, exaggerated cartoon expressions.\n\nScene 5 (13–16 seconds):\nThe mother finally manages to dress her daughter in a beautiful pink dress. She takes her in front of the full-length mirror. Both look at their reflections. The mother smiles proudly, thinking the dressing battle is finally over.\n\nScene 6 (16–18 seconds):\nCut to the mother sitting on the bed, placing both hands on her head in complete shock and exhaustion. Her eyes widen as she realizes that the toddler has already started another wardrobe adventure.\n\nScene 7 (18–20 seconds):\nThe toddler stands in front of the mirror wearing a colorful floral dress. She looks at herself, touches her outfit and makes a playful, mischievous expression. The mother watches from behind.\n\nScene 8 (20–22 seconds):\nFinal wide cinematic bedroom shot. The toddler plays happily among the scattered clothes while the mother stands beside her, smiling helplessly. The little girl makes another playful movement, leaving the mother amused and exhausted. End with a cute comedic moment.\n\nVisual Quality & Animation Instructions:\n\n- Maintain consistent character faces, hairstyles, clothing and body proportions throughout.\n- Beautiful expressive eyes and natural facial movements.\n- Smooth, realistic character interactions within the animated world.\n- Soft warm daylight and cozy pastel color grading.\n- Detailed fabric textures and realistic cloth movement.\n- Cinematic camera angles, smooth transitions and carefully timed comedic cuts.\n- Keep the bedroom layout and wardrobe consistent across all scenes.\n- High-quality polished 3D animated short-film appearance.\n- No subtitles, no captions, no logos, no watermarks.\n- Vertical 9:16 composition, ultra-detailed 4K animation.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2130492577443106887",
+      "image": "examples/video/x-02064.webp"
+    },
+    {
+      "id": "x-02065",
+      "category": "Video",
+      "title": "Neon Power Up Red Panda Courier",
+      "model": "Grok Imagine",
+      "prompt": "Cyberpunk Cel-Shaded 2.5D medium shot of Kiko, an upright-standing red panda in a cropped cyber-courier jacket, utility belt, and brass-rimmed goggles, holding the pulsing electric cyan power core with both articulated paws in front of the dark relay console on the Spire Rooftop Relay Station, lit by neon magenta rim lighting and deep indigo night shadows.\n\n[00:00-00:05] Standing upright on the Spire Rooftop Relay Station, Kiko lifts the glowing electric cyan power core with both paws toward the relay console as triumphant synth music crescendos. [00:05-00:10] He slams the power core firmly into the relay socket, triggering a massive surge of electric cyan light across the deep indigo skyline. [00:10-00:15] As the city grid hums back to life in neon magenta and cyan, Kiko wipes his brow with his paw and sighs \"Oh!\" in relief.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2130345473265529193",
+      "image": "examples/video/x-02065.webp"
+    },
+    {
+      "id": "x-02066",
+      "category": "Video",
+      "title": "Neon Leap Red Panda Glider",
+      "model": "Grok Imagine",
+      "prompt": "Cyberpunk Cel-Shaded 2.5D dynamic low-angle shot of Kiko, an upright-standing red panda in a cropped cyber-courier jacket, utility belt, boots, and brass-rimmed goggles, mid-stride sprinting across the rain-slicked Neon Sky-Market Landing Pad. His boots splash through neon magenta and electric cyan puddles against a deep indigo night skyline.\n\n[00:00-00:05] Kiko sprints forward across the wet, neon-lit Neon Sky-Market Landing Pad, his boots splashing through glowing puddles as upbeat electronic adventure music swells. [00:05-00:10] Reaching the towering platform edge, he leaps boldly off into the deep indigo abyss. [00:10-00:15] Mid-air, Kiko unfurls his glowing neon magenta glider wingsuit, catches the first rushing gust of wind, and lets out a thrilled \"Wow!\".",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2130267203857678705",
+      "image": "examples/video/x-02066.webp"
+    },
+    {
+      "id": "x-02067",
+      "category": "Video",
+      "title": "Moon Fairies Storybook Dance",
+      "model": "Grok Imagine",
+      "prompt": "Fantasy moon fairies dancing gracefully under a luminous full moon with soft glowing highlights, classic storybook illustration style with bold clean lines, rich saturated jewel-tone color palette of deep emerald, sapphire blues, silvery whites, rosy lavenders and moonlight golds, whimsical exaggerated proportions, storybook clouds drifting past the moon, winding path of glowing stones leading through the glade, fairy-tale enchantment, warm inviting nocturnal atmosphere, Golden Age children’s book influence, detailed and magical.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130468471322427843",
+      "image": "examples/video/x-02067.webp"
+    },
+    {
+      "id": "x-02068",
+      "category": "Video",
+      "title": "Chimp to Light Evolution Relay",
+      "model": "Seedance 2.5",
+      "prompt": "GLOBAL: Photorealistic cinematic 16:9. Each scene directly continues the previous; exact final frame = next Start/Reference Frame. Preserve same subject, position, orientation, motion, lighting, background and camera. ALWAYS SCREEN-LEFT → SCREEN-RIGHT. Never reverse, U-turn, 180° rotate, flip camera, change trajectory, disappear or touch ground. No text/logo/watermark/UI.\n1 — CHIMP → STONE:\nRealistic chimpanzee in ancient dry wilderness at golden hour throws a rough dark stone toward the horizon. Stone stays airborne, travels LEFT → RIGHT slightly upward. Camera tracks it continuously. End with stone visible near RIGHT. Exact frame → 2.\n2 — STONE → ARROW:\nSame stone, same frame and motion. While flying LEFT → RIGHT, it physically cracks and transforms into a wooden arrow: arrowhead RIGHT, feathers LEFT. Background smoothly becomes early historical/archery era. End with complete arrow. Exact frame → 3.\n3 — ARROW → BULLET:\nSame arrow continues LEFT → RIGHT and progressively becomes a realistic metallic firearm bullet: shaft → body, arrowhead → FRONT/RIGHT, feathers → REAR/LEFT. Background smoothly becomes early-modern industrial/firearm era. End with bullet. Exact frame → 4.\n4 — BULLET → MISSILE:\nSame bullet continues LEFT → RIGHT and physically becomes a realistic military missile: body lengthens, nose RIGHT, fins and rocket engine REAR/LEFT. Background smoothly becomes modern industrial/military. End with missile. Exact frame → 5.\n5 — MISSILE → FIGHTER JET:\nSame missile continues LEFT → RIGHT and transforms into an advanced realistic fighter jet: fuselage expands, wings unfold, cockpit RIGHT, stabilizers/engines LEFT. Background smoothly becomes modern high-altitude aviation. End above Earth with atmosphere visible. Exact frame → 6.\n6 — FIGHTER JET → ORBITAL RING:\nSame jet continues LEFT → RIGHT and progressively transforms into a gigantic futuristic orbital ring: wings curve into rings, fuselage expands into connected sections, concentric rings form. No replacement spaceship. Background becomes advanced near-space technology with Earth below. End with ring moving LEFT → RIGHT. Exact frame → 7.\n7 — ORBITAL RING → ENERGY SPHERE:\nSame ring continues LEFT → RIGHT. Rings rotate; blue-white energy flows inward as the structure contracts into one brilliant energy sphere. Background becomes deep futuristic space, Earth distant. Sphere keeps LEFT → RIGHT. Exact frame → 8.\n8 — SPHERE → POINT OF LIGHT:\nSame sphere continues LEFT → RIGHT, compresses into a tiny brilliant point and accelerates toward RIGHT with subtle light trail. Camera pulls back to reveal deep-black star field. Point becomes smaller and fades into distance. No reversal, U-turn or explosion.\nNEGATIVE: new/different object, replacement, sudden cut/morph, background or lighting jump, right-to-left, reverse, backward, U-turn, 180° rotation, camera flip, trajectory change, disappearance, falling, ground impact, teleportation, duplicates, random spaceship/aircraft, distorted anatomy, cartoon, low-quality CGI, text, subtitles, logo, watermark, Like, Follow, Share, UI.",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "video",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2130462179950555179",
+      "image": "examples/video/x-02068.webp"
+    },
+    {
+      "id": "x-02069",
+      "category": "Poster Design",
+      "title": "Vintage Travel Postcard Template",
+      "model": "Nano Banana Pro",
+      "prompt": "Create a beautiful nostalgic vintage travel postcard inspired by [DESTINATION NAME].\n\nShow its most famous landmark as the main focal point, surrounded by charming local streets, authentic architecture, scenic details and cultural elements.\n\nInclude artistic postage stamps, handwritten travel notes, subtle postmarks, decorative borders and delicate illustrations.\n\nAdd elegant handwritten lettering:\n“GREETINGS FROM [DESTINATION NAME]”\n\nColour palette: choose a unique combination inspired by the destination’s identity. Use warm cream paper, faded ink, subtle grain and beautiful vintage printing textures.\n\nThe final result should feel like a rare collectible postcard discovered in an old travel journal.\n\nAuthentic architecture, artistic composition, beautiful negative space, vertical 9:16, ultra-detailed.",
+      "author": {
+        "name": "simeon-sanai",
+        "handle": "Naiknelofar788",
+        "profile_url": "https://x.com/Naiknelofar788"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/Naiknelofar788/status/2130173873270476892",
+      "image": "examples/poster-design/x-02069.webp"
+    },
+    {
+      "id": "x-02070",
+      "category": "Food & Drink",
+      "title": "Street Food as Luxury Fine Dining",
+      "model": "GPT Image 2.6",
+      "prompt": "全球高辨識度平民美食 × Fine Dining 高級料理再造 × Luxury Product Photography 奢侈品攝影 × 荒誕價值敘事 × 高端編輯排版。\n\n每張獨立抽取一道來自世界不同國家或地區、具有廣泛知名度、話題性或鮮明地域文化代表性的平價日常食物，涵蓋家常菜、主食、街頭小吃、快餐及地方特色美食。\n\n借鑑米其林星級餐廳的創意料理、精密烹飪工藝、食材解構重組及藝術化擺盤，根據原菜品的形態、色澤、質地、風味與文化背景，重新設計極具創意的頂級料理，保留原菜品的核心辨識特徵。\n\n跨領域借鑑全球頂級奢侈品的設計美學、材質表現、攝影布光、展示方式及品牌敘事，自由匹配最適合菜品的奢侈化手法。器皿、造型、構圖、配色、光影與展示環境自由變化，呈現極致考究的高端商業攝影質感。\n\n為菜品創作故作深奧的高級命名、專業而晦澀的工藝描述、感官品鑑術語及荒誕的價值敘事，自由融入虛構的稀缺性、風土、熟成週期、限量配額、天價定價及專屬品鑑儀式。文字似懂非懂、煞有介事，令人不明覺厲。\n\n採用頂級奢侈品牌廣告般的藝術指導與精緻文字排版，保留原始菜名作為幽默反差。避免依賴金箔、魚子醬、松露等昂貴食材堆砌價值感，避免同質化黑金配色。\n\n整體極致奢華、真實誘人、一本正經又荒誕有趣，讓人一眼感覺吃不起，細看卻是再熟悉不過的平民美食。整組菜品及奢侈化創意各異。\n\n2:3 直式，逐張獨立生成單圖，左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2130295686243713476",
+      "image": "examples/food-drink/x-02070.webp"
+    },
+    {
+      "id": "x-02071",
+      "category": "Photography",
+      "title": "Kinetic Multi-Exposure Portrait",
+      "model": "Nano Banana",
+      "prompt": "A striking editorial photograph of [SUBJECT] captured during a powerful movement, multiple precisely timed exposures revealing different stages of the action within one frame, subtle overlapping silhouettes, sharp facial details, sculptural motion trails, dramatic directional lighting, sophisticated monochromatic palette with one vivid accent, experimental fashion photography.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/AllaAisling/status/2130429464416829486",
+      "image": "examples/photography/x-02071.webp"
+    },
+    {
+      "id": "x-02072",
+      "category": "Poster Design",
+      "title": "Chinese Poem Calligraphy Metamorphosis",
+      "model": "GPT Image 2.6",
+      "prompt": "中國詩詞名句抽卡 × 宋式極簡美學 × Calligraphic Metamorphosis 書法形態轉化 × 一形雙讀。\n\n每張獨立抽取不同的中國詩詞名句，從詩句的文字形態、筆勢與核心意象中尋找可以共用的視覺結構。\n\n使書法的部分筆畫、墨色或輪廓自然延伸為詩中的物象，讓同一段線條兼具文字與圖像的雙重辨識性，形成筆墨與意境相互轉化的視覺巧思。\n\n以宋式美學統整畫面的虛實、疏密、留白與色彩關係，保留所選媒材的真實藝術質感。\n\n構圖精簡，意境深遠，書法自然融入物象並保持完整可讀。同組詩句、物象、轉化機制及藝術表現各異。\n\n2:3 直式，逐張獨立單圖，左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2130188382428856811",
+      "image": "examples/poster-design/x-02072.webp"
+    },
+    {
+      "id": "x-02073",
+      "category": "Photography",
+      "title": "Opera Box Velvet Gown Editorial",
+      "model": "Nano Banana",
+      "prompt": "Style: High-fashion eveningwear editorial, cinematic luxury campaign, dramatic theatrical sophistication.\n\nShot: Vertical 3:4, full-length portrait, centered composition with deep architectural perspective.\n\nHair/outfit: Blonde hair in a polished sculptural chignon, black velvet evening gown with a clean architectural neckline, long satin gloves and elegant diamond-inspired earrings.\n\nPose/face expression: Standing on the edge of a private opera box, one hand resting lightly on the gilded railing, poised and composed expression.\n\nSetting/light: Grand historic opera auditorium before the performance, ornate balconies, velvet seating and an empty stage in the distance.\n\nPalette/framing: Black velvet, antique champagne gold, deep wine red and natural skin tones; carefully controlled theatrical spotlight with ambient falloff.\n\nIdentity: Use the saved face reference as the ONLY facial identity source. Preserve exact facial proportions, green-grey eyes, natural freckles and realistic skin texture.\n\nPhotography Quality: Professional luxury eveningwear campaign, controlled mixed lighting, accurate velvet texture, natural facial detail and refined tonal depth.\n\nNegative: Red-carpet clichés, theatrical costume, fake gold surfaces, excessive glow, plastic skin, CGI.\n\nAspect Ratio: Vertical 3:4.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130278727909265430",
+      "image": "examples/photography/x-02073.webp"
+    },
+    {
+      "id": "x-02074",
+      "category": "Photography",
+      "title": "Trench Coat at a Floodgate Walkway",
+      "model": "Nano Banana",
+      "prompt": "Style: Atmospheric contemporary fashion campaign, sophisticated monsoon-season documentary photography.\n\nShot: Vertical 3:4, three-quarter full-body portrait, 70mm lens, layered foreground composition.\n\nHair/outfit: Blonde hair loosely tied back, tailored sand-coloured trench coat, fitted black knit top, straight dark trousers and polished leather ankle boots.\n\nPose/face expression: Standing beneath the sheltered edge of a floodgate walkway, holding the coat collar gently, looking toward the camera with a calm reflective expression.\n\nSetting/light: Large urban flood-control structure after rainfall, repeating metal railings, wet concrete surfaces, distant water and overcast sky.\n\nPalette/framing: Wet graphite, sand beige, muted steel blue and natural skin tones, subtle atmospheric colour grading.\n\nIdentity: Preserve exact supplied facial identity, freckles, green-grey eyes and natural facial proportions.\n\nPhotography Quality: Premium cinematic editorial photography, realistic rain reflections, detailed fabric texture and believable atmosphere.\n\nNegative: Taxi or car setting, tropical beach, artificial heavy rain, dramatic fantasy storm.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130308922762494070",
+      "image": "examples/photography/x-02074.webp"
+    },
+    {
+      "id": "x-02075",
+      "category": "Photography",
+      "title": "Optical Prism Beauty Portrait",
+      "model": "Nano Banana",
+      "prompt": "Style: Avant-garde luxury beauty editorial, experimental optical photography, artistic fashion campaign.\n\nShot: Vertical 3:4, close three-quarter portrait, layered glass foreground, asymmetric framing.\n\nHair/outfit: Blonde hair in soft polished waves, elegant black sculptural neckline, delicate crystal earrings.\n\nPose/face expression: Looking directly into the lens through a curved optical glass surface, subtle confident expression.\n\nSetting/light: Minimal dark photography studio, large transparent optical prisms and curved glass elements refracting light across the scene, carefully controlled directional lighting.\n\nPalette/framing: Natural skin tones, spectral rainbow reflections, deep black and subtle silver highlights.\n\nIdentity: Preserve exact facial identity, freckles, green-grey eyes and natural facial proportions from the supplied reference.\n\nPhotography Quality: High-end experimental beauty campaign, realistic optical refraction, sharp eye detail, refined professional retouching.\n\nNegative: Artificial rainbow overlays, distorted facial anatomy, fantasy effects, excessive blur, synthetic skin.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130342894015799794",
+      "image": "examples/photography/x-02075.webp"
+    },
+    {
+      "id": "x-02076",
+      "category": "Photography",
+      "title": "1990s Black-and-White Supermodel Editorial",
+      "model": "Nano Banana",
+      "prompt": "Style: Iconic 1990s supermodel editorial, timeless black-and-white analogue fashion photography, effortless feminine confidence.\nShot: Vertical 3:4, medium-full portrait, slightly low camera angle, natural environmental composition.\nHair/outfit: Long blonde hair blown naturally by the wind, oversized white cotton shirt with casually rolled sleeves, high-waisted black tailored trousers, simple black leather belt.\nPose/face expression: Leaning lightly against the weathered limestone wall, both hands tucked into her high-waisted trouser pockets, head tilted slightly back with a calm, unbothered expression looking off-camera.\nSetting/light: Minimal weathered limestone exterior, open natural surroundings, soft overcast daylight shaping the face and clothing.\nPalette/framing: Pure monochrome, rich charcoal shadows, luminous highlights, subtle 35mm film grain.\nIdentity: Preserve the exact facial identity, green-grey eyes, freckles, facial proportions and natural skin texture from the supplied reference.\nPhotography Quality: Authentic 1990s magazine editorial, beautiful natural imperfections, elegant body language, realistic film photography.\nNegative: Modern beauty filters, plastic skin, exaggerated posing, excessive makeup, artificial HDR, colour photography.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130459917421052223",
+      "image": "examples/photography/x-02076.webp"
+    },
+    {
+      "id": "x-02077",
+      "category": "Photography",
+      "title": "Cobalt Dress Primary-Color Studio",
+      "model": "Nano Banana",
+      "prompt": "Style: High-end contemporary fashion campaign, bold chromatic pop photography, graphic art direction.\n\nShot: Vertical 3:4, full-body portrait, symmetrical framing, strong geometric composition.\n\nHair/outfit: Blonde hair in a sleek high ponytail, structured cobalt-blue tailored mini dress, elegant pointed heels, minimal silver earrings.\n\nPose/face expression: Standing confidently with one hand resting on her waist, direct eye contact, composed editorial expression.\n\nSetting/light: Seamless studio with oversized geometric colour panels in vivid vermilion, electric blue and warm yellow, crisp professional studio strobe lighting.\n\nPalette/framing: Saturated primary colours, sharp graphic shadows, clean colour separation, contemporary magazine aesthetic.\n\nIdentity: Preserve the exact facial identity, proportions, freckles and green-grey eyes from the supplied reference.\n\nPhotography Quality: Premium commercial fashion campaign, realistic fabric texture, natural skin detail, professional retouching.\n\nNegative: Muted beige grading, generic lifestyle setting, plastic skin, distorted anatomy, excessive accessories.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130448589868683654",
+      "image": "examples/photography/x-02077.webp"
+    },
+    {
+      "id": "x-02078",
+      "category": "Photography",
+      "title": "Hydroelectric Spillway Fashion Campaign",
+      "model": "Nano Banana",
+      "prompt": "Style: Monumental architectural fashion campaign, precise modern landscape photography.\n\nShot: Vertical 3:4, full-body portrait, elevated wide-angle composition, strong concrete geometry.\n\nHair/outfit: Blonde hair in a practical low ponytail, fitted ivory knit top, elegant dark-olive tailored trousers, long lightweight trench coat and leather boots.\n\nPose/face expression: Standing beside the massive concrete channel railing, one hand resting on it, looking into the distance.\n\nSetting/light: Large hydroelectric spillway structure, repeating concrete channels, controlled flowing water and distant engineering forms, bright diffused daylight.\n\nPalette/framing: Cool concrete grey, muted olive, ivory and soft blue-grey.\n\nIdentity: Maintain exact reference facial structure, freckles and eye colour.\n\nPhotography Quality: High-end architectural fashion editorial, accurate scale, realistic water and fabric textures.\n\nNegative: Ocean scenery, fantasy dam, exaggerated water effects, artificial structures.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130422182769570127",
+      "image": "examples/photography/x-02078.webp"
+    },
+    {
+      "id": "x-02079",
+      "category": "Photography",
+      "title": "Ice Sculpture Winter Coat Editorial",
+      "model": "Nano Banana",
+      "prompt": "Style: Refined winter fashion editorial, elegant cool-toned environmental photography.\n\nShot: Vertical 3:4, three-quarter full-body portrait, 50mm lens, clean layered framing.\n\nHair/outfit: Blonde hair in a soft tucked-behind-ear style, elegant ivory wool coat, fitted burgundy knit dress, dark leather gloves and knee-high boots.\n\nPose/face expression: Standing beside a large transparent ice sculpture, one hand lightly touching the coat lapel, composed serene expression.\n\nSetting/light: Outdoor ice sculpture exhibition after sunset, carefully illuminated ice artworks, snowy ground and subtle event lighting.\n\nPalette/framing: Transparent ice blue, ivory, deep burgundy and natural skin tones.\n\nIdentity: Preserve exact reference face, freckles and green-grey eyes.\n\nPhotography Quality: Premium winter clothing campaign, realistic ice refraction, detailed wool and knit textures.\n\nNegative: Ski-resort scenery, fantasy ice queen styling, glitter makeup, artificial frozen effects.",
+      "author": {
+        "name": "Antrospike",
+        "handle": "antrospike",
+        "profile_url": "https://x.com/antrospike"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/antrospike/status/2130437279944491415",
+      "image": "examples/photography/x-02079.webp"
+    },
+    {
+      "id": "x-02080",
+      "category": "Photography",
+      "title": "Magenta Chiffon Studio Portrait",
+      "model": "Nano Banana 2",
+      "prompt": "A confident woman with voluminous brown wavy hair and a soft smile gazes directly at the camera while holding a flowing magenta fabric near her shoulder.\n\nSubject: A woman with rich brown wavy hair styled in loose waves, featuring a fair complexion and defined facial features.\n\nClothing: She wears a strapless magenta garment made of sheer, flowing chiffon-like fabric that drapes elegantly across her body.\n\nAction: Her expression is calm and engaging as she looks forward, holding the vibrant pink fabric with one hand near her collarbone while the other arm extends out of frame.\n\nEnvironment: A plain, light grey studio background provides a neutral backdrop that emphasizes the subject.\n\nCamera: The shot is a medium close-up framed to capture the upper body, utilizing a shallow depth of field to keep the focus sharp on the woman's face and hair.\n\nLighting: Soft, directional lighting illuminates her face from the front-left, creating gentle shadows on the right side of her features and highlighting the texture of her skin and hair.\n\nStyle Details: The image exhibits high-definition realism with a polished studio aesthetic, emphasizing smooth skin tones and vibrant color saturation.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2130293828359758330",
+      "image": "examples/photography/x-02080.webp"
+    },
+    {
+      "id": "x-02081",
+      "category": "Photography",
+      "title": "Tiara and Pink Feather Boa Portrait",
+      "model": "Nano Banana 2",
+      "prompt": "A smiling woman with long dark wavy hair wearing a sparkling tiara and holding a large pink feather boa.\n\nSubject: A young woman with fair skin, brown eyes, and voluminous dark wavy hair that cascades over her shoulders. She has a bright smile showing her teeth and is looking directly at the camera.\n\nClothing: She wears a light-colored, possibly cream or champagne, sleeveless dress embellished with silver sequins and beading along the neckline and straps. A large fluffy pink feather boa is draped around her arms and shoulders.\n\nAction: Her right hand is raised to the back of her head near the tiara, while her left arm holds the feather boa. She has a playful and confident expression.\n\nEnvironment: The background consists of a dark brown wooden surface, likely a door or wall paneling.\n\nLighting: The lighting is soft and frontal, illuminating her face and highlighting the sparkle on her dress and tiara against the darker background.\n\nStyle Details: The image features high detail with a focus on textures like feathers, sequins, and hair, rendered in a realistic photographic style.",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2130256072321782124",
+      "image": "examples/photography/x-02081.webp"
+    },
+    {
+      "id": "x-02082",
+      "category": "Photography",
+      "title": "Giant Water Lily Greenhouse",
+      "model": "Nano Banana",
+      "prompt": "A magnificent old-fashioned greenhouse filled with enormous tropical water lilies, their giant leaves forming a natural canopy above a narrow stone pathway.\n\nStyle: botanical fine art photography",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/AllaAisling/status/2130275197303611441",
+      "image": "examples/photography/x-02082.webp"
+    },
+    {
+      "id": "x-02083",
+      "category": "Poster Design",
+      "title": "Representative Colors of Chinese Dynasties",
+      "model": "GPT Image 2",
+      "prompt": "中國歷代代表色 × 博物館靜物攝影 × 東方書法構成 × 計白當黑。\n\n每張獨立抽取中國歷史上的一個朝代，從該朝代具有歷史依據的服飾、瓷器、漆器、壁畫、織物及建築中提取代表性色彩。\n\n選擇最能體現主色的代表性器物，以寫實靜物攝影呈現真實材質、工藝細節與自然光澤，將器物色彩延伸至整體畫面。\n\n將朝代名稱、色彩名稱、簡短色彩意境及現代設計參考色碼融入畫面構圖。依朝代審美自由選擇書法字體、題跋形式與文字尺度，使文字筆勢、器物輪廓、光影及負空間相互呼應。\n\n除色碼及署名外，所有文字使用繁體中文。構圖疏密有致、虛實相生，保留大面積具有東方意境的留白，兼具古樸氣韻與當代色彩設計美感。\n\n2:3 直式，逐張獨立單圖，左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=10",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2130237749043294345",
+      "image": "examples/poster-design/x-02083.webp"
+    },
+    {
+      "id": "x-02084",
+      "category": "Illustration & 3D",
+      "title": "Hand-Painted Watercolor Cityscape",
+      "model": "GPT Image 2.6",
+      "prompt": "UNIVERSAL PROMPT  HAND-PAINTED WATERCOLOR CITYSCAPE | URBAN TRAVEL ART\n\nTransform [CITY / LANDMARK / LOCATION] into a beautiful, highly detailed, hand-painted watercolor travel illustration. Capture an iconic street-level perspective featuring recognizable architecture, historic buildings, charming streets, and the city's most distinctive landmarks.\n\nUse expressive watercolor brushstrokes, delicate ink outlines, layered paint textures, subtle color bleeding, and natural paper grain. Incorporate realistic architectural details, warm sunlight, atmospheric shadows, cobblestone streets, shopfronts, street lamps, and authentic urban elements.\n\nAdd naturally positioned pedestrians walking through the scene, casually dressed in contemporary clothing, along with subtle everyday city activity. Create depth through foreground architecture, a detailed middle ground, and a recognizable landmark in the background.\n\nUse a sophisticated palette of warm terracotta, muted beige, dusty blue, charcoal, soft green, and golden highlights. Maintain the charm of traditional architectural sketching combined with refined watercolor painting.\n\nArt direction: Elegant European-style urban sketchbook illustration, premium travel journal aesthetic, architectural watercolor artwork, loose yet precise brushwork, intricate details, realistic perspective, organic imperfections, and timeless editorial quality.\n\nPlace the city name discreetly in small uppercase typography at the top-left corner.\n\nComposition: Vertical 3:4 poster format, full-frame artwork, balanced architectural framing, natural perspective, rich environmental details, clean white paper background, no borders, no watermark, no photorealism, and absolutely no artificial 3D appearance. Generate for london",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2130250683136020741",
+      "image": "examples/illustration-3d/x-02084.webp"
+    },
+    {
+      "id": "x-02085",
+      "category": "Poster Design",
+      "title": "Temporal Geometric Abstraction Formula",
+      "model": "GPT Image 2.6",
+      "prompt": "3:4, AI picks subjects, 4 images: INPUT := $ SUBJECT \n\nT₀ = infer_origin(INPUT)\nT₁ = infer_formative_phase(INPUT)\nT₂ = infer_defining_transformation(INPUT)\nT₃ = infer_current_identity(INPUT)\n\nS(t) := geometric_abstraction(subject_at_time=t)\n\nCOMPOSITE =\n    0.35 × S(T₀)\n  + 0.50 × S(T₁)\n  + 0.75 × S(T₂)\n  + 1.00 × S(T₃)\n\n// TEMPORAL SEMIOTICS\n\norigin        → foundational geometric fragments\ndevelopment   → repeated structural modules\ntransformation→ interrupted or shifting contours\npresent       → dominant solid-black silhouette\nlegacy        → extended secondary symbols\nmemory        → recessed line-density patterns\ncontinuity    → shared edges across temporal states\n\nSPATIAL_RULE ::\n\nHistorical states must overlap, interlock\nor physically support subsequent states.\n\nDo not arrange them as separate panels.\n\nIf INPUT has no meaningful historical arc:\n    substitute changes of state,\n    functional development,\n    conceptual evolution,\n    or cause-and-effect relationships.\n\n// STYLE ANCHORS\n\n[Modernist archival collage]::3\n+\n[Constructivist silhouette architecture]::4\n+\n[Temporal Cubism]::3\n+\n[Monochromatic optical printing]::3\n\nDETAILS :=\nsubject-derived emblems,\nhistorically accurate silhouettes where relevant,\nrepeated geometric patterns,\ndelicate registration lines,\nstrategic negative-space openings.\n\nPALETTE := pure black + white + optical gray\nTITLE := restrained subject-specific typography\n\nThe subject's present identity should appear\nto have been constructed from its own past.\n\n--no timeline boxes, arbitrary dates,\ninvented historical events, sepia photography,\ngeneric architectural skyline",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/Gdgtify/status/2130243740463690091",
+      "image": "examples/poster-design/x-02085.webp"
+    },
+    {
+      "id": "x-02086",
+      "category": "Illustration & 3D",
+      "title": "Dutch Golden Age Cherry Blossom Bridge",
+      "model": "Nano Banana 3",
+      "prompt": "A masterful oil on canvas in the Dutch Golden Age style. An ancient cherry tree in full blossom stands beside a weathered stone bridge on a quiet country road at golden hour. Cascading masses of soft pastel pink sakura flowers glow against deep shadowed foliage and dark earth. Dramatic Rembrandt-style chiaroscuro creates powerful contrast between illuminated blossoms and velvety darkness, with warm amber side-light striking the trunk, petals, and winding path. Heavy glazing and textured impasto emphasize bark, scattered petals, and subtle atmospheric haze, masterpiece, ultra-high detail.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130394847978664189",
+      "image": "examples/illustration-3d/x-02086.webp"
+    },
+    {
+      "id": "x-02087",
+      "category": "Illustration & 3D",
+      "title": "Cowboy Silhouette at Sunset",
+      "model": "Grok Imagine",
+      "prompt": "Grizzled cowboy riding silhouetted against fiery sunset prairie, dust trailing from thundering hooves. Classic American Western genre, dusty brown, sunset orange, sky blue, leather tan, vast rugged horizon. Dramatic golden-hour long shadow, heroic low-angle galloping steady follow trail.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130484577068364164",
+      "image": "examples/illustration-3d/x-02087.webp"
+    },
+    {
+      "id": "x-02088",
+      "category": "Product & Brand",
+      "title": "Gothic Perfume Still Life",
+      "model": "Midjourney",
+      "prompt": "one small faceted smoke-grey perfume bottle with a black rubber atomiser bulb, a silver collar and a loose oval glass stopper, one folded burgundy silk square, a narrow marble vanity below a frosted window in a Victorian dressing room, an object-only scene without people, Wide overhead view of the complete marble vanity, the perfume bottle sits upright on the folded silk with the atomiser bulb to its right and the loose stopper to its left, one clean silver window reflection establishes a quiet orderly arrangement, adult gothic still-life illustration, precise scratched ink with translucent smoky washes, muted silver, black plum and pale cream, cold early light, controlled hard shadows and dry visual wit, single complete illustration, no lettering, no logos, no watermark --v 8.2 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/tisch_eins/status/2130379389107900610",
+      "image": "examples/product-brand/x-02088.webp"
+    },
+    {
+      "id": "x-02089",
+      "category": "Illustration & 3D",
+      "title": "Fluffy Cat with a Tiny Bird",
+      "model": "Midjourney",
+      "prompt": "A cute, fluffy cat sitting calmly with a tiny bird perched on its head, both gazing curiously at the viewer. Delicate feather and fur details, charming expressions, soft natural light, a cozy garden backdrop with gentle greenery and a dreamy, whimsical mood; centered composition, shallow depth of field, polished storybook illustration. --ar 4:5 --sref 854964866 3329997463 3415072696 3723811522 290316318 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130422183071785453",
+      "image": "examples/illustration-3d/x-02089.webp"
+    },
+    {
+      "id": "x-02090",
+      "category": "Illustration & 3D",
+      "title": "Cybernetic Sentinel over Neon City",
+      "model": "Grok Imagine",
+      "prompt": "Worm's-eye 1:1 shot rising along a standing cybernetic sentinel's leg, massive worn metal shin with rivets, scratches, and wabi-sabi decay, towering over sprawling neon megacity at dusk. Sleekness replaced by brutal functional plating, cyan and magenta city glow at feet, deep black sky, white crackling energy at knee joints. Volumetric light through toxic fog, reflective battered surfaces, futuristic CGI cinematic scale drama.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130493133381042267",
+      "image": "examples/illustration-3d/x-02090.webp"
+    },
+    {
+      "id": "x-02091",
+      "category": "Illustration & 3D",
+      "title": "Pointillist Seaside Promenade",
+      "model": "Grok Imagine",
+      "prompt": "Seaside promenade at sunset rendered in meticulous tiny dots of optical-mixed color vibrating with light. Late 19th-century Neo-Impressionist/Pointillist, optical blues, yellows, reds, greens in point clusters. Radiant sunlight humming vibration, medium-distance balanced subtle shift blend.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130470232687063183",
+      "image": "examples/illustration-3d/x-02091.webp"
+    },
+    {
+      "id": "x-02092",
+      "category": "Poster Design",
+      "title": "Pop Art Lips with WOW Bubble",
+      "model": "Grok Imagine",
+      "prompt": "Larger-than-life celebrity lips in hot pink with bold halftone dots and comic-strip speech bubble \"Wow!\". Mid-20th-century Pop Art repetition, bold primary, halftone black, bright yellow, flat pink, thick outline. Glaring glossy commercial uniform.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130466709509120219",
+      "image": "examples/poster-design/x-02092.webp"
+    },
+    {
+      "id": "x-02093",
+      "category": "Poster Design",
+      "title": "Carved Wood Oasis Material-Art Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "Create a square 1:1 premium material-art poster of [SCENE], rebuilt as a handcrafted sculpture from [MATERIAL]. Preserve recognizable silhouettes while translating terrain, vegetation and architecture into coherent carved layers. This version: an imaginary oasis, walnut and maple palms, birch contour dunes and a turquoise reflective lake inset. Low oblique camera, not aerial; visible grain, warm grazing light, cream background, strong depth. No people or real location claims. Small signature Ksa8Turky. No headline.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/ksa8Turky/status/2130418894607110624",
+      "image": "examples/poster-design/x-02093.webp"
+    },
+    {
+      "id": "x-02094",
+      "category": "Photography",
+      "title": "Christmas Tree Farm Golden Hour",
+      "model": "Nano Banana",
+      "prompt": "A warm golden-hour portrait of a young woman on a cozy blanket in a snow-dusted Christmas tree farm, string lights glowing, gold baubles in hand — 85mm f/2, cinematic, peaceful holiday mood.",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/King4Prompts/status/2130189187915915405",
+      "image": "examples/photography/x-02094.webp"
+    },
+    {
+      "id": "x-02095",
+      "category": "Illustration & 3D",
+      "title": "Werewolf on Santa's Lap",
+      "model": "GPT Image 2.6",
+      "prompt": "A hilarious whimsical Christmas fantasy scene featuring an enormous shaggy werewolf sitting awkwardly on Santa Claus's lap in an ornate red velvet and gold throne. The werewolf has expressive amber eyes, pointed ears, beautifully detailed brown and gray fur, a huge delighted grin with visible fangs, and a festive red velvet Santa hat. He looks ridiculously excited, like an oversized puppy meeting Santa for the first time. Santa, dressed in luxurious red velvet robes with intricate gold embroidery and white fur trim, wears a hilariously uncomfortable, wide-eyed expression as he struggles beneath the werewolf's enormous weight. The werewolf's bushy tail curls around the base of the throne. An enchanting outdoor Christmas courtyard at night, snow-covered Gothic architecture, beautifully decorated evergreen trees, glowing lanterns, red velvet ribbons, antique gold ornaments, wrapped presents, and a brilliant full moon overhead. Delicate falling snow, floating golden magical particles, warm twinkling Christmas lights, rich emerald green, crimson and antique gold color palette. Cinematic fantasy realism, extraordinarily detailed tactile textures, expressive character faces, luxurious storybook atmosphere, dramatic warm and cool lighting, humorous visual storytelling, magical Christmas enchantment.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130452365082075515",
+      "image": "examples/illustration-3d/x-02095.webp"
+    },
+    {
+      "id": "x-02096",
+      "category": "Illustration & 3D",
+      "title": "Great Dane in a Christmas Sleigh",
+      "model": "GPT Image 2.6",
+      "prompt": "A high-quality, detailed illustration of a cute Great Dane sitting inside a decorative Christmas sleigh. The Great Dane has a black and white coat pattern, large expressive eyes, and is wearing a red Santa hat with a white pom-pom and a red knitted scarf featuring Fair Isle patterns. The sleigh is vibrant red with gold-toned runners and is adorned with festive decorations, including a large red ribbon bow, sprigs of pine needles, holly berries, small pinecones, and golden jingle bells. A plaid blanket is tucked inside the sleigh behind the Great Dane. The background is a snowy winter wonderland, with a festive composition.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2129938987716653348",
+      "image": "examples/illustration-3d/x-02096.webp"
+    },
+    {
+      "id": "x-02097",
+      "category": "Illustration & 3D",
+      "title": "Chameleon on a Skull Pop Surrealism",
+      "model": "GPT Image 2.6",
+      "prompt": "Pop surrealism in a bright, kitschy palette of vivid candy colors, composed like a whimsical tropical still life: a chameleon perches atop a weathered skull, its scales richly patterned and expressive. Thick ferns and lush tropical foliage frame and surround the scene; a tiny ladybug sits inside the skull’s empty eye socket, while a delicate butterfly rests on the chameleon’s head. Bold clean shapes, playful scale contrasts, intricate organic textures, crisp details, and dramatic yet soft studio lighting create a quirky, dreamlike mood.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130482568315162671",
+      "image": "examples/illustration-3d/x-02097.webp"
+    },
+    {
+      "id": "x-02098",
+      "category": "Product & Brand",
+      "title": "Four Rustic Chalkboard Frames on Twine",
+      "model": "Recraft V4.1 Pro",
+      "prompt": "A horizontal composition featuring four empty, rectangular chalkboard frames hanging in a row against a plain white background. Each frame has a distinct rustic or weathered wooden finish, ranging from light natural wood to distressed white and dark brown tones. The frames are suspended by thin twine ropes attached to a thick, horizontal jute rope that spans the width of the image. The jute rope is secured to the wall with small wooden clothespins at regular intervals, creating a clean, minimalist, and decorative display. The lighting is bright and even, casting soft shadows behind the frames.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130346673876476208",
+      "image": "examples/product-brand/x-02098.webp"
+    },
+    {
+      "id": "x-02099",
+      "category": "Illustration & 3D",
+      "title": "Tiny Bird on an Elephant Trunk",
+      "model": "Midjourney",
+      "prompt": "A tiny bird rests gently atop the softly curled trunk of a gentle elephant, their quiet interaction centered in the composition. Intricate feather and skin textures, expressive natural details, a softly glowing, lush fantasy landscape in the background, warm diffused light, subtle magical atmosphere, whimsical yet realistic fantasy illustration. --ar 4:5 --sref 3967414011 466132214 1831003380 2595608455 --hd --niji 8",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130316478947717500",
+      "image": "examples/illustration-3d/x-02099.webp"
+    },
+    {
+      "id": "x-02100",
+      "category": "Illustration & 3D",
+      "title": "Jeweled Barn Owl in Moonlight",
+      "model": "GPT Image 2.6",
+      "prompt": "A highly detailed, ornate close-up portrait of a barn owl, centered in the frame. The owl is adorned with intricate, filigree-style golden jewelry and embedded ruby gemstones around its face and chest. The background is a lush, magical forest setting filled with glowing twisting magical blooms, delicate butterflies, and swirling, vine-like patterns. The lighting is moonlit and ethereal, with a soft golden glow emanating from the flowers and a distant, luminous moon in the upper right corner. The overall aesthetic is opulent, fantasy-inspired, and rich in textures, featuring a color palette of deep emeralds, ruby reds, and midnight blues.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130301388588757002",
+      "image": "examples/illustration-3d/x-02100.webp"
+    },
+    {
+      "id": "x-02101",
+      "category": "Illustration & 3D",
+      "title": "Crystal Dove with Holly",
+      "model": "GPT Image 2.6",
+      "prompt": "A highly detailed, ethereal white dove perched on a dark, textured branch, rendered in a style reminiscent of intricate jewelry or crystalline art. The dove's feathers are composed of shimmering, translucent, iridescent scales and crystalline shards that catch the light in rich red, green, and gold reflections. It holds delicate, glowing crystal holly leaves and tiny red berries in its beak. The background is a dark, swirling, abstract vortex of deep shadows and golden, light-reflecting particles that mimic the flow of smoke or liquid, accented with subtle Christmas lights and ornament-like glimmers for a high-contrast, magical holiday atmosphere. The lighting is dramatic and warm, emphasizing the sparkling, gem-like textures of the bird and foliage in a festive red, green, and gold palette.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/heathergreen/status/2130286284753244442",
+      "image": "examples/illustration-3d/x-02101.webp"
+    },
+    {
+      "id": "x-02102",
+      "category": "Illustration & 3D",
+      "title": "Neoclassical Hero before Temple Columns",
+      "model": "Grok Imagine",
+      "prompt": "Heroic figure in classical drapery standing resolute before grand temple columns, eternal virtue embodied. 18th-19th century Neoclassical ideal, marble white, soft gray, warm ochre, classical blue, crisp proportion. Crystalline even timeless marble.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/RockGrokAI/status/2130468722691236309",
+      "image": "examples/illustration-3d/x-02102.webp"
+    },
+    {
+      "id": "x-02103",
+      "category": "Illustration & 3D",
+      "title": "Giant Koi in a Nebula",
+      "model": "GPT Image 2.6",
+      "prompt": "A surrealist digital illustration style, adopting a low-angle upward perspective. The picture depicts a giant colorful koi swimming in a dreamy nebula, surrounded by colorful nebulae and bubbles. In the center of the picture stands a small figure, with their back to the audience, calmly looking up at this huge koi in the air, and the koi is looking down at the small figure. The overall picture presents a strong size contrast, and the atmosphere is ethereal and dreamy. Aspect ratio 9:16",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2130202216489488447",
+      "image": "examples/illustration-3d/x-02103.webp"
+    },
+    {
+      "id": "x-02104",
+      "category": "Photography",
+      "title": "Bride in a Snowy Christmas Square",
+      "model": "Nano Banana",
+      "prompt": "A bride in an elegant white gown stands gracefully in a snowy town square, a giant Christmas tree glowing behind her with warm fairy lights, red and gold ornaments, and gentle snowfall.",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-09",
+      "tweet_url": "https://x.com/King4Prompts/status/2130309846616687041",
+      "image": "examples/photography/x-02104.webp"
     }
   ]
 }
