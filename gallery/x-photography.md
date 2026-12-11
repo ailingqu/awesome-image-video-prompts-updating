@@ -1,6 +1,6 @@
-# Photography — 719 community examples
+# Photography — 731 community examples
 
-[← Back to Community Examples](../EXAMPLES.md) · Page 1 / 6: **1** · [2](./x-photography-2.md) · [3](./x-photography-3.md) · [4](./x-photography-4.md) · [5](./x-photography-5.md) · [6](./x-photography-6.md)
+[← Back to Community Examples](../EXAMPLES.md) · Page 1 / 7: **1** · [2](./x-photography-2.md) · [3](./x-photography-3.md) · [4](./x-photography-4.md) · [5](./x-photography-5.md) · [6](./x-photography-6.md) · [7](./x-photography-7.md)
 
 Community results kept as posted. Each card credits its creator and links to the original post.
 
