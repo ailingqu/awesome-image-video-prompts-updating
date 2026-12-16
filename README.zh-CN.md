@@ -2,18 +2,18 @@
 
 [English](README.md)
 
-[![Website](https://img.shields.io/badge/website-vinano.ai-e11d8f)](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=badge) ![Image prompts](https://img.shields.io/badge/image_prompts-2265-brightgreen) ![Video prompts](https://img.shields.io/badge/video_prompts-59-8a63d2) ![Community examples](https://img.shields.io/badge/community_examples-2171-1d9bf0) ![Updated](https://img.shields.io/badge/updated-2026--12--12-2ea44f) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
+[![Website](https://img.shields.io/badge/website-vinano.ai-e11d8f)](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=badge) ![Image prompts](https://img.shields.io/badge/image_prompts-2265-brightgreen) ![Video prompts](https://img.shields.io/badge/video_prompts-59-8a63d2) ![Community examples](https://img.shields.io/badge/community_examples-2190-1d9bf0) ![Updated](https://img.shields.io/badge/updated-2026--12--16-2ea44f) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 
 <a href="https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=hero-zh"><img src="assets/mosaic.webp" alt="Previews from the collection: photography, illustration, product, food, posters and UI" width="100%"></a>
 
-持续更新的 AI 图片与视频提示词合集：**2265 条图片提示词、59 条视频提示词**，由 **[vinano.ai](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=intro-zh)** 整理，每条都附有用卡片上所标模型生成的预览；另收录 **2171 个社区案例**，来自 X 和其它网站，每条都标注来源并署名作者。
+持续更新的 AI 图片与视频提示词合集：**2265 条图片提示词、59 条视频提示词**，由 **[vinano.ai](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=intro-zh)** 整理，每条都附有用卡片上所标模型生成的预览；另收录 **2190 个社区案例**，来自 X 和其它网站，每条都标注来源并署名作者。
 
 **[▶ 在 vinano.ai 上直接试用这些提示词](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=cta-zh)**：浏览器里就能用 AI 生成图片和视频：图片有 Nano Banana、GPT Image、Seedream，视频有 Veo、可灵、Seedance，一站可用。
 
 - 2324 条提示词，每条在 [`prompts/`](prompts/) 下有独立页面，另有机器可读的 [`prompts/prompts.json`](prompts/prompts.json)
 - 下方每个分类精选 18 个，每个分类都有完整的[卡片墙](#目录)
-- 2171 个社区案例见 [社区案例](EXAMPLES.zh-CN.md)，每条都链接到作者原帖
-- 🔄 每日更新：每天新增 10 条提示词和对应预览（8 张图片 + 2 个视频），并补充标注来源的社区精选。最近更新：**2026-12-12**
+- 2190 个社区案例见 [社区案例](EXAMPLES.zh-CN.md)，每条都链接到作者原帖
+- 🔄 每日更新：每天新增 10 条提示词和对应预览（8 张图片 + 2 个视频），并补充标注来源的社区精选。最近更新：**2026-12-16**
 
 ## 目录
 
@@ -25,7 +25,7 @@
 - [海报设计 · Poster Design](#海报设计-poster-design) (278)
 - [UI 与平面 · UI & Graphic](#ui-与平面-ui-graphic) (213)
 - [视频 · Video](#视频-video) (59)
-- [社区案例](#社区案例) (2171)
+- [社区案例](#社区案例) (2190)
 - [怎么使用提示词](#怎么使用提示词)
 - [版权与许可](#版权与许可)
 
@@ -132,11 +132,11 @@
 
 ## 社区案例
 
-社区用户在 X 和其它网站分享的真实作品，按原样保留并署名作者。**[查看全部 2171 个 →](EXAMPLES.zh-CN.md)**
+社区用户在 X 和其它网站分享的真实作品，按原样保留并署名作者。**[查看全部 2190 个 →](EXAMPLES.zh-CN.md)**
 
 <table>
-<tr><td width="33%" valign="top"><a href="prompts/x/x-02169.md"><img src="examples/photography/x-02169.webp" alt="Photography example by @92digitalartArt" width="100%"></a><br><a href="https://x.com/92digitalartArt/status/2131039962116112598"><b>@92digitalartArt</b></a> · <a href="prompts/x/x-02169.md">Prompt</a><br><sub>Midjourney V9 · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02173.md"><img src="examples/photography/x-02173.webp" alt="Photography example by @King4Prompts" width="100%"></a><br><a href="https://x.com/King4Prompts/status/2130914082538885420"><b>@King4Prompts</b></a> · <a href="prompts/x/x-02173.md">Prompt</a><br><sub>Unknown · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02171.md"><img src="examples/illustration-3d/x-02171.webp" alt="Illustration &amp; 3D example by @azed_ai" width="100%"></a><br><a href="https://x.com/azed_ai/status/2130981390586155505"><b>@azed_ai</b></a> · <a href="prompts/x/x-02171.md">Prompt</a><br><sub>Midjourney V9 · via X</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="prompts/x/x-02188.md"><img src="examples/illustration-3d/x-02188.webp" alt="Illustration &amp; 3D example by @tisch_eins" width="100%"></a><br><a href="https://x.com/tisch_eins/status/2131131859098636720"><b>@tisch_eins</b></a> · <a href="prompts/x/x-02188.md">Prompt</a><br><sub>Midjourney · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02159.md"><img src="examples/product-brand/x-02159.webp" alt="Product &amp; Brand example by @AllaAisling" width="100%"></a><br><a href="https://x.com/AllaAisling/status/2131142411518726632"><b>@AllaAisling</b></a> · <a href="prompts/x/x-02159.md">Prompt</a><br><sub>Unknown · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02165.md"><img src="examples/product-brand/x-02165.webp" alt="Product &amp; Brand example by @DeepBlueX0" width="100%"></a><br><a href="https://x.com/DeepBlueX0/status/2131041622645522806"><b>@DeepBlueX0</b></a> · <a href="prompts/x/x-02165.md">Prompt</a><br><sub>GPT Image 2.6 · via X</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="prompts/x/x-02191.md"><img src="examples/photography/x-02191.webp" alt="Photography example by @pictsbyai" width="100%"></a><br><a href="https://x.com/pictsbyai/status/2132752018494107894"><b>@pictsbyai</b></a> · <a href="prompts/x/x-02191.md">Prompt</a><br><sub>Nano Banana 3 · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02195.md"><img src="examples/photography/x-02195.webp" alt="Photography example by @DavidLi36143625" width="100%"></a><br><a href="https://x.com/DavidLi36143625/status/2131722718831894852"><b>@DavidLi36143625</b></a> · <a href="prompts/x/x-02195.md">Prompt</a><br><sub>Nano Banana 3 · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02194.md"><img src="examples/illustration-3d/x-02194.webp" alt="Illustration &amp; 3D example by @DavidLi36143625" width="100%"></a><br><a href="https://x.com/DavidLi36143625/status/2132289092331422000"><b>@DavidLi36143625</b></a> · <a href="prompts/x/x-02194.md">Prompt</a><br><sub>Grok Imagine · via X</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="prompts/x/x-02196.md"><img src="examples/illustration-3d/x-02196.webp" alt="Illustration &amp; 3D example by @DavidLi36143625" width="100%"></a><br><a href="https://x.com/DavidLi36143625/status/2131315257524244614"><b>@DavidLi36143625</b></a> · <a href="prompts/x/x-02196.md">Prompt</a><br><sub>Nano Banana 3 · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02159.md"><img src="examples/product-brand/x-02159.webp" alt="Product &amp; Brand example by @AllaAisling" width="100%"></a><br><a href="https://x.com/AllaAisling/status/2131142411518726632"><b>@AllaAisling</b></a> · <a href="prompts/x/x-02159.md">Prompt</a><br><sub>Unknown · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02165.md"><img src="examples/product-brand/x-02165.webp" alt="Product &amp; Brand example by @DeepBlueX0" width="100%"></a><br><a href="https://x.com/DeepBlueX0/status/2131041622645522806"><b>@DeepBlueX0</b></a> · <a href="prompts/x/x-02165.md">Prompt</a><br><sub>GPT Image 2.6 · via X</sub></td></tr>
 <tr><td width="33%" valign="top"><a href="prompts/x/x-02018.md"><img src="examples/food-drink/x-02018.webp" alt="Food &amp; Drink example by @azed_ai" width="100%"></a><br><a href="https://x.com/azed_ai/status/2129532314514501885"><b>@azed_ai</b></a> · <a href="prompts/x/x-02018.md">Prompt</a><br><sub>AI image model · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02070.md"><img src="examples/food-drink/x-02070.webp" alt="Food &amp; Drink example by @DeepBlueX0" width="100%"></a><br><a href="https://x.com/DeepBlueX0/status/2130295686243713476"><b>@DeepBlueX0</b></a> · <a href="prompts/x/x-02070.md">Prompt</a><br><sub>GPT Image 2.6 · via X</sub></td><td width="33%" valign="top"><a href="prompts/x/x-02155.md"><img src="examples/poster-design/x-02155.webp" alt="Poster Design example by @Gdgtify" width="100%"></a><br><a href="https://x.com/Gdgtify/status/2130944358086234276"><b>@Gdgtify</b></a> · <a href="prompts/x/x-02155.md">Prompt</a><br><sub>GPT Image 2.6 · via X</sub></td></tr>
 </table>
 

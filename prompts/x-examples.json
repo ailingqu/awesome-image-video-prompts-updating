@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2171,
+    "count": 2190,
     "by_category": {
-      "Photography": 731,
-      "Illustration & 3D": 565,
+      "Photography": 733,
+      "Illustration & 3D": 571,
       "Product & Brand": 238,
       "Food & Drink": 160,
       "Poster Design": 197,
       "UI & Graphic": 59,
-      "Video": 221
+      "Video": 232
     },
-    "updated": "2026-12-12"
+    "updated": "2026-12-16"
   },
   "examples": [
     {
@@ -31874,6 +31874,310 @@
       "added": "2026-12-11",
       "tweet_url": "https://x.com/tisch_eins/status/2131131859098636720",
       "image": "examples/illustration-3d/x-02188.webp"
+    },
+    {
+      "id": "x-02189",
+      "category": "Illustration & 3D",
+      "title": "Gothic Portrait with Glowing Fungal Tapestry",
+      "model": "GPT Image 2.6",
+      "prompt": "A surreal, gothic-style digital painting featuring a stylized young woman with an elongated neck, pale skin, and oversized, expressive eyes with long, dark lashes. She has voluminous, flowing black hair and wears a ruffled, textured brocade attire. The background is a dark, intricate tapestry of tangling floral arabesques, accented with bioluminescent-looking, glowing fungal networks and pulsating spore clusters that resemble otherworldly marine life. The overall aesthetic is whimsical yet eerie, characterized by a dark, rich jewel-toned palette of emerald green, deep sapphire, and rich ruby.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/heathergreen/status/2132475712645017694",
+      "image": "examples/illustration-3d/x-02189.webp"
+    },
+    {
+      "id": "x-02190",
+      "category": "Illustration & 3D",
+      "title": "Medusa's Gothic Christmas Portrait",
+      "model": "GPT Image 2.6",
+      "prompt": "A spectacular whimsical Gothic Christmas fantasy portrait of Medusa, a breathtakingly beautiful, sophisticated stylized semi-realistic fantasy character with expressive emerald green eyes, elegantly sculpted facial features, pronounced cheekbones, slightly exaggerated arched eyebrows, smooth artistically rendered skin and a knowing, mischievous smile. Her appearance has the dimensional richness of a high-end animated fantasy film rather than a photorealistic human actress. Her magnificent hair consists of numerous beautifully detailed emerald green and golden serpents, each with its own adorable expressive personality, wearing tiny red velvet Santa hats trimmed with white fur. Delicate glowing golden fairy lights weave throughout the gracefully curling serpents. Medusa wears an extravagant deep emerald green velvet Christmas gown with luxurious ivory fur trim, intricate golden snowflake embroidery, ornate gold jewelry and sparkling ruby gemstones. She poses elegantly with her chin resting lightly against her hand, looking directly at the viewer with playful confidence. Behind her is a magnificent snow-covered ancient Greek courtyard decorated for Christmas with evergreen garlands, oversized crimson velvet bows, golden ornaments and glowing antique lanterns. Several petrified marble statues wear festive red scarves and Santa hats, including one particularly amusing statue with its hand covering its face in eternal exasperation. A luminous full moon illuminates the snowy courtyard, floating snow particles, sparkling magical dust, atmospheric depth, rich emerald and crimson jewel tones, dramatic cinematic lighting, exquisite velvet and serpent scale textures, enchanting Christmas magic, sophisticated Gothic humor, stylized cinematic 3D fantasy illustration, painterly realism, beautifully sculpted character features, premium fantasy concept art. Not live-action photography, not a cartoon, not claymation, not stop-motion, no plastic toy appearance.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/heathergreen/status/2132203907514286503",
+      "image": "examples/illustration-3d/x-02190.webp"
+    },
+    {
+      "id": "x-02191",
+      "category": "Photography",
+      "title": "Boutique Mirror Selfie in a Wool Coat",
+      "model": "Nano Banana 3",
+      "prompt": "A candid mirror-selfie portrait captures a young man positioned in the right third of the frame, reclining at a 45-degree turn with his shoulders rotated and his legs extended left across a pristine cream upholstered armchair with natural fabric creases. He wears a deep navy-black double-breasted wool coat with metallic silver buttons over a black turtleneck and dark charcoal trousers, while his medium-length dark brown wavy hair reaches his nape and covers his ears in a tousled, layered cut with natural flyaways, an off-center swept part, a natural matte finish, and moderate volume. With a relaxed, confident expression, his closed lips remain neutral and his eyebrows relaxed as his gaze drops downward toward his phone, his relaxed right hand raised at chest level in the reflection with fingers wrapped naturally around a matte black smartphone. Positioned inside an upscale menswear boutique with a thin vertical mirror frame edge on the far left, the medium-depth interior features veined warm beige and cream marble tile flooring and pristine walls combining smooth matte painted off-white drywall, finished dark espresso brown wood paneling, and a lower marble-veined panel. Behind him on the left stands a dominant dark wood-framed glass display cabinet with an open door, warm backlit panels, and glass shelves holding folded garments alongside clear acrylic hangers on a rod, while a wall-mounted rack on the upper center-right holds neatly draped scarves in black, burgundy, brown, olive, gray, and beige. Soft, moderately directional warm artificial light from recessed overhead fixtures and the backlit cabinetry sculpts the calm, sophisticated scene with medium contrast, casting short gray shadows with soft gradual edges under his jawline, within the coat folds, and along cabinet recesses, balanced by warm ambient bounce fill and specular highlights on the silver buttons, clear hangers, forehead, and backlit shelf panel across a desaturated complementary palette of deep navy black, dark espresso brown, warm cream beige, and warm amber glow. Shot straight on as realistic digital smartphone photography with a 26mm equivalent lens at f/1.8, ISO 400, and 1/60s, the image maintains a deep depth of field, smooth slightly soft sharpness, low digital noise, and a natural warm color grade with subtle contrast and slightly lifted shadows, framed in a 3:4 aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/pictsbyai/status/2132752018494107894",
+      "image": "examples/photography/x-02191.webp"
+    },
+    {
+      "id": "x-02192",
+      "category": "Illustration & 3D",
+      "title": "Candy Cane Lighthouse in a Whipped-Cream Sea",
+      "model": "Grok Imagine",
+      "prompt": "Surrealist artwork with impossible proportions and realistic details, 1:1 square aspect ratio. A monumental red-and-white striped peppermint candy cane rising like a lighthouse from an undulating sea of whipped-cream snowdrifts. Its curved hook emits a soft, warm golden beacon across distant frosted cookie shores dotted with miniature evergreen trees. Pastel peach sky at dusk, realistic sugar crystals and snow textures, dreamlike surrealism.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132658327335338465",
+      "image": "examples/illustration-3d/x-02192.webp"
+    },
+    {
+      "id": "x-02193",
+      "category": "Illustration & 3D",
+      "title": "Polar Bear Asleep on a Giant Christmas Bauble",
+      "model": "Grok Imagine",
+      "prompt": "Surrealist artwork with impossible proportions and realistic details, 1:1 square aspect ratio. A peaceful white polar bear curled asleep atop an enormous, intricately detailed vintage Christmas ornament bauble resting on a floating ice floe in a vast arctic landscape. The bauble is glossy deep crimson with ornate gold filigree bands and delicate snowflake etchings, nestled into the snow on the ice. The bear lies directly on the bauble's rounded upper surface with nothing attached to or resting on its body — no bell, no harness, no ornament hardware touching the bear. The bauble's gold cap and hanging loop sit on its underside, hidden in the snow, and tiny glowing brass lanterns hang only from the bauble's lower gold trim, casting warm amber reflections across the bear's clean, realistic fur and the surrounding ice. Soft peach and rose-gold polar twilight sky above distant snowy mountains, dreamlike holiday atmosphere, crisp textures, balanced square composition.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132349439943840132",
+      "image": "examples/illustration-3d/x-02193.webp"
+    },
+    {
+      "id": "x-02194",
+      "category": "Illustration & 3D",
+      "title": "Lighthouse Inside a Giant Glass Bauble",
+      "model": "Grok Imagine",
+      "prompt": "Surrealist artwork with impossible proportions and realistic details, 1:1 square aspect ratio. A colossal transparent glass Christmas bauble resting peacefully in a calm lavender-tinted sea, filled halfway with swirling snow and miniature wooden sailboats gliding around a tiny glowing lighthouse inside the ornament. The lighthouse is decorated for Christmas, its tower wrapped in a spiraling red-and-white candy-cane stripe with a wreath on the lantern room, garlands of evergreen and tiny warm lights draped along its gallery, and a glowing star atop its roof beaming soft golden light. Peach-colored clouds drift across a soft twilight sky, bathed in warm golden light. Dreamlike Christmas serenity, fine painterly textures, hyper-detailed glass reflections.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132289092331422000",
+      "image": "examples/illustration-3d/x-02194.webp"
+    },
+    {
+      "id": "x-02195",
+      "category": "Photography",
+      "title": "Art Nouveau Emerald Conservatory Facade",
+      "model": "Nano Banana 3",
+      "prompt": "A symmetrical 1:1 fine-art architectural photograph of a monumental Art Nouveau conservatory facade at dusk. The structure is sculpted from dark espresso basalt and carved espresso-stained mahogany, framed by sinuous, whiplash-curved burnished brass filigree and botanical ironwork. At the center, a soaring parabolic archway houses intricate emerald stained-glass windows, backlit from within by warm brass lantern light that casts jewel-toned emerald reflections across wet espresso cobblestone steps. Glazed emerald ceramic friezes and delicate brass floral medallions adorn the upper cornices, veiled in thin, lingering evening mist. Captured with a medium-format tilt-shift lens for razor-sharp vertical symmetry, dramatic chiaroscuro contrast, and strict chromatic lock to emerald, espresso, and brass.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2131722718831894852",
+      "image": "examples/photography/x-02195.webp"
+    },
+    {
+      "id": "x-02196",
+      "category": "Illustration & 3D",
+      "title": "Corner Bistro 2.5D Cutaway at Night",
+      "model": "Nano Banana 3",
+      "prompt": "A crisp 2.5D architectural cutaway illustration centered in a 1:1 square frame at a 30-degree orthographic angle, slicing cleanly through a two-story brick corner bistro on a rain-slicked night boulevard. The lower-level interior glows with warm tungsten pendant lights over honeyed oak tables, a gleaming brass espresso machine, chalkboard menus, and patrons seated beside tall brass-framed windows. Above, a cozy second-floor dining loft and exposed brick walls showcase sharp structural precision. Outside, wet granite cobblestones and a painted crosswalk mirror the amber shopfront signage, glowing iron street lanterns, and warm interior spill. Rendered with clean isometric 3D craft, rich materiality, deep indigo night shadows, and balanced 1:1 spatial composition.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "image",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2131315257524244614",
+      "image": "examples/illustration-3d/x-02196.webp"
+    },
+    {
+      "id": "x-02197",
+      "category": "Video",
+      "title": "Shrine Guardian vs Cyber-Enforcer Standoff",
+      "model": "Grok Imagine",
+      "prompt": "TITLE\nSimply Outmatched\n\n--\n\nIMAGE PROMPT\n## Aspect Ratio\n1:1\n\n## Art Style\nSurreal stylized ethereal ink-and-glow fantasy illustration, expressive painterly brushwork with crisp ink linework, luminous spectral energy highlights, stark silhouette contrast, and rich atmospheric textures.\n\n## Color Theme\nDominant Abyssal Slate () shrine stone shadows layered with Coastal Turquoise () sunlit ocean bounce, punctuated by sharp Neon Jade () glowing sigils and hovering talismans, strictly avoiding warm reds or oranges.\n\n## Pose\nElectric pre-combat starting standoff across a shallow reflection basin with zero strikes thrown: Kuroe Ren crouched low on the lower-left wet stone step in a coiled feline stance with bare glowing palms raised defensively; Vesper-09 towering upright on the upper-right terrace in a poised predatory lock, heavy gauntleted hands angled downward and thruster greaves humming just above the slick slate; intense locked eye-lines across the tense empty space.\n\n## Set\nSquare-framed subterranean coastal fox shrine vault featuring stepped wet-slate terraces, weathered mossy stone fox statues on carved plinths, rigid glowing paper talismans hovering motionless in mid-air, and a jagged stone arch opening onto bright turquoise ocean swells and sunlit cliff mist.\n\n## Subject A — Kuroe Ren\nLean agile shrine guardian in a salt-dampened charcoal haori with fluttering angular tails, layered slate-grey shinobi wraps, and split-toe footwear, bare palms etched with radiant neon-jade circuit sigils, shadowed watchful eyes fixed forward.\n\n## Subject B — Vesper-09\nTowering gaunt cyber-enforcer encased in sharp matte-obsidian ceramic armor plating with a narrow horizontal neon-jade visor slit, streamlined gravity-thruster greaves, and heavy angular bare gauntlets primed for impact.\n\n## Fight Style\nCoiled acrobatic counter-strike tension facing relentless straight-line mechanical pursuit, charged stillness brimming with imminent vertical wall-kicks and talisman rebounds.\n\n## Camera\nSquare 1:1 illustrated composition from a low three-quarter diagonal vantage point skimming just above the flooded slate reflection pool, positioning Kuroe Ren in the lower-left foreground-midground and Vesper-09 towering in the upper-right midground, dramatic perspective foreshortening drawing the eye between the flanking fox statues toward the central sunlit ocean vault mouth, crisp illustrated focus on both fighters and floating talismans with painterly depth of field softening the crashing sea spray behind them.\n\n## Lighting\nHigh-contrast backlit chiaroscuro from bright coastal midday light streaming through the sea-vault arch, cool turquoise ocean water-bounce illuminating sculpted stone ceiling ribs, and razor-sharp neon-jade rim light tracing charcoal fabric folds and matte-obsidian armor edges.\n\n--\n\nVIDEO PROMPT\n00:00–00:03.5: After a split-second of taut stillness, Vesper-09 rockets forward across the basin and fires a concussive shockwave that blasts up sheets of spray (Clash 1 against Kuroe Ren's raised guard), launching Kuroe Ren into an agile backflip onto the pillars as hovering talismans spin and snap into orbit. Vaulting pillar to pillar, Kuroe fires four rapid force-pulses off rebounding talismans while Vesper-09 charges straight up through the spray, punching and parrying each remote blast mid-stride (Clashes 2, 3, 4, 5). Camera snaps from low water level into a quick upward whip-pan tracking Kuroe's flip, then surges forward behind Vesper-09's pursuit. Audio: escalating thruster roar, explosive water splashes, crisp snapping paper flutter, and four rhythmic kinetic cracks.\n\n00:03.5–00:08.5: Relentless close-quarters pursuit erupts up the stepped terraces. Kuroe chains wall-kicks and talisman-assisted spin strikes against Vesper-09's advancing guard in a blistering six-hit flurry of palm strikes, heel whips, and heavy gauntlet parries (Clashes 6, 7, 8, 9, 10, 11). Vesper-09 triggers twin thruster bursts, driving Kuroe backward across three terrace tiers through five violent rapid-fire collisions alternating forearm blocks and point-blank talisman bursts that blow mist outward (Clashes 12, 13, 14, 15, 16). Camera executes a tight, fast-paced handheld orbit around the ascending combatants with sharp micro-shakes on every impact. Audio: rapid staccato percussion of dense hand-to-armor impacts, echoing shockwave thumps, sharp screeching stone footwork, and surging surf.\n\n00:08.5–00:11.5: Kuroe rebounds off a high wall into open air before the vault arch, weaving through a vortex of orbiting talismans and firing four rapid aerial force-waves downward that Vesper-09 deflects with sweeping upward strikes while leaping to intercept her (Clashes 17, 18, 19, 20). At apex height in mid-air, Kuroe twists into an inverted whip-kick empowered by shattering seals, smashing straight onto Vesper-09's crossed guard in a double-beat collision—initial impact followed instantly by a blinding radial shockwave (Clashes 21, 22). Camera sweeps up in a fast crane arc beneath the fighters, pulsing with a brief impact-freeze hit-stop on the aerial burst before snapping back to speed. Audio: rushing wind, crystalline chimes as seals shatter, and a massive resonant mid-air bass concussion.\n\n00:11.5–00:15.0: Unyielding in mid-air, Vesper-09 absorbs the shockwave, seizes Kuroe's downward momentum, lands two crisp mid-descent stun strikes through her guard (Clashes 23, 24), and delivers a thunderous, non-lethal open-gauntlet drive (Clash 25). Kuroe rockets backward and skids cleanly across the flooded basin, rolling to a dazed, motionless, non-lethal knockdown rest on the wet stone while Vesper-09 lands firmly upright on the terrace edge and spent talismans drift softly onto the settling water. Camera whips downward with the slam and pulls back into a steady low wide shot over the rippling basin. Audio: deep sub-bass impact boom, long hissing skid across shallow water, decelerating thruster whine fading into quiet lapping waves.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132482342375854121",
+      "image": "examples/video/x-02197.webp"
+    },
+    {
+      "id": "x-02198",
+      "category": "Video",
+      "title": "Red Panda Rides the Starlane",
+      "model": "Grok Imagine",
+      "prompt": "## Title\nThe Starlane Ride\n\n## Image Prompt\nPainterly Arcane Brushstroke 3D still frame at t=00:00 inside a glass-domed skybridge overlooking glowing orbital lanes in a Quantum Transit Promenade. Pip, a vertical-standing red panda with articulated upper-limb paws, wears a tailored copper-amber coat and a flowing teal scarf. He leans casually against the luminous glass railing, his fur catching soft reflections of luminous teal, copper amber, and deep indigo. Beyond the curved glass dome, shimmering teal and indigo starlight threads curve across the night sky. Rich painterly brushstrokes, warm rim lighting, and crisp sci-fi atmospheric depth.\n\n## Video Prompt\n[00:00-00:04] Starting from the seed frame on the glass-domed skybridge, Pip steps off the railing edge onto a sleek, hovering quantum transit pod as it glides up alongside the promenade, its copper-amber hull humming with soft teal light. He plants his boots and grips the curved handrail as the pod accelerates gently into the orbital lane. [00:04-00:08] The pod swoops out from the skybridge and onto a luminous teal starlane thread, banking smoothly as indigo ribbons streak past the curved glass; Pip's scarf whips behind him, his ears flatten in the wind, and he leans into the turn with a wide-eyed, delighted grin. [00:08-00:12] As the pod levels out among drifting starlight threads, he steadies himself and speaks aloud to himself with natural, expressive lip-sync and a relaxed gesture of one paw, saying, \"Look at those threads... the whole skyline is humming tonight.\" [00:12-00:15] The pod coasts onward into the glowing promenade vista, Pip resting one paw on the rail and watching the lanes curve away, accompanied by the gentle ambient sci-fi hum swelling warmly. Smooth, cohesive 3D painterly motion with soft lighting shifts.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132418832652517484",
+      "image": "examples/video/x-02198.webp"
+    },
+    {
+      "id": "x-02199",
+      "category": "Video",
+      "title": "Amber Glass Squirrel Parkour Run",
+      "model": "Grok Imagine",
+      "prompt": "## Title\nAmber Glass Parkour Squirrel\n\n## Image Prompt\nTranslucent Glass & Resin 3D style. A vertical standing translucent amber glass squirrel with articulated upper limbs and paws crouches upright on two legs at the edge of a high translucent resin rooftop ledge overlooking a sunlit glass alley. The squirrel wears a tailored dark-blue parkour jacket and sleek sneakers, with its glowing amber tail curved behind for balance and its gaze locked forward across the rooftop gap. Warm afternoon sunlight refracts through the honey-gold resin ledge and crisp sky-blue glass buildings in the background, casting luminous amber and blue reflections.\n\n## Video Prompt\n[00:00-00:03] From the crouched pose on the sunlit translucent resin rooftop ledge, the amber glass squirrel snaps upright on two legs and sprints forward at full speed, human-style arms pumping hard, tail streaming behind for balance. [00:03-00:06] He plants both paws on a translucent resin vent box in a fast kong vault, pushing off as his legs shoot through beneath him, then transitions straight into a precision leap onto a narrow beam. [00:06-00:10] He runs the beam at speed, drops into a quick dash vault over a low glass wall, then throws a tight wall-run up a vertical resin panel, kicking off it sideways into a spinning gap jump across the sunlit glass alley. [00:10-00:12] He lands running on the opposite rooftop, flows through a fast roll to bleed momentum, and pops up into a hard stop—jacket snapping in the wind, tail flicking for balance. [00:12-00:15] He straightens, takes a visible deep breath with his chest rising, and drags the back of his paw slowly across his forehead, tail settling still behind him. Driving internal action music and sharp wind rush ambience throughout.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2132036667053936715",
+      "image": "examples/video/x-02199.webp"
+    },
+    {
+      "id": "x-02200",
+      "category": "Video",
+      "title": "Mechanical Panther Awakens in a Hangar",
+      "model": "Grok Imagine",
+      "prompt": "TITLE\nThe Panther Awakens\n\nIMAGE PROMPT\nStyle\nA digital fantasy artwork rendered in highly polished, detailed concept-art style, with crisp edges and refined finish, carrying an adventurous and wondrous mood with a sleek futuristic edge.\n\nSubject\nA mechanical black panther built from sleek, glossy black alloy plating with a subtle metallic sheen, facing directly toward the viewer in a front-facing, symmetrical pose, its powerful robotic form poised and watchful, with faintly glowing cyan optics and intricate mechanical joint detailing, exposed servo mechanisms, and glowing energy seams tracing along its shoulders and forelimbs.\n\nScene\nA vast futuristic indoor hangar bathed in cold blue-white artificial light, the panther standing on a raised circular platform at the center of the frame, composed on a dramatic diagonal with overhead gantry structures and illuminated walkways leading the eye upward toward the panther and the cavernous interior architecture, with faint holographic displays, drifting dust particles, and glowing floor conduits suspended in the ambient haze.\n\nColor Theme\nA dominant palette of cool blues and greys, accented by warm amber highlights from industrial work lights and warning beacons, punctuated by glowing cyan accents from the panther's optics and energy seams.\n\nVIDEO PROMPT\n0–5s: The mechanical panther crouches low on the circular platform, front-facing, cyan optics narrowing as energy seams flare bright along its shoulders and forelimbs.\n\n5–10s: It lunges forward off the platform, servo mechanisms driving a powerful stride, alloy plating shifting as it lands and pivots to face the viewer, energy seams pulsing with each movement.\n\n10–13s: It rises into a poised, watchful stance, front-facing and symmetrical, optics locking onto the camera as holographic reflections ripple across its plating.\n\n13–15s: The panther throws its head back and roars — jaw plates spreading wide, cyan light blazing from its throat and optics, energy seams surging to full brightness as the frame holds on the final moment.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2131838824489840879",
+      "image": "examples/video/x-02200.webp"
+    },
+    {
+      "id": "x-02201",
+      "category": "Video",
+      "title": "Vinyl Gecko Leaps a Bubble Stream",
+      "model": "Grok Imagine",
+      "prompt": "## Title\nGo, Gecko, Go!\n\n## Image Prompt\nIridescent Bubble & Inflatable Vinyl 3D style medium-wide shot of an anthropomorphic iridescent vinyl gecko standing upright on two legs at the edge of a mossy stepping-stone bank beside a glowing bubble-stream. The gecko wears a crisp khaki safari vest and sturdy explorer boots, with articulated upper limbs held ready at their sides and large expressive eyes gazing toward a trail of glowing pearlescent stepping stones. Floating translucent bubbles drift above the shimmering water inside an iridescent canyon, bathed in a unified palette of pearlescent cyan, magenta, and sunset gold with soft studio-like vinyl highlights and gentle rim lighting.\n\n## Video Prompt\n[00:00-00:03] Starting from the exact frozen frame, the iridescent vinyl gecko drops into a low, coiled crouch at the mossy stream edge, tail whipping for balance as their explorer boots dig into the bank and bubbles scatter from the sudden movement. [00:03-00:07] The gecko launches into a fast, bounding sprint across the glowing stepping stones — leaping stone to stone in quick succession, arms pumping, body twisting mid-air through bursts of pearlescent bubbles, each landing a springy, explosive rebound off the iridescent surfaces. [00:07-00:11] Mid-leap, the gecko spots the far bank, coils hard, and shouts to themselves with sharp, natural lip-sync, \"Okay, steady feet—here we GO!\" then throws themselves into a wide, diving vault over the last stretch of stream, bubbles bursting around them in a spray of cyan, magenta, and sunset gold. [00:11-00:15] They hit the far bank in a skidding three-point landing, boots spraying moss and shimmer, then spring upright into a triumphant grin and fist-pump as the internal adventure music swells and shimmering bubble-stream sound effects ring out.",
+      "author": {
+        "name": "David Liang",
+        "handle": "DavidLi36143625",
+        "profile_url": "https://x.com/DavidLi36143625"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/DavidLi36143625/status/2131623096960622632",
+      "image": "examples/video/x-02201.webp"
+    },
+    {
+      "id": "x-02202",
+      "category": "Video",
+      "title": "Girl Befriends a Lost Puppy in Snowy Paris",
+      "model": "Seedance 2.5",
+      "prompt": "Create a heartwarming 15-second cinematic 3D animated short film about a little girl who befriends a lost puppy on a snowy winter morning in Paris.\n\n**0-4s:** On a quiet cobblestone street in Paris at sunrise, soft snow falls past cream stone buildings, wrought-iron balconies, and a glowing bakery window. A small girl of about five, with rosy cheeks, a red wool coat, a cream bobble hat, and a striped scarf, walks along humming, her breath puffing in the cold air. She stops when she hears a tiny whimper.\n\n**4-8s:** Beside a wooden crate, a small shivering golden puppy with big brown eyes and snow on its ears looks up at her. She kneels, her face softening, and gently holds out her mittened hand. The puppy sniffs it, then wags its tail.\n\n**8-12s:** She unwraps her scarf and tucks it around the puppy, then lifts it into her arms. The puppy licks her cheek and she bursts into delighted giggles. A baker in a white apron smiles from the doorway and hands her a warm croissant.\n\n**12-15s:** The girl and the puppy sit together on the bakery steps in warm golden light, sharing the croissant as snow drifts softly around them. The camera slowly pulls back to reveal the glowing street and the Eiffel Tower faint in the distance.\n\n**Visual Style:** High-quality Pixar-inspired 3D animation, adorable expressive characters, detailed facial expressions, realistic fur and fabric textures, cinematic camera movements, warm golden lighting against cool winter blues, soft shadows, vibrant yet natural colors, emotional storytelling, smooth character animation.\n\n**Format:** Vertical 9:16, 15 seconds, smooth transitions, consistent character appearance throughout.",
+      "author": {
+        "name": "Abkr Sadiq | AI",
+        "handle": "abs_crea8or",
+        "profile_url": "https://x.com/abs_crea8or"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/abs_crea8or/status/2132774755157639316",
+      "image": "examples/video/x-02202.webp"
+    },
+    {
+      "id": "x-02203",
+      "category": "Video",
+      "title": "Telekinetic Sisters Bunker Escape",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic ultra-realistic sci-fi action thriller, 60 seconds long in total (best generated as two short parts and joined in order), 24fps, shot like a high-budget cyberpunk film, an underground concrete bunker with endless corridors of steel cell doors, red flashing alarm lights, cold white fluorescent tubes, yellow floor lines, a cluttered electronics workshop with benches of circuit boards, shallow depth of field, crisp detail, subtle film grain, tense handheld tracking, slow push-ins and dramatic slow-motion, a tense, fierce and powerful mood.\n\nHEROINE ONE: A woman in her mid-20s, long dark hair in a high ponytail, a fierce, steady gaze, wearing a glossy black tactical jacket with red details, black tactical trousers and boots, silver earrings, a glowing blue-banded cybernetic gauntlet on one forearm. Her eyes glow bright white when she unleashes telekinetic power. Keep her face and outfit identical in every shot.\n\nHEROINE TWO: A woman in her mid-20s, long straight dark hair, a fierce but weary look, wearing a fitted red-and-black tactical top with a black long-sleeve layer, black tactical trousers and boots, a glowing blue-banded cuff on her wrist. Keep her face and outfit identical in every shot.\n\nANTAGONIST: A man in his late 50s, short grey hair, dark round sunglasses, wearing a navy suit and black gloves with glowing blue energy cuffs. Cold, calm and relentless. Keep his face and outfit identical in every shot.\n\nPart 1: A cold, dim workshop in the bunker. A workbench strewn with circuit boards, tools and small electronic devices under red warning light. A close-up of a glowing blue-banded gauntlet being fastened onto a forearm. Cut to a long concrete corridor flooded with flashing red alarms, a guard lying motionless on the floor in the distance and Heroine Two kneeling on the ground, panting, her hand pressed to the cold concrete. Heroine One crouches beside her and pulls her into a protective embrace. Heroine Two whispers: \"I'm fine.\" They hold each other for a moment, the blue light from their gauntlets pulsing softly.\n\nPart 2: At the far end of the corridor, the antagonist walks slowly toward them with his hands at his sides, his sunglasses reflecting the red alarm lights. He raises one gloved hand, a ring of blue energy crackling around his wrist. Heroine One's eyes snap open, glowing white, and she rises in front of her sister. Heroine One says through her teeth: \"Stay behind me.\"\n\nPart 3: The fight begins. The antagonist thrusts his palm forward and a shockwave tears across the corridor. Heroine One dodges with a flip and slides across the floor, her ponytail whipping, then raises her glowing hand. The concrete walls crack, and chunks of rock lift into the air in slow motion. She hurls the debris toward him, and he deflects the first stones with a flick of his wrist.\n\nPart 4: A close-up of Heroine Two pressed against the wall, her eyes glowing white as she focuses her power. The two women attack together, rocks and concrete slabs spiraling in the air. The antagonist stumbles back, his sunglasses cracking, his face contorted as the stone storm closes in. He shouts: \"No!\" as a boulder smashes the glowing cuff from his wrist and he is thrown backward against the wall.\n\nPart 5: Silence falls. Dust and small stones hang in mid-air. Heroine One bends and picks up the antagonist's shattered power cuff, a black cylinder ringed with glowing blue lines. She fits it onto her own forearm, the light flaring brighter. Her eyes glow white, then close as she exhales and the glow fades. She turns to her sister and says: \"Let's go.\"\n\nPart 6: A long corridor of steel cell doors under flickering red lights. The two women walk side by side away from the camera, their gauntlets glowing, the dust settling behind them. The antagonist's silhouette slumps against the cracked wall in the distance. Slow pull-back as the corridor stretches into the dark, then cut to black.\n\nAUDIO: Rhythmic alarm pulses and a deep, humming electrical drone, crackling blue energy, grinding concrete and falling rock, shockwave blasts, heavy breathing, a driving industrial synth-and-percussion score, clear natural English dialogue.\n\nSTYLE: Realistic cyberpunk sci-fi action with cold grey concrete, saturated red alarm light and glowing blue energy accents, believable physics for debris and shockwaves, non-graphic (no blood, no gore), tasteful tactical outfits, consistent faces and outfits, no on-screen text, no subtitles, no logos, no watermark.",
+      "author": {
+        "name": "KrishnaG",
+        "handle": "KrishnaBio1",
+        "profile_url": "https://x.com/KrishnaBio1"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/KrishnaBio1/status/2132651277255667722",
+      "image": "examples/video/x-02203.webp"
+    },
+    {
+      "id": "x-02204",
+      "category": "Video",
+      "title": "Werewolf Transformation Caught on a Phone",
+      "model": "Dreamina Seedance",
+      "prompt": "Ultra-realistic amateur smartphone footage, 20 seconds, filmed in broad daylight in the middle of a busy modern city. The entire scene must feel like accidental viral footage captured by a terrified bystander. Strong handheld shake, unstable framing, abrupt pans, bad digital zoom, autofocus hunting, exposure breathing, compression artifacts, clipped audio, wind noise, street ambience, panicked breathing and screams. No cinematic stabilization, no polished blockbuster camera movement, only chaotic amateur realism.\n\nMain subject: one adult man in everyday urban clothing, initially normal-looking, standing or walking among pedestrians. He suddenly undergoes a violent werewolf transformation.\n\nCreature form: one huge terrifying werewolf, muscular, fast, savage, covered in dark fur, long claws, elongated jaw, monstrous posture, but still readable as the transformed version of the same man.\n\nSupporting background: fleeing civilians, shocked drivers, pedestrians filming with phones, one unseen filmer reacting in panic.\n\nBusy downtown city street in daytime, with sidewalks, storefronts, traffic lights, parked cars, moving vehicles, café terrace, glass windows, urban street furniture. Clear daylight, high visibility.\n\n0-4s: [Normal city / strange behavior]\n\nThe shaky phone footage captures a normal city street in daylight. People are walking, cars pass, city ambience feels ordinary. The filmer notices one man in the middle of the sidewalk starting to stumble and act strangely. He grabs his chest, drops to one knee, and lets out a disturbing scream.\nFilmer whispers in panic:\n“Yo… what’s wrong with him?”\n\n4-8s: [Transformation begins]\nThe man’s body starts changing in a violent, unnatural way. His spine bends, shoulders widen, fingers lengthen, jaw pushes forward, clothes stretch and tear. The filmer zooms in badly while struggling to keep him in frame. Nearby pedestrians back away in terror. The sound becomes chaotic: screaming, horns, people shouting:\n“Oh my God!”\n“He’s changing!”\n\n8-12s: [Full werewolf reveal]\nThe transformation completes. The creature rises into full werewolf form in the middle of the street, towering over nearby civilians. It roars brutally. People scatter in every direction. The camera shakes hard as the filmer stumbles backward. The werewolf slams a parked scooter aside and smashes through a café table, sending debris everywhere.\n\n12-16s: [City rampage]\nThe werewolf charges forward through the avenue in a burst of savage energy. It leaps onto a car hood, dents it heavily, then throws itself through a bus stop shelter, shattering glass and metal. A parked car alarm goes off. Civilians run across the frame. The filmer nearly drops the phone while yelling:\n“Run! Run!”\n\n16-20s: [Viral payoff]\nThe werewolf climbs onto the roof of a car, roars over the street, then jumps down and disappears into the chaos further down the avenue. Smoke, alarms, shattered objects and fleeing crowds fill the frame. The filmer hides behind a vehicle and captures one last shaky zoom on the creature in the distance wrecking part of the street before it vanishes behind traffic and dust.\nOne final breathless line:\n“This is not real…”\nHard cut.\n\nAuthentic viral smartphone realism, convincing werewolf transformation, readable creature design, realistic daylight city destruction, strong crowd panic, chaotic amateur framing, believable scale, no gore, no graphic injuries, no text, no logos, no cinematic polish, only raw amateur urban terror.",
+      "author": {
+        "name": "Pierrick Chevallier | IA",
+        "handle": "CharaspowerAI",
+        "profile_url": "https://x.com/CharaspowerAI"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/CharaspowerAI/status/2131826470469128344",
+      "image": "examples/video/x-02204.webp"
+    },
+    {
+      "id": "x-02205",
+      "category": "Video",
+      "title": "School Zombie Escape Short Film",
+      "model": "Seedance 2.5",
+      "prompt": "TITLE: LUNA – THE SCHOOL ZOMBIE ESCAPE\n\nCreate a photorealistic, ultra-cinematic 46-second live-action zombie apocalypse short film set in a modern Korean high school.\n\nVISUAL STYLE:\nHollywood-quality survival thriller, realistic human anatomy, natural facial expressions, detailed environments, physically accurate movement, cinematic action choreography, realistic clothing physics, dramatic atmospheric lighting, overcast daylight, subtle film grain, professional movie cinematography, realistic motion blur, 4K visual quality.\n\nMAIN CHARACTER – LUNA:\nA young Korean female high school student with dark brown-black hair tied in a high ponytail, wearing a navy blue school blazer with gold trim, white shirt, dark tie, grey-and-navy plaid pleated skirt, white socks and bright pink sneakers. Maintain exactly the same face, hairstyle, clothing, body proportions and footwear throughout every shot.\n\nENVIRONMENT:\nA large modern Korean high school with long corridors, classroom doors, staircases, rooftop access, exterior school walls, a wet sports ground, running track and a rescue helicopter.\n\nSHOT 1 – THE ZOMBIE OUTBREAK (0–2 SECONDS):\nStart inside a crowded Korean high school corridor. Hundreds of terrified school students in dark school uniforms run chaotically toward the camera. Luna runs out from the crowd toward the foreground. Use a wide-angle tracking shot with the camera moving backward in front of her. Other students aggressively chase her. Create an intense sense of panic and urgency.\n\nSHOT 2 – THE IMPOSSIBLE JUMP (2–5 SECONDS):\nLuna reaches an elevated exterior school walkway and jumps over the metal railing. Show a dramatic high-angle aerial view revealing an enormous mass of zombies gathered far below in the courtyard. Her body moves naturally through the air as she grabs the opposite metal railing and desperately holds on. Her pink sneakers and plaid skirt move realistically with the momentum.\n\nSHOT 3 – ESCAPING INTO THE BUILDING (5–8 SECONDS):\nCut to a side tracking shot as Luna drops down from the railing and rushes through a school entrance. She runs across an empty indoor hallway. The camera follows behind her with realistic handheld movement. She looks back in fear while searching for an escape route.\n\nSHOT 4 – THE STAIRCASE CHASE (8–12 SECONDS):\nLuna turns through a school doorway and enters a stairwell. A group of zombie students appears behind her. Use a low-angle tracking shot as she runs toward the staircase, climbs the stairs and narrowly escapes the approaching crowd. Maintain fast, believable foot movements and continuous character identity.\n\nSHOT 5 – THE OUTDOOR HORDE (12–18 SECONDS):\nLuna exits onto a large school sports courtyard. Reveal hundreds of zombie students rushing toward her across the wet concrete ground. Use a wide establishing shot, then smoothly transition into a front-facing medium tracking shot of Luna running toward the camera. Grey cloudy skies, wet reflective ground and distant green trees establish a dramatic survival atmosphere.\n\nSHOT 6 – THE FIRST ATTACK (18–22 SECONDS):\nSwitch to a dynamic side-tracking camera. Luna runs across the courtyard while zombies approach from both sides. One zombie student reaches toward her. She quickly dodges and changes direction. The camera follows her fast movement with realistic action cinematography.\n\nSHOT 7 – THE DESPERATE LEAP (22–26 SECONDS):\nLuna makes a dramatic running jump toward a large exterior school banner attached to a tall wall. Show her flying horizontally through the air above the sports field. She reaches forward with both hands and grabs the hanging fabric. Capture the action using a cinematic side angle and a brief slow-motion moment.\n\nSHOT 8 – CLIMBING THE BANNER (26–32 SECONDS):\nShow Luna desperately climbing the large vertical fabric banner attached to the school wall. Her hands grip the fabric while her pink shoes press against it for support. Use a close side angle followed by a wider shot revealing zombies gathering below. She reaches the top edge, pulls herself over and drops safely onto the other side.\n\nSHOT 9 – RUNNING TOWARD FREEDOM (32–37 SECONDS):\nLuna lands on the exterior running track and immediately sprints across the sports field. Behind her, dozens of zombies emerge from the school entrance and chase her. Use a smooth low-angle tracking shot that captures her fast running motion, flying ponytail and realistic clothing movement.\n\nSHOT 10 – THE HELICOPTER RESCUE (37–42 SECONDS):\nReveal a military-style rescue helicopter hovering low above the school sports field. Its rotor blades spin rapidly, creating powerful wind that moves Luna's hair and skirt naturally. Luna runs toward the helicopter and reaches up with both hands to grab the open side doorway or rescue step. A rescue crew member in military clothing reaches down and helps pull her aboard. Show realistic helicopter movement, rotor wash and cinematic action.\n\nSHOT 11 – THE FINAL CLOSE-UP (42–46 SECONDS):\nCut to inside the helicopter. Luna has finally escaped. Show her sitting near the open helicopter doorway, breathing heavily. The camera slowly pushes toward her face. She looks directly ahead with wide, frightened eyes and slightly parted lips. Her expression communicates shock, exhaustion and disbelief. Finish with an intimate cinematic close-up and a dramatic unresolved ending.\n\nCAMERA AND EDITING:\nUse a mixture of wide establishing shots, medium tracking shots, low-angle action shots, high-angle aerial views, dynamic handheld camera movement and emotional close-ups. Maintain clear screen direction and believable spatial continuity. Use smooth, natural cuts between action sequences. Every movement must be physically believable.\n\nAUDIO DESIGN:\nIntense cinematic zombie apocalypse soundtrack, distant screaming, hundreds of running footsteps, heavy breathing, school corridor ambience, clothing movement, metallic railing sounds, wind, helicopter rotor blades and dramatic cinematic impact sounds. Keep environmental sounds synchronized with visible actions.\n\nSTRICT CONSISTENCY RULES:\nThe main character must remain the exact same Luna throughout the entire video. Never change her face, hairstyle, school uniform, plaid skirt, pink sneakers or body proportions. Keep the school architecture and environment consistent. Zombie students must remain visually recognizable as the same school crowd. The helicopter must appear as the same rescue vehicle in the final sequence.\n\nNEGATIVE PROMPT:\nNo cartoon visuals, no anime, no video-game graphics, no plastic skin, no face morphing, no character duplication, no extra limbs, no deformed hands, no floating bodies, no unrealistic jumping, no sudden costume changes, no random location changes, no inconsistent hairstyles, no unnatural running, no flickering, no excessive camera shake, no subtitles, no captions, no logos, no watermarks.",
+      "author": {
+        "name": "Zunaira",
+        "handle": "ZunairaSaeedAi",
+        "profile_url": "https://x.com/ZunairaSaeedAi"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/ZunairaSaeedAi/status/2132306351548497968",
+      "image": "examples/video/x-02205.webp"
+    },
+    {
+      "id": "x-02206",
+      "category": "Video",
+      "title": "Quiet Girl Library Action-Comedy",
+      "model": "Seedance 2.5",
+      "prompt": "Create a cinematic, ultra-realistic 9:16 vertical Korean school action-comedy short film, approximately 24 seconds long.\n\nSCENE 1 – THE QUIET GIRL (0–4 seconds)\nA beautiful, quiet Korean high school girl with straight black hair tied neatly back, wearing a dark navy school blazer, white shirt and red tie, walks alone through a spacious school library. Rows of wooden bookshelves line both sides. At the far end, a large window is decorated with a beautiful heart-shaped arrangement of red balloons. A group of three arrogant male students in matching navy school uniforms notices her and starts smirking. Use a cinematic wide establishing shot followed by a low-angle shot of the boys blocking her path.\n\nSCENE 2 – THE PROVOCATION (4–8 seconds)\nThe three boys surround the girl, laughing and teasing her. One boy steps forward confidently and tries to intimidate her. A book slips from her hands and falls onto the polished wooden floor. Show a close-up of the fallen book, followed by an emotional close-up of the girl's calm face. She slowly raises her eyes, revealing a cold, fearless expression. The atmosphere suddenly becomes tense.\n\nSCENE 3 – UNEXPECTED ACTION (8–13 seconds)\nWithout warning, the girl performs an incredibly fast and skillful martial arts move. She dodges an incoming attack, delivers a powerful spinning kick and smoothly counters the other boys. Show dynamic cinematic action choreography with fast but clearly visible movements, realistic body physics, dramatic camera tracking and brief slow-motion moments. The boys stumble backward in complete shock. Keep the girl looking calm and controlled.\n\nSCENE 4 – THE AFTERMATH (13–19 seconds)\nReveal the library in a wide cinematic shot. All three boys are lying helplessly on the floor among scattered books and fallen pink and red heart-shaped decorations. The girl stands in the middle of the library, completely unharmed, adjusting her school blazer. Cut to a humorous close-up of one defeated boy lying on his back with a pink heart-shaped balloon gently resting on his face.\n\nSCENE 5 – THE FUNNY TWIST (19–24 seconds)\nAn elderly Korean female librarian, wearing simple elegant clothing, enters the scene carrying books. She stops, looks at the defeated boys, then looks at the girl with a completely unimpressed expression. Other students in the background stare in disbelief. The girl casually picks up her books and walks away through the library aisle as if absolutely nothing happened. End with a cinematic wide shot of her walking away.\n\nVISUAL STYLE AND QUALITY:\nPhotorealistic Korean drama cinematography, premium film production quality, realistic Korean school environment, natural facial expressions, consistent character appearance throughout every shot, detailed uniforms, cinematic lighting, smooth camera movements, realistic action physics, beautiful depth of field, sharp facial details, natural motion blur and professional color grading.\n\nIMPORTANT:\nMaintain exactly the same girl, boys, uniforms, hairstyles and library environment throughout the entire video. Make every action physically believable and visually connected. Use seamless scene transitions and expressive character acting. Balance suspense, comedy and action. No supernatural powers, no cartoon effects, no extra characters appearing unexpectedly, no distorted faces, no duplicated people, no subtitles, no captions, no logos and no watermarks.",
+      "author": {
+        "name": "Zunaira",
+        "handle": "ZunairaSaeedAi",
+        "profile_url": "https://x.com/ZunairaSaeedAi"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/ZunairaSaeedAi/status/2132095665165816160",
+      "image": "examples/video/x-02206.webp"
+    },
+    {
+      "id": "x-02207",
+      "category": "Video",
+      "title": "Fossilized Alien in an Ancient Metropolis",
+      "model": "PixVerse V7",
+      "prompt": "A colossal fossilized alien entity embedded within the ruins of an ancient extraterrestrial metropolis, enormous rib-like structures forming part of the surrounding architecture, sophisticated archaeological spacecraft investigating its remains, mysterious inscriptions, atmospheric dust, haunting environmental storytelling, breathtaking cinematic archaeological science fiction.",
+      "author": {
+        "name": "Alin",
+        "handle": "Alin_Reaper05",
+        "profile_url": "https://x.com/Alin_Reaper05"
+      },
+      "type": "video",
+      "added": "2026-12-16",
+      "tweet_url": "https://x.com/Alin_Reaper05/status/2132826598533455984",
+      "image": "examples/video/x-02207.webp"
     }
   ]
 }
