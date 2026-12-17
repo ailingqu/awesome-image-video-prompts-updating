@@ -1,6 +1,6 @@
-# Video — 232 community examples
+# Video — 245 community examples
 
-[← Back to Community Examples](../EXAMPLES.md) · Page 1 / 2: **1** · [2](./x-video-2.md)
+[← Back to Community Examples](../EXAMPLES.md) · Page 1 / 3: **1** · [2](./x-video-2.md) · [3](./x-video-3.md)
 
 Community results kept as posted. Each card credits its creator and links to the original post.
 

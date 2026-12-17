@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2190,
+    "count": 2240,
     "by_category": {
-      "Photography": 733,
-      "Illustration & 3D": 571,
-      "Product & Brand": 238,
-      "Food & Drink": 160,
-      "Poster Design": 197,
-      "UI & Graphic": 59,
-      "Video": 232
+      "Photography": 736,
+      "Illustration & 3D": 595,
+      "Product & Brand": 240,
+      "Food & Drink": 161,
+      "Poster Design": 202,
+      "UI & Graphic": 61,
+      "Video": 245
     },
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "examples": [
     {
@@ -32178,6 +32178,806 @@
       "added": "2026-12-16",
       "tweet_url": "https://x.com/Alin_Reaper05/status/2132826598533455984",
       "image": "examples/video/x-02207.webp"
+    },
+    {
+      "id": "x-02208",
+      "category": "Video",
+      "title": "REALITY.EXE Red Sphere Experimental Motion Film",
+      "model": "Kling 4.5",
+      "prompt": "REALITY.EXE — 15s experimental motion design film.\n16:9 | 160 BPM | 10 sequences | 4 beats per sequence.\n\nA single vermilion red sphere travels through ten radically\ndifferent visual realities. Each reality inherits the motion,\nposition and momentum of the previous reality.\n\nBegin immediately in motion. No introduction.\n\nGLOBAL\n[red sphere = permanent visual anchor]\n[black + ivory + vermilion + medium-specific materials]\n[extreme acceleration, precision easing, graphic contrast]\n[continuous directional momentum, impossible match cuts]\n[physical weight, tactile surfaces, deliberate composition]\n\nSYNC\nMatching array positions execute simultaneously.\nEach index lasts 1.5 seconds.\nTransform the entire visual medium on every fourth beat.\nAll instructions describe motion only.\nNever display instruction labels or array information.\n\nTIME\n[0-1.5 | 1.5-3 | 3-4.5 | 4.5-6 | 6-7.5 |\n7.5-9 | 9-10.5 | 10.5-12 | 12-13.5 | 13.5-15]\n\nRENDER_ENGINE\n[01 Swiss minimalist vector graphics\n|02 tactile stop-motion paper collage\n|03 monochrome architectural wireframe\n|04 photorealistic polished chrome\n|05 vintage Japanese ink animation\n|06 microscopic black liquid simulation\n|07 retro 16-bit pixel art\n|08 translucent optical glass sculpture\n|09 brutalist kinetic typography\n|10 minimalist vector graphics]\n\nACTION\n[01 red circle ricochets violently across a rigid grid\n|02 circle punches through 100 stacked paper layers\n|03 sphere races through an infinite geometric city\n|04 sphere crashes through rotating chrome machinery\n|05 impact becomes explosive hand-drawn ink strokes\n|06 sphere suspends motionless inside a black liquid droplet\n|07 droplet pixelates into a hyperspeed arcade tunnel\n|08 sphere refracts through rotating crystal prisms\n|09 sphere demolishes enormous three-dimensional letters\n|10 entire universe collapses into one tiny red circle]\n\nCAMERA\n[01 locked frontal -> sudden snap zoom\n|02 perpendicular macro dive\n|03 high-speed first-person pursuit\n|04 aggressive 180-degree orbital tracking\n|05 violent sideways whip pan\n|06 perfectly still extreme macro\n|07 accelerating tunnel flight\n|08 continuous 360-degree barrel roll\n|09 reverse dolly through exploding typography\n|10 instantaneous centered static composition]\n\nTRANSITION\n[01 vector edges acquire physical paper thickness\n|02 torn paper edges extend into architectural lines\n|03 wireframe surfaces solidify into reflective metal\n|04 metal impact releases black illustrated ink\n|05 ink gathers into a suspended liquid droplet\n|06 liquid surface fractures into square pixels\n|07 pixels extrude into transparent glass cubes\n|08 glass facets rearrange into enormous letterforms\n|09 letter fragments collapse through gravitational suction\n|10 original red circle restores the opening composition]\n\nDYNAMICS\n[pulse -> multiply -> accelerate -> collide ->\nexplode -> freeze -> reboot -> refract ->\nannihilate -> reset]\n\nENERGY\n[25% -> 55% -> 80% -> 100% -> 120% ->\n0% -> 75% -> 110% -> 150% -> 5%]\n\nMOTION_BEHAVIOR\n[elastic ricochet\n|cascading destruction\n|exponential acceleration\n|heavy mechanical inertia\n|violent organic expansion\n|absolute suspended stillness\n|stepped digital acceleration\n|frictionless rotational momentum\n|massive centrifugal fragmentation\n|instantaneous gravitational compression]\n\nTYPOGRAPHY\n[\"REAL\" | \"OR\" | \"JUST\" | \"A\" | \"DREAM\" |\nnone | \"WAKE\" | \"UP\" | \"NOW\" | \"REPEAT\"]\n\nTYPE_BEHAVIOR\n[oversized geometric sans serif\n|physical cutout lettering\n|wireframe letter construction\n|extruded chrome typography\n|expressive ink brush lettering\n|none\n|pixelated arcade lettering\n|refractive glass typography\n|monumental condensed black lettering\n|tiny perfectly centered lettering]\n\nMUSIC\n[01 distorted electronic heartbeat\n|02 rapidly multiplying percussion\n|03 aggressive rolling analog bass\n|04 crushing industrial techno drop\n|05 shredded breakbeat percussion\n|06 complete musical silence\n|07 escalating 8-bit synthesizer arpeggio\n|08 enormous rising orchestral electronic tension\n|09 devastating distorted bass drop\n|10 isolated sub-bass pulse]\n\nVOCALS\n[01 intimate female whisper \"Real\"\n|02 clipped vocal \"Or\"\n|03 rhythmic vocal \"Just\"\n|04 heavily distorted \"A\"\n|05 elongated reverberating \"Dream\"\n|06 single sharp human inhale\n|07 robotic vocal \"Wake\"\n|08 rising layered vocal \"Up\"\n|09 explosive collective shout \"NOW\"\n|10 intimate dry whisper \"Repeat\"]\n\nSOUND_DESIGN\n[rubber impact -> tearing paper -> turbine acceleration ->\nmetal collision -> ink splatter -> vacuum silence ->\ndigital boot sequence -> crystal resonance ->\nthunderous structural collapse -> electrical click]\n\nBEAT_LOGIC\n[beat 1 = impact\n-> beat 2 = acceleration\n-> beat 3 = transformation anticipation\n-> beat 4 = reality replacement]\n\nEXECUTION\nMaintain one continuous red sphere throughout.\nPreserve its recognizable silhouette and saturated color.\nSurface material changes according to each visual medium.\nMatch position and velocity across every transition.\n\nEvery reality must possess authentic medium-specific\ntexture, lighting, motion and physical behavior.\n\nPaper bends and tears.\nMetal reflects and collides.\nInk spreads through fibers.\nLiquid obeys surface tension.\nPixels move in discrete increments.\nGlass produces accurate optical refraction.\n\nUse sudden changes of scale, extreme perspective,\nprecise visual rhythm and controlled visual chaos.\n\nAt 7.5 seconds interrupt all motion and music.\nHold unbearable stillness for 1.5 seconds.\nAt 9 seconds restart with explosive acceleration.\nAt 12 seconds reach maximum audiovisual density.\nAt 13.5 seconds collapse everything instantly.\nFinal frame matches opening composition.\nSeamless infinite loop.\n\nNEGATIVE\nNo introductory frames, reference sheets, storyboards,\nmood boards, contact sheets, presentation slides,\nsplit screens, array labels, timestamps, subtitles,\nunrequested words, spelling errors, watermarks, logos,\ngeneric AI morphing, melting geometry, random mutations,\nunmotivated transformations, inconsistent sphere identity,\nduplicate anchor spheres, arbitrary color changes,\ncheap neon effects, generic sci-fi interfaces,\nstock motion graphics, artificial plastic textures,\nexcessive bloom, muddy contrast, floating debris without\ncause, weak impacts, sluggish animation, smooth crossfades,\ncamera drift, interpolation artifacts, temporal flickering,\ninconsistent perspective or premature ending.",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/Gdgtify/status/2133277732591264110",
+      "image": "examples/video/x-02208.webp"
+    },
+    {
+      "id": "x-02209",
+      "category": "Video",
+      "title": "Abandoned Tropical Greenhouse 3D Anime Martial Arts",
+      "model": "Kling 4.5 Preview",
+      "prompt": "Create a spectacular 3D anime-inspired action sequence inside a breathtaking abandoned greenhouse, filled with towering tropical plants, hanging vines, glass ceilings, and sunlight reflecting across a water-covered metal walkway.\n\nTwo skilled martial arts performers face each other: a muscular man wearing a dark sleeveless coat and red trousers, and an athletic dark-haired woman wearing an orange vest and green cargo pants.\n\n0–10 seconds: Establish the beautiful greenhouse with a cinematic aerial shot. The camera moves closer as both characters take their stances. Suddenly, they rush toward each other, narrowly avoiding a series of fast, coordinated martial arts movements.\n\n10–25 seconds: Their movements become increasingly spectacular. They perform rapid hand combinations, spinning kicks, evasive jumps, elegant blocks, and impressive aerial flips. Every movement feels intentional and physically believable. Water splashes across the walkway with every landing.\n\n25–35 seconds: The woman performs a breathtaking midair rotation while the man smoothly evades her movement. They exchange another sequence of incredibly fast movements, using the narrow walkway and surrounding environment to create visually exciting choreography.\n\n35–45 seconds: Both performers launch into a beautifully synchronized final sequence of acrobatic movements. Capture the action in cinematic slow motion as sunlight illuminates the water droplets around them. Finish with both landing in impressive martial arts stances, facing each other as the camera slowly pulls back.\n\nVisual Quality: Premium 3D anime aesthetics, fluid character animation, consistent character appearances, detailed environments, realistic physics, expressive faces, natural movement, cinematic lighting, and spectacular environmental effects.\n\nCamera Direction: Seamless tracking shots, dramatic low angles, rotating camera movements, dynamic close-ups, and carefully timed slow motion.\n\nMake the entire sequence feel like a high-budget animated action film.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2133277641755205638",
+      "image": "examples/video/x-02209.webp"
+    },
+    {
+      "id": "x-02210",
+      "category": "Video",
+      "title": "Miniature British Railway Station Construction Timelapse",
+      "model": "Seedance 2.0",
+      "prompt": "A hyper-realistic miniature British railway station built by hand, featuring tiny trains, brick platforms, detailed architecture, beautiful landscaping, and cinematic construction timelapse.",
+      "author": {
+        "name": "Olivia Rose",
+        "handle": "OliviaRose10un",
+        "profile_url": "https://x.com/OliviaRose10un"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/OliviaRose10un/status/2133170932114129402",
+      "image": "examples/video/x-02210.webp"
+    },
+    {
+      "id": "x-02211",
+      "category": "Video",
+      "title": "Golden Hour Urban Skateboard Grind 3D Anime",
+      "model": "Kling 4.5 Preview",
+      "prompt": "Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.\n\nSCENE & ACTION:\n\n0–8 seconds: The boy stands on his skateboard on a lively urban street during golden hour. He puts on his headphones, adjusts his hoodie, pushes off, and accelerates smoothly down the street.\n\n8–17 seconds: He confidently weaves through the street, passing graffiti-covered brick buildings, street art, parked cars, and pedestrians. His hoodie moves naturally with the wind as the camera follows him from behind and then transitions to a dynamic side-tracking shot.\n\n17–28 seconds: He approaches a staircase with a long metal handrail. He crouches, gains speed, and launches into the air, landing perfectly on the railing and performing an impressive extended skateboard grind. Sparks subtly fly as the board makes contact with the metal.\n\n28–37 seconds: He reaches the end of the railing, launches into a stylish aerial trick, performs a smooth mid-air board rotation, and lands perfectly on the pavement. Capture the landing in dramatic slow motion.\n\n37–45 seconds: He continues riding toward the sunset, passing colourful graffiti walls. The camera pulls back to reveal a beautiful city skyline glowing in golden light. He briefly looks toward the camera with a confident smile before skating into the distance.\n\nVISUAL STYLE: Beautiful stylized 3D anime, expressive character animation, detailed urban environments, vibrant colours, cinematic golden-hour lighting, realistic skateboard physics, smooth camera tracking, dynamic angles, fluid movement, and stunning environmental detail.\n\nCONTINUITY: Maintain the same character design, red hoodie, headphones, skateboard, and environment throughout. Natural body movement, accurate skateboard contact, no character morphing or duplicated limbs.\n\nAUDIO: Energetic upbeat hip-hop music, realistic skateboard wheels, pavement sounds, railing grind, and subtle city ambience.\n\nFINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels like a scene from a premium animated movie.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2132907645254426916",
+      "image": "examples/video/x-02211.webp"
+    },
+    {
+      "id": "x-02212",
+      "category": "Video",
+      "title": "Miniature Luxury Farmhouse Pool Macro Timelapse",
+      "model": "Seedance 2.0",
+      "prompt": "Build a stunning miniature luxury farmhouse with a crystal-clear swimming pool, beautiful garden, elegant architecture, tiny trees, realistic construction, cinematic macro timelapse, breathtaking final reveal.",
+      "author": {
+        "name": "Olivia Rose",
+        "handle": "OliviaRose10un",
+        "profile_url": "https://x.com/OliviaRose10un"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/OliviaRose10un/status/2132813635579748533",
+      "image": "examples/video/x-02212.webp"
+    },
+    {
+      "id": "x-02213",
+      "category": "Video",
+      "title": "First-Person POV Winter Sunset Snowboarding",
+      "model": "Seedance 2.0",
+      "prompt": "A breathtaking cinematic first-person POV snowboarding adventure across a vast snowy mountain during a beautiful winter sunset. A small group of snowboarders wearing colorful winter jackets and helmets rides downhill together across fresh untouched powder snow. Their bright helmet lights illuminate the snowy trail as they carve smooth turns through the mountains. The sky displays spectacular shades of pink, purple, and orange as the sun sets behind distant snow-covered peaks. Snow sprays into the air with every turn, creating a magical winter atmosphere. The camera follows closely behind the snowboarders, capturing the excitement and speed of the downhill ride. Smooth action-camera footage, realistic snow physics, stunning mountain scenery, natural motion blur, immersive POV perspective, cinematic sunset lighting, ultra-realistic 4K quality.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/draavenai/status/2132411138583433445",
+      "image": "examples/video/x-02213.webp"
+    },
+    {
+      "id": "x-02214",
+      "category": "Video",
+      "title": "Miniature English Farmhouse and Garden Reveal",
+      "model": "Seedance 2.0",
+      "prompt": "Miniature English farmhouse, beautiful green garden, colourful flowers, tiny trees, stone pathway, wooden fence, realistic landscaping, cinematic camera reveal, luxury countryside beauty, stunning details.",
+      "author": {
+        "name": "Olivia Rose",
+        "handle": "OliviaRose10un",
+        "profile_url": "https://x.com/OliviaRose10un"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/OliviaRose10un/status/2132372384003104825",
+      "image": "examples/video/x-02214.webp"
+    },
+    {
+      "id": "x-02215",
+      "category": "Video",
+      "title": "High-Tech Glass Research Lab Sci-Fi Action",
+      "model": "Seedance 2.5",
+      "prompt": "High octane sci-fi action sequence inside a sleek modern high tech research lab with glass walls glowing blue holographic screens laboratory desks and equipment a fierce woman with long wavy reddish brown hair wearing a burgundy cropped tactical jacket with shoulder armor, matching fitted pants knee pads a utility belt and dark boots crashes through a large floor to ceiling glass wall sending thousands of glass shards flying through the air She leaps into the room and fights multiple heavily armed male operatives in all-black tactical gear She executes a rapid acrobatic combat sequence: kicking one guard backward onto a lab desk, performing a wide mid air split kick hitting two attackers simultaneously, dropping into a low sweep on the glossy floor to take down another guard, and delivering a powerful airborne side kick that knocks a guard backward. Shattered glass sparks and debris scatter across the lab floor as illuminated light pillars crack and fall. Fast paced dynamic camera tracking, whip pans, and brief slow-motion impact beats, cinematic action lighting with cool blue and teal lab tones, sharp focus, photorealistic live action movie style, 15 seconds.",
+      "author": {
+        "name": "Lavinia",
+        "handle": "laviniavelle",
+        "profile_url": "https://x.com/laviniavelle"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/laviniavelle/status/2132051291891216548",
+      "image": "examples/video/x-02215.webp"
+    },
+    {
+      "id": "x-02216",
+      "category": "Video",
+      "title": "Tiny Farmhouse Transforming into Luxury Estate",
+      "model": "Seedance 2.0",
+      "prompt": "Watch a tiny farmhouse transform into a breathtaking VIP luxury estate featuring marble pathways, swimming pool, beautiful gardens, golden lighting and stunning craftsmanship.",
+      "author": {
+        "name": "Olivia Rose",
+        "handle": "OliviaRose10un",
+        "profile_url": "https://x.com/OliviaRose10un"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/OliviaRose10un/status/2131719353020076505",
+      "image": "examples/video/x-02216.webp"
+    },
+    {
+      "id": "x-02217",
+      "category": "Video",
+      "title": "Post-Apocalyptic Rocket Dune Buggy Desert Chase",
+      "model": "Seedance 2.0",
+      "prompt": "Cinematic 3D render, post-apocalyptic action sequence. A heavily modified dune buggy with flaming rocket boosters speeds along a metallic futuristic pipeline track through a desert canyon during golden hour. A leather-clad warrior swings a spiked flail attached to a heavy chain, smashing an enemy combat helicopter mid-air into fiery explosions. A gunner on the buggy fires a massive rotary flamethrower minigun, turning another enemy drone aircraft into a massive fireball. The buggy leaps off a ramp over huge fiery explosions and dynamic missile strikes, landing smoothly on the reflective glass pipeline track and racing toward a giant ruined cooling tower in the distant wasteland. Cinematic lighting, photorealistic physics, slow-motion action shots, sparks, dynamic camera pans, hyper-detailed textures, volumetric smoke, cinematic color grading, 8k resolution, photorealistic CGI action film style.",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2131403885457907869",
+      "image": "examples/video/x-02217.webp"
+    },
+    {
+      "id": "x-02218",
+      "category": "Video",
+      "title": "High Fantasy Stone Bridge 3D CGI Duel",
+      "model": "Seedance 2.5",
+      "prompt": "Cinematic high fantasy 3D CGI battle sequence set on a grand stone bridge and circular arena overlooking jagged mountain peaks sea clouds and towering gothic cathedrals under dramatic golden hour sunlight a fierce female warrior with dark hair in an ornate updo with metal hairpins, dark fantasy armor with asymmetrical leg styling, and a glowing cyan-blue ornamental sword sprints rapidly down a narrow stone corridor flanked by dense ranks of armored shield-and-spear soldiers. She clashes dynamically against an elven ranger/sorceress in a dark hooded cloak, fur trimmed blue and gold armor, and a polearm staff crackling with intense violet energy. Golden spectral horse like light streaks and glowing energy beams arc through the air as the two duelists leap, dodge, and trade close-quarters strikes and purple energy blasts down the bridge fast paced dynamic camera movements low tracking shots, rapid push ins, wide sweeping bridge angles and a dramatic high-angle overhead shot capturing a massive glowing violet shockwave ring erupting across the circular arena floor surrounded by formations of soldiers. Unreal Engine 5 quality photorealistic textures flying debris dust lens flare motion blur epic fantasy film aesthetic.",
+      "author": {
+        "name": "Lavinia",
+        "handle": "laviniavelle",
+        "profile_url": "https://x.com/laviniavelle"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/laviniavelle/status/2131329856587886984",
+      "image": "examples/video/x-02218.webp"
+    },
+    {
+      "id": "x-02219",
+      "category": "Video",
+      "title": "Giant T-Rex Encounter in Modern City",
+      "model": "Seedance 2.0",
+      "prompt": "A cinematic Hollywood-style sci-fi adventure set in a modern New York-style city. A gigantic terrifying Tyrannosaurus Rex with rough dark scales, enormous teeth, and glowing red eyes suddenly appears between towering skyscrapers, sending crowds running in panic. A brave young woman with long dark hair, wearing a dark green jacket and beige trousers, stands face-to-face with the massive dinosaur while holding a coffee cup. The T-Rex roars loudly, creating clouds of dust as cars and debris scatter across the streets. The woman discovers that the dinosaur is not attacking her but responding to her mysterious connection. She slowly approaches the giant creature and gently touches its enormous head. The dinosaur becomes calm and lowers its head beside her. Spectacular realistic dinosaur animation, emotional storytelling, cinematic camera movements, detailed city destruction, dramatic lighting, ultra-realistic CGI, 4K blockbuster quality.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/draavenai/status/2129456765226065936",
+      "image": "examples/video/x-02219.webp"
+    },
+    {
+      "id": "x-02220",
+      "category": "Video",
+      "title": "Jetpack Explorer Flying Through Ancient Mountain Village",
+      "model": "Seedance 2.0",
+      "prompt": "A breathtaking cinematic sci-fi adventure featuring a futuristic explorer wearing a high-tech jetpack, flying at incredible speed through an ancient Chinese mountain village. The village is built along enormous rocky cliffs, with traditional wooden houses, beautiful curved rooftops, hanging red lanterns, and narrow stone pathways. Towering mountains rise above a sea of clouds, creating a spectacular atmosphere. The explorer uses powerful blue jet engines to glide between traditional buildings, flying over wooden bridges, descending along stone stairways, and navigating narrow passages. The camera follows closely behind with smooth high-speed tracking shots, creating an immersive first-person flying experience. Realistic jetpack flames, natural motion blur, atmospheric fog, detailed ancient architecture, cinematic lighting, ultra-realistic CGI, 4K quality.",
+      "author": {
+        "name": "Draaven",
+        "handle": "draavenai",
+        "profile_url": "https://x.com/draavenai"
+      },
+      "type": "video",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/draavenai/status/2129094017921253818",
+      "image": "examples/video/x-02220.webp"
+    },
+    {
+      "id": "x-02221",
+      "category": "Illustration & 3D",
+      "title": "Subterranean Cathedral Obsidian Biomechanical Relief",
+      "model": "Grok Imagine",
+      "prompt": "A monochromatic, hyper-detailed airbrushed biomechanical relief sculpture merging polished obsidian exoskeleton plates, ribbed chitinous piping, and anatomical vertebrae into an ancient subterranean cathedral wall. Subtle metallic silver highlights (#B8C0C8) catch directional cold top-lighting, revealing intricate micro-cabling, translucent resin membranes, and seamless organic-mechanical symmetry. Deep chiaroscuro relief depth, tactile wet-slate and brushed titanium textures, no text, no watermarks.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133382170119217567",
+      "image": "examples/illustration-3d/x-02221.webp"
+    },
+    {
+      "id": "x-02222",
+      "category": "Illustration & 3D",
+      "title": "Vintage Tin Robot on Classic 35mm Film Camera",
+      "model": "GPT Image 2.6",
+      "prompt": "Whimsical fantasy illustration of a small vintage metal toy robot sitting atop a classic 35mm film camera on a weathered wooden shelf. Frame the robot and camera as the clear focal point, with intricate tin details, aged brass accents, scuffed paint, and worn camera leatherette; distressed surfaces glimmer with tiny sparkling highlights. Warm, soft golden light, floating luminous particles and dust motes, a dreamy nostalgic atmosphere, rich painterly textures, gentle background blur.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2133381668454965536",
+      "image": "examples/illustration-3d/x-02222.webp"
+    },
+    {
+      "id": "x-02223",
+      "category": "Illustration & 3D",
+      "title": "Candlelit Victorian Parlor Oil Painting with Skull",
+      "model": "Grok Imagine",
+      "prompt": "An opulent, candlelit Victorian parlor rendered in rich 19th-century oil painting style, featuring dark mahogany wainscoting, crimson damask wallpaper (#590913), and heavy black lace curtains. On a carved marble mantle rests an ornate antique silver candelabrum with dripping beeswax tapers, a bell jar enclosing preserved nightshade blooms, and a finely engraved porcelain memento mori skull. Warm chiaroscuro candlelight, subtle craquelure varnish texture, deep velvety shadows, no text, no watermarks.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133381163045781909",
+      "image": "examples/illustration-3d/x-02223.webp"
+    },
+    {
+      "id": "x-02224",
+      "category": "Illustration & 3D",
+      "title": "Heroic Mexican Fresco Mural Beneath Blazing Sun",
+      "model": "Grok Imagine",
+      "prompt": "Towering fresco of united indigenous and workers marching forward with blazing sun and Aztec symbols. Early 20th-century Mexican mural, bold red, earthy ochre, vibrant blue, stark white, heroic monumental scale. Bright symbolic highlight, wide-angle steady pan revolutionary march.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133353732607791567",
+      "image": "examples/illustration-3d/x-02224.webp"
+    },
+    {
+      "id": "x-02225",
+      "category": "Illustration & 3D",
+      "title": "Naive Art Farm Scene with Oversized Cows and Barn",
+      "model": "Grok Imagine",
+      "prompt": "Joyful childlike farm scene with oversized cows, crooked barn, and smiling sun in askew perspective. 20th-century naive untrained innocence, bright primary, cheerful pastel, flat green, sunny yellow, simplified forms. Flat even no-shadow.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133344169615585383",
+      "image": "examples/illustration-3d/x-02225.webp"
+    },
+    {
+      "id": "x-02226",
+      "category": "Illustration & 3D",
+      "title": "Three-Dimensional Paint Ribbons Escaping Gallery Frame",
+      "model": "GPT Image",
+      "prompt": "Create a square surreal editorial artwork of [FLAT ARTWORK] in [REAL SPACE]. Let one visual element escape continuously from the artwork, cross its frame and become a three-dimensional form extending through the surrounding space. Example: three broad paint ribbons flow from an abstract painting onto a white museum floor. Preserve visual continuity, material texture and realistic contact shadows. Architectural composition, soft daylight, uncluttered negative space. No people, brands or headline. Small signature Ksa8Turky at bottom center. Intentional fantasy.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/ksa8Turky/status/2133323281822626004",
+      "image": "examples/illustration-3d/x-02226.webp"
+    },
+    {
+      "id": "x-02227",
+      "category": "Illustration & 3D",
+      "title": "Curious Little Axolotl Painterly Underwater Illustration",
+      "model": "Midjourney",
+      "prompt": "a curious little axolotl nestled among aquatic plants and smooth river stones --ar 16:9 --sref 1238658429 2511665813 --hd --stylize 100",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2133321278807216323",
+      "image": "examples/illustration-3d/x-02227.webp"
+    },
+    {
+      "id": "x-02228",
+      "category": "Poster Design",
+      "title": "Festive Winter Vintage Steam Locomotive Typography",
+      "model": "AI Image",
+      "prompt": "EVENT/SUBJECT =  a festive winter scene featuring a vintage steam locomotive moving through a snowy landscape. The train has a bright blue and red exterior and is decorated for Christmas, emitting a thick plume of smoke as it travels along the tracks. The foreground showcases decorated Christmas trees adorned with colorful ornaments and twinkling lights, with presents resting beneath them. Snowflakes are gently falling from the sky, and the background features a serene forest of snow-covered evergreen trees. The overall atmosphere is warm and magical, evoking a holiday spirit.\nTEXT=   Merry Christmas!\nFRAME=[EVENT/SUBJECT] theme\n\nA [EVENT/SUBJECT] typography representation of \"[TEXT]\", with a focus on typical [EVENT/SUBJECT] decorations or shapes. Use typical [EVENT/SUBJECT] colors to create a sense of the [EVENT/SUBJECT]\nInclude [FRAME] frame\nNo other text except [TEXT].\nthe words \"based on\" should not be included in the [TEXT]. It merely means you should choose the TEXT based on the [EVENT/SUBJECT]",
+      "author": {
+        "name": "Uncle Dave (deebeeeff): The Dreamwalkers;",
+        "handle": "deebeeeff",
+        "profile_url": "https://x.com/deebeeeff"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/deebeeeff/status/2133293812101632378",
+      "image": "examples/poster-design/x-02228.webp"
+    },
+    {
+      "id": "x-02229",
+      "category": "Illustration & 3D",
+      "title": "Gothic Theater Gargoyle and Caretaker Roof Illustration",
+      "model": "Midjourney V9",
+      "prompt": "Leda, a 44-year-old theater caretaker with a high scarlet quiff, a sleeveless black turtleneck and striped indigo trousers, and a squat gray stone gargoyle with chipped ears and oversized eyebrows, on a gothic theater roof above a city bus stop, wide tilted roof view, the indignant gargoyle points at a gleaming new rain gutter while Leda steadies a ladder several feet below, original 1990s gothic cartoon comedy, jagged heavy ink, skewed architecture, slate blue and sour yellow washes, red accents and broad deadpan expressions, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/tisch_eins/status/2133275991124349369",
+      "image": "examples/illustration-3d/x-02229.webp"
+    },
+    {
+      "id": "x-02230",
+      "category": "Product & Brand",
+      "title": "Wooden Picture Frame Mockup on Mustard Yellow Sofa",
+      "model": "Seedream 5 Pro",
+      "prompt": "A high-angle, eye-level shot of a rectangular wooden picture frame resting on a plush, tufted mustard yellow sofa. The frame is positioned centrally, slightly tilted, and contains a plain blank white poster. A bright lens flare emanates from the top left corner of the frame, casting a soft glow over the poster surface. The background features a glimpse of a minimalist flat-weave rug, creating a moody, intimate living space. The lighting is warm and dramatic, casting long shadows across the scene.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2133275977354563796",
+      "image": "examples/product-brand/x-02230.webp"
+    },
+    {
+      "id": "x-02231",
+      "category": "Poster Design",
+      "title": "Surreal Scale Japanese CCD Snapshot Magazine Editorial",
+      "model": "GPT Image 2.6",
+      "prompt": "隨機成年人物 × CCD Snapshot 日式快拍 × Surreal Scale 超現實尺度 × Experimental Editorial 實驗性雜誌排版。\n\n每張獨立隨機選取人物、場景、服裝、物件及藝術風格。\n\n任意改變人物與日常物件的尺度關係，讓巨大物件、微縮世界或反常比例的空間自然出現在生活場景中，人物與奇異事物產生意想不到的互動。\n\n日式 CCD 快拍，感性曖昧的氛圍，隨機鏡頭、機位、光線、曝光、模糊、構圖與色調，捕捉荒誕事件發生的瞬間。\n\n依照畫面中的尺度關係自由設計英文、繁體中文或中英混合創意字體，使文字的大小、形態與空間形成呼應。\n\n大師級藝術時尚雜誌海報排版，誇張奇特，具有超現實幽默與視覺衝擊力。\n\n9:16 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2133217561848500298",
+      "image": "examples/poster-design/x-02231.webp"
+    },
+    {
+      "id": "x-02232",
+      "category": "Food & Drink",
+      "title": "Extravagant Architectural Chocolate and Caramel Dessert",
+      "model": "AI Image",
+      "prompt": "An extravagant architectural dessert made of delicate chocolate arches, glossy caramel spheres, thin sugar sculptures and edible gold, presented like a contemporary museum installation.\n\nStyle: avant-garde pastry photography",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/AllaAisling/status/2133173796937121853",
+      "image": "examples/food-drink/x-02232.webp"
+    },
+    {
+      "id": "x-02233",
+      "category": "Illustration & 3D",
+      "title": "Monochrome Halftone Thick-Ink Comic Style Grid",
+      "model": "GPT Image 2.6",
+      "prompt": "2x2 grid, 16:9, $ subject \nSTYLE_FLAGS = 0b11011\n// [halftone=1][speedlines=1][color=0][thick_ink=1][dutch=1]\nRENDER(style_flags | grain, & ~chromatic_aberration)",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/Gdgtify/status/2133158697341964773",
+      "image": "examples/illustration-3d/x-02233.webp"
+    },
+    {
+      "id": "x-02234",
+      "category": "Illustration & 3D",
+      "title": "Handcrafted Felted Wool Miniature Forest Diorama",
+      "model": "AI Image",
+      "prompt": "A felted wool figure of a [subject], handcrafted with soft fibers, uneven stitching, and visible textures. Set within a miniature diorama of layered fabrics and pastel props, the scene radiates cozy, storybook charm like a still from a tactile, stop-motion fairytale made entirely of felt and thread.",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "profile_url": "https://x.com/azed_ai"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/azed_ai/status/2133154180852531608",
+      "image": "examples/illustration-3d/x-02234.webp"
+    },
+    {
+      "id": "x-02235",
+      "category": "UI & Graphic",
+      "title": "Hidden Subject City Letter Anatomy Typography Puzzle",
+      "model": "GPT Image 2.6",
+      "prompt": "$ subject in Style = {\n<hidden_subject_letter_anatomy>\nCORE IDEA:\nTurn a word into a visual puzzle in which the subject appears to have always been secretly hidden inside the typography.\n\nUnlike a normal illustrated wordmark, avoid showing the complete subject.\nInstead, reveal it through strategically distributed fragments embedded across the letters.\n\nThe viewer should experience:\n\nREAD WORD\n→ NOTICE SOMETHING STRANGE\n→ DISCOVER SUBJECT\n→ RE-READ WORD DIFFERENTLY.\n\n</hidden_subject_letter_anatomy>\n\n<input_logic>\nIf only an image is uploaded:\ninfer:\nsubject identity,\n\nshortest useful identifying word,\n\n2–5 defining visual fragments.\n\nIf subject text is supplied:\nuse the provided term unless another short label is clearly required.\n\nExact spelling has priority.\n</input_logic>\n<fragment_extraction>\nBreak the subject into visual primitives.\n\nPossible primitives:\narc\nhook\nspike\ncircle\neye\nprofile\ntail\nlimb\nbranch\nwing\nwheel\ntower\nhandle\nflame\nleaf\nwave\nbeak\nhorn\nroof\nwindow\ncable\nstripe.\n\nChoose only features with high recognition value.\n\n</fragment_extraction>\n\n<distributed_embedding>\n\nDistribute those fragments among different letters.\n\nFor example, structurally:\n\none letter may contain the eye\nanother may become the tail\nanother may supply a body curve\na descender may become a leg\na negative space may become a face\na terminal may become a landmark.\nThe complete subject should emerge mentally from several separate typographic clues.\nAvoid drawing an entire object inside one letter unless necessary.\n</distributed_embedding>\n<gestalt_rule>\nThe human eye should complete missing information automatically.\nUse:\npartial silhouettes,\ncropped profiles,\nshared boundaries,\nimplied continuations,\nocclusion,\nnegative-space alignment.\nNever explain the trick.\nThe pleasure comes from recognition.\n</gestalt_rule>\n<letter_behavior>\nLetters may:\nstretch,\nbend,\nmerge,\nopen,\nsplit,\ncompress,\noverlap,\nlose small sections,\nshare strokes.\nBut recognizable alphabetical anatomy must remain.\nTarget:\n85% instant legibility.\n</letter_behavior>\n\n<negative_space_mastery>\n\nTreat white areas as active graphic material.\n\nSubject features may exist entirely as:\n\nwhite cutouts,\ncounters,\ngaps,\nspaces between letters,\nbaseline interruptions,\ninside curves.\n\nBlack and white must depend on each other.\n\nDo not simply draw black silhouettes over black letters.\n\n</negative_space_mastery>\n\n<visual_humor>\n\nWhen appropriate, infer one subtle visual joke from the subject.\n\nExamples of structural humor:\n\na tail behaves like punctuation\n\nan eye occupies a letter counter\n\na long neck becomes an ascender\n\na falling object forms a descender\n\na mouth appears to bite the neighboring letter\n\na machine component functions as typographic punctuation.\n\nHumor should be clever rather than cartoonish.\n\n</visual_humor>\n<layout>\nVery large empty surrounding field.\nSmall-to-medium centered wordmark.\nThe negative space around the mark is essential.\nNo secondary explanatory imagery.\n\nFor stacked words:\nallow one hidden silhouette to bridge lines.\n\n</layout>\n\n<typography>\n\nCustom rounded or geometric sans-serif.\n\nWeight:\nmedium-bold to heavy.\n\nSpacing:\ntight enough that shared contours can emerge.\nPermit dramatic local distortions but maintain a coherent family across all letters.\n</typography>\n<palette>\nBlack mark.\nWhite background.\nOptional one-color inversion:\nwhite mark on black.\nNo additional colors by default.\n</palette>\n<finish>\n\nThe final result should resemble an exceptionally clever minimalist poster or identity mark.\n\nIt should survive:\ntiny favicon scale,\nlarge poster scale,\nscreen printing,\nvinyl cutting,\nembroidery simplification,\nlaser cutting.\n\nThe cleverness must be structural, not decorative.\n\n</finish>\n\n<avoid>\n\nrealistic subject rendering\n\noutlines around everything\ndescriptive backgrounds\nunrelated decorative marks\nmultiple visual jokes competing\ncartoon eyes unless structurally justified\nexcessive text\n\nconventional pictogram beside word\n\nunreadable custom lettering\n\n</avoid>\n\n}",
+      "author": {
+        "name": "Gadgetify",
+        "handle": "Gdgtify",
+        "profile_url": "https://x.com/Gdgtify"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/Gdgtify/status/2133150645532189141",
+      "image": "examples/ui-graphic/x-02235.webp"
+    },
+    {
+      "id": "x-02236",
+      "category": "Photography",
+      "title": "Retrofuturism 35mm Film Documentary Street Scene",
+      "model": "GPT Image 2.6",
+      "prompt": "復古生活世界 × Retrofuturism 復古未來主義 × Future Technology 未來科技 × 35mm 膠片紀實攝影。\n\n自由選取20世紀的一個歷史年代及具有代表性的地域生活場景，保留當時的建築、街道、服裝、髮型、室內陳設及生活方式。\n\n假設這個時代的科技文明已經發展至遙遠的未來，人們在日常生活中自然使用人工智能機器人、反重力交通工具、全息通訊、空間計算設備或其他先進科技。\n\n讓未來科技具有清晰的功能、精密的結構及先進的材質，與復古環境形成鮮明而自然的年代反差。\n\n以當時的攝影設備與膠片色調記錄這個世界中的普通生活瞬間，真實自然的人物反應、光影及環境質感，彷彿一張來自平行時空的歷史照片。\n\n9:16 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2133113902191747358",
+      "image": "examples/photography/x-02236.webp"
+    },
+    {
+      "id": "x-02237",
+      "category": "Illustration & 3D",
+      "title": "Desert Glider Mechanic and Lizard Retro Cel Illustration",
+      "model": "Midjourney V9",
+      "prompt": "Tess, a muscular 42-year-old desert glider mechanic with copper curls, a white sleeveless mechanic's suit and red neckerchief, and a dog-sized turquoise lizard with fan-shaped ears, on the wind-swept roof of a desert service station, wide three-quarter view across the flat roof, Tess reaches for a flying slice of toast as the corner of the white tablecloth snaps upward, the lizard springs off its stool, original 1980s action comedy cel, clean black outlines, sandy yellow and coral skies, saturated turquoise, strong directional shadows and clear held silhouettes, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/tisch_eins/status/2133094796713435610",
+      "image": "examples/illustration-3d/x-02237.webp"
+    },
+    {
+      "id": "x-02238",
+      "category": "Poster Design",
+      "title": "Radio Astronomy Spiral Galaxy Byzantine Mosaic Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "宇宙天體 × Radio Astronomy Imaging 射電天文成像 × Data-driven Art 數據驅動藝術 × Byzantine Mosaic 拜占庭馬賽克 × Integrated Editorial Typography 融合式編輯排版。\n\n每張獨立選取一種不同的代表性宇宙天體或天文現象，例如螺旋星系、星雲、活動星系核、超新星遺跡或宇宙射電噴流。\n\n借鑑射電天文成像原理，將天體的電磁波訊號強度與空間分布轉譯為馬賽克的藝術假色、鑲嵌密度及材質變化。\n\n運用深藍、靛紫、青色、琥珀色玻璃及金箔馬賽克，沿天體自身的形態與輻射結構自然鑲嵌，呈現真實的玻璃切面、金箔反光及手工鑲嵌接縫。\n\n極簡構圖，單一視覺主體，大面積深邃宇宙留白，突出天體形態與古典馬賽克工藝的融合之美。\n\n精緻克制的金色編輯排版，僅保留中英文作品名稱及簡短的射電成像原理解說，呈現高級天文藝術展覽海報的美感。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2133075683295261128",
+      "image": "examples/poster-design/x-02238.webp"
+    },
+    {
+      "id": "x-02239",
+      "category": "Poster Design",
+      "title": "Chlorophyll Fluorescence Art Nouveau Botanical Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "植物生命 × Chlorophyll Fluorescence Imaging 葉綠素螢光成像 × Art Nouveau 新藝術風格 × Integrated Editorial Typography 融合式編輯排版。\n\n每張獨立選取一種具有優美自然形態的植物、花卉或植物生態景觀作為主體。\n\n借鑑葉綠素螢光成像呈現植物生理狀態及光合作用相關特徵的科學原理，將植物不同區域的螢光訊號分布轉譯為藝術假色、亮度變化及細膩的色彩層次。\n\n保留植物真實的花瓣、葉片、枝莖、葉脈及自然生長結構，使藝術假色沿植物組織自然分布，呈現富有生命力的視覺效果。\n\n將翠綠、橄欖綠、琥珀金與香檳色融入植物形態，結合新藝術風格流暢的有機曲線、優雅的植物輪廓及精緻的金色線條，使科學成像與自然藝術相互交融。\n\n深墨綠背景，柔和而富有層次的螢光效果，富有詩意的植物構圖，精緻的金色編輯排版。\n\n畫面包含中英文作品名稱、簡短的葉綠素螢光成像解說、植物假色成像示意圖及葉綠素分子結構示意圖，具有植物科學博物館與新藝術風格融合的展覽海報美感。\n\n2:3 豎式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2133056627440071034",
+      "image": "examples/poster-design/x-02239.webp"
+    },
+    {
+      "id": "x-02240",
+      "category": "Illustration & 3D",
+      "title": "Snowy Coastal Railway Station Porter Anime Frame",
+      "model": "Midjourney V9",
+      "prompt": "Mika, a 39-year-old railway porter with a short silver undercut, a long navy coat and a red wool scarf, carrying a scuffed ochre suitcase with a single violet seam, at a snowy coastal station before the last train, high view from the footbridge looking down the platform, Mika and the ochre suitcase beneath the only lit bench, distant twin headlights beyond the snow, original hand-painted anime film frame, fine ink lines, restrained cel shadows, pale ink-blue snow, stained amber platform lighting and one violet accent, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/tisch_eins/status/2132913601962783074",
+      "image": "examples/illustration-3d/x-02240.webp"
+    },
+    {
+      "id": "x-02241",
+      "category": "UI & Graphic",
+      "title": "Japanese Luxe Christmas TOP10 Ranking Infographic Poster",
+      "model": "AI Image",
+      "prompt": "Elegant Japanese TOP10 ranking infographic poster, luxe Christmas style — crimson & ivory panels, gold foil trim, ribbon banner, crown medals, blurred Christmas tree & gifts, warm glossy editorial light",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/King4Prompts/status/2132605077806539038",
+      "image": "examples/ui-graphic/x-02241.webp"
+    },
+    {
+      "id": "x-02242",
+      "category": "Photography",
+      "title": "Crows Warming Their Feet by a Mountain Campfire",
+      "model": "Grok Imagine",
+      "prompt": "Crows sit with feet outstretched toward fire for warmth",
+      "author": {
+        "name": "Lindy Hawkinson",
+        "handle": "HawkinsonLindy",
+        "profile_url": "https://x.com/HawkinsonLindy"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/HawkinsonLindy/status/2131868064065221115",
+      "image": "examples/photography/x-02242.webp"
+    },
+    {
+      "id": "x-02243",
+      "category": "Poster Design",
+      "title": "Vintage Cream Paper Illustrated Common Nuts Guide",
+      "model": "GPT Image 2",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 2:3 的复古手绘博物图鉴海报，一套四张用同一个版式。底色是均匀的奶油黄色旧纸，略带一点做旧的纸纹，四周不画边框。正上方居中是一个四字中文标题，深褐色，端正清楚的手写楷体。标题下面是一张不画格子的散点式排版：九样东西排成三行三列，每样东西之间留出均匀的空白，位置稍微错落一点，不要画格子线和分隔线。每样东西都用细细的深褐色钢笔线勾形，再用透明水彩和彩铅上色，写实、细节清楚，有自然的明暗和一点纸纹，颜色是它本来的颜色，饱和度偏低、偏复古；每样东西脚下落一小块浅浅的暖灰色阴影。每样东西正下方有两行手写标注，深褐色：第一行是它的中文名字，字稍大；第二行是一句很短的小知识，字小一点。名字和小知识必须严格照下面指定的字写，一个字都不能改、不能多、不能少，全部用简体中文，不能出现繁体字、错别字、拼音、英文和阿拉伯数字。全页只出现标题和这九组标注，不要编号、印章、签名、水印和其它装饰文字。光线均匀柔和，像平放在桌上的一张印刷海报。整体是奶油黄底配低饱和的自然色，安静、信息多、好认，像一张可以收藏的老图鉴。不是照片，不是 3D。\n\nNew subject:\n【主体】标题写「常见坚果」。九样从左到右、从上到下依次是：一、核桃，带皱纹的硬壳，旁边一半剥开露出果仁，名字写「核桃」，小知识写「壳上满是皱纹」；二、板栗，两三颗深棕发亮的栗子，旁边一个裂开的绿色刺壳，名字写「板栗」，小知识写「外面裹着刺壳」；三、榛子，几颗圆圆的浅棕色硬果，名字写「榛子」，小知识写「个小壳很硬」；四、巴旦木，几颗扁扁的椭圆形浅棕果仁，名字写「巴旦木」，小知识写「扁桃的果仁」；五、腰果，几颗弯弯的奶白色果仁，名字写「腰果」，小知识写「形状像肾脏」；六、开心果，几颗米白色的硬壳果，壳裂开一道口露出绿色果仁，名字写「开心果」，小知识写「熟了壳会裂开」；七、花生，两三颗带网纹的花生荚，一颗剥开露出红衣果仁，名字写「花生」，小知识写「果实长在土里」；八、松子，一个松果和旁边一小撮细长的浅色松子，名字写「松子」，小知识写「藏在松果里面」；九、夏威夷果，两三颗圆圆的深棕色光滑硬壳果，一颗开了口，名字写「夏威夷果」，小知识写「壳特别坚硬」。所有字必须和这里写的一字不差。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/static_stare/status/2127629643037512101",
+      "image": "examples/poster-design/x-02243.webp"
+    },
+    {
+      "id": "x-02244",
+      "category": "Illustration & 3D",
+      "title": "Dimensional Stained Glass Red Cardinal on Snowy Branch",
+      "model": "GPT Image 2.6",
+      "prompt": "A high fantasy illustration of stained glass brought to life, featuring a vibrant red cardinal perched on a snow-covered branch. The cardinal is entirely sculpted from three-dimensional, translucent ruby-red and crimson stained glass, with intricately layered glass feathers, delicate golden metalwork, and luminous faceted details. Every element of the scene is crafted from dimensional stained glass rather than a flat stained glass window. The snow-covered branch is formed from textured amber and bronze glass, adorned with sparkling frosted crystal snow. In the background, lush evergreen pine branches made of emerald and forest-green glass are dusted with crystalline snow and decorated with tiny, glowing golden twinkle lights. Delicate glass snowflakes drift through the enchanted winter atmosphere. Magical illumination passes through the translucent glass, creating beautiful refractions, iridescent reflections, and jewel-like highlights. Rich dimensional textures, intricate craftsmanship, cinematic depth of field, soft luminous bokeh, enchanting winter magic, breathtaking detail, and an elegant, ethereal storybook fantasy aesthetic.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2133185378064449961",
+      "image": "examples/illustration-3d/x-02244.webp"
+    },
+    {
+      "id": "x-02245",
+      "category": "Illustration & 3D",
+      "title": "Rainy Evening Cozy Bookstore Orange Tabby Proprietor",
+      "model": "GPT Image 2.6",
+      "prompt": "A chubby orange tabby cat sits behind the counter of a tiny, timeworn bookstore, wearing delicate reading glasses and surrounded by overflowing shelves of mismatched, well-loved books, stacked volumes, and handwritten notes. Frame the cat as the cozy focal point in a charming storybook illustration, with warm amber lamplight, rich wood textures, soft shadows, and a rain-streaked window revealing a dusky evening outside; whimsical, highly detailed, inviting atmosphere, gentle painterly textures, balanced composition, subtle depth of field.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2133019283261157689",
+      "image": "examples/illustration-3d/x-02245.webp"
+    },
+    {
+      "id": "x-02246",
+      "category": "Illustration & 3D",
+      "title": "Children Carrying Glowing Paper Star Lantern in Snow",
+      "model": "AI Image",
+      "prompt": "A group of children walking through a snowy village street at twilight, carrying a huge glowing handmade paper star lantern between them on wooden poles. They are bundled in scarves, mittens, and wool coats, their cheeks rosy from the cold, while the warm light from the star spills across the snow and makes the whole scene glow. Behind them, old houses with wreaths and softly lit windows line the street, and fresh snow rests on fences, benches, and bare branches. Charming painterly illustration, warm golden light against cool snowy blues, festive but gentle December atmosphere, beautifully detailed, heartwarming, lively, and full of seasonal magic.",
+      "author": {
+        "name": "Beanie Blossom",
+        "handle": "BeanieBlossom",
+        "profile_url": "https://x.com/BeanieBlossom"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/BeanieBlossom/status/2132822239511023966",
+      "image": "examples/illustration-3d/x-02246.webp"
+    },
+    {
+      "id": "x-02247",
+      "category": "Illustration & 3D",
+      "title": "Hand-Drawn Trendy Raccoon with Iced Coffee Illustration",
+      "model": "Midjourney",
+      "prompt": "A stylized, hand-drawn illustration of a trendy raccoon standing on a plain white background. The raccoon is anthropomorphic, wearing a blue beanie with white-rimmed sunglasses perched on top, an orange shirt, a blue vest, a large orange bow tie, and white pants with blue sneakers. It is posed dynamically, leaning on one leg with one hand in its pocket and the other holding a plastic cup with a curly straw and ice. The art style features bold black ink outlines with vibrant orange and blue color fills. To the right of the raccoon, the text \"Excuse me while I hyperfixate\" is written in a casual, orange script font. --ar 4:5 --raw --sref 1526083176 --stylize 300 --hd",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/heathergreen/status/2132958898256482447",
+      "image": "examples/illustration-3d/x-02247.webp"
+    },
+    {
+      "id": "x-02248",
+      "category": "Illustration & 3D",
+      "title": "Giotto-Inspired Gothic Cathedral Stained Glass Painting",
+      "model": "Grok Imagine",
+      "prompt": "A museum quality artwork in the Gothic style inspired by Giotto, showing a beautiful bride in an elaborate medieval gown with long flowing sleeves, intricate embroidery, veils, and rich fabrics, positioned in a grand Gothic cathedral interior filled with pointed arches, stained glass windows, and altars, illuminated by soft warm candlelight and filtered sunlight, heartfelt and reverent composition.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133322527652855937",
+      "image": "examples/illustration-3d/x-02248.webp"
+    },
+    {
+      "id": "x-02249",
+      "category": "Illustration & 3D",
+      "title": "Pearlescent Ivory Pipe Organ Cathedral Dancer 3D Render",
+      "model": "Nano Banana",
+      "prompt": "Wide cinematic render of a dancer with smooth, glossy pearlescent white skin (#F8F6F0) arching gracefully backward at the center of a vast luminous cathedral built from pearlescent white and warm ivory (#EFECE6) biomechanical ribs, vertebrae columns, and towering reflective silver (#C8D0D8) pipe organs with champagne gold (#D4AF37) filigree, wearing a sculpted bodysuit of ribbed pearlescent plating with woven carbon fiber black (#141518) micro-struts, one arm reaching upward. High-key luminous surreal light with soft warm rim highlights, wet specular sheen, delicate atmospheric mist, airbrushed finish, medium-format optical clarity, photorealistic 3D render.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/RockGrokAI/status/2133297447573090502",
+      "image": "examples/illustration-3d/x-02249.webp"
+    },
+    {
+      "id": "x-02250",
+      "category": "Photography",
+      "title": "Liquid Water Ripple Reflection Fine Art Photography",
+      "model": "AI Image",
+      "prompt": "A fine art photograph of [SUBJECT] reflected in a shallow layer of gently disturbed water, reflections breaking into intricate abstract patterns, subtle ripples distorting recognizable shapes, natural directional light, beautifully controlled highlights, poetic visual ambiguity, minimalist composition.",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/AllaAisling/status/2132950575801332006",
+      "image": "examples/photography/x-02250.webp"
+    },
+    {
+      "id": "x-02251",
+      "category": "Product & Brand",
+      "title": "Deep-Sea Creature Sculptural Haute Couture Shoes",
+      "model": "AI Image",
+      "prompt": "A collection of extravagant haute couture shoes inspired by deep-sea creatures, featuring sculptural silhouettes, pearlescent textures and iridescent details.\n\nStyle: avant-garde fashion editorial",
+      "author": {
+        "name": "Alexandra Aisling",
+        "handle": "AllaAisling",
+        "profile_url": "https://x.com/AllaAisling"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/AllaAisling/status/2132812163987484785",
+      "image": "examples/product-brand/x-02251.webp"
+    },
+    {
+      "id": "x-02252",
+      "category": "Illustration & 3D",
+      "title": "Warm Night Train Compartment Overlooking Snowy Village",
+      "model": "GPT Image 2.5",
+      "prompt": "Create an image with the following visual system. Replace the subject as specified.\n\nVisual system (light, color, composition, medium, mood):\n【画面风格】一张竖幅约 9:16 的暗调动画背景插画，深夜一节老式火车包厢，从正中一点透视看过去，左右对称。墙面和天花板是深棕色木板，带黄铜色的管线和灯架；天花板正中一盏圆顶吸顶灯，左右墙上各一盏小圆球壁灯，都亮着暖橙黄的光，木头表面泛着暖光。左右两侧各一张面对面的长座椅，椅面是橙棕色带暗花纹的绒布。中间靠窗一张深色小圆桌，桌上一杯冒着细细热气的茶和一本摊开的书，书页上不画字。画面中部是一扇大圆角车窗，占画面宽度的三分之二，窗外是深夜冷蓝色的世界，远处有一些很小的暖色灯点。车厢里全是暖色，窗外全是冷色，冷暖对撞但很安静。线条干净，平涂加柔和的渐变阴影，暗部很深。安静、一个人、慢慢往前走。不要人物，不要下雨，不要文字、签名和水印。\n\nNew subject:\n【主体】窗外是雪夜的平原，地上一片厚雪泛着淡淡的蓝光，雪花慢慢往下飘，远处地平线上一个小村子亮着几点暖黄的灯。",
+      "author": {
+        "name": "mo Ki",
+        "handle": "static_stare",
+        "profile_url": "https://x.com/static_stare"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/static_stare/status/2127042045785288895",
+      "image": "examples/illustration-3d/x-02252.webp"
+    },
+    {
+      "id": "x-02253",
+      "category": "Illustration & 3D",
+      "title": "1990s Cyberpunk Mystery Hand-Painted Anime Film Still",
+      "model": "Midjourney V9",
+      "prompt": "anime film still. cyberpunk mystery. [your subject here], detailed hand-painted background, iconic 1990s anime aesthetic. The palette is #181B2F, #394C68, #985C83, #D98F72, #B8D9D5. Dramatic cinematic contrast, deep midnight-indigo shadows, desaturated steel-blue midtones, dusty magenta and warm copper highlights, rich multilayered cel shading with soft gradients, crisp delicate line art, expressive original anime characters, meticulously hand-painted urban backgrounds, restrained neon optical bloom, subtle chromatic halation, fine 35mm analog film grain, natural colors, motivated cinematic lighting, atmospheric depth, emotional storytelling, nostalgic high-budget anime feature film feeling --v 9",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/92digitalartArt/status/2132813322785288687",
+      "image": "examples/illustration-3d/x-02253.webp"
+    },
+    {
+      "id": "x-02254",
+      "category": "Illustration & 3D",
+      "title": "Retro Alternative Cartoon Commuter on Rainy City Tram",
+      "model": "Midjourney V9",
+      "prompt": "Bea, a 40-year-old tram commuter with a blunt dark bob, tortoiseshell glasses and a plum raincoat over a lime turtleneck, on a wet city tram with peach seats and a strange coat pocket, across-the-aisle view, Bea searches her pocket while a ticket inspector's hand waits in the foreground and tall rainy windows frame them, original 1990s alternative cartoon, angular graphic shapes, dry dark outlines, dusty plum and lime against rain-blue, wide peach flats, minimal facial lines, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/tisch_eins/status/2132732424417050679",
+      "image": "examples/illustration-3d/x-02254.webp"
+    },
+    {
+      "id": "x-02255",
+      "category": "Illustration & 3D",
+      "title": "Traditional Chinese Opera Layered Paper Peepshow Stage",
+      "model": "GPT Image 2.6",
+      "prompt": "中國梨園文化 × Paper Peepshow 透視紙劇場 × 戲曲虛擬空間具象化。\n\n每張獨立選取一部中國傳統戲曲劇目及其具有代表性的表演場面。\n\n創作一件具有真實物理縱深的立體紙雕戲台，成年戲曲人物以精細手繪紙雕呈現，保留符合劇目的行當、妝容、戲服與表演姿態。\n\n將舞台上象徵性的道具及表演動作轉化為逐層展開的故事空間。馬鞭延伸出千里山河，船槳展開層疊江水，桌椅化為庭院樓閣，依據所選劇目自由構思。\n\n讓象徵性道具與展開的紙雕景觀保持清晰的形態連接，使觀眾能夠同時看見簡約的戲曲舞台及其所表達的完整世界。\n\n真實的紙張厚度、鏤空切口、手繪設色與層間投影，疏朗的空間層次，以藝術品實物攝影呈現。\n\n2:3 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2132743200632950895",
+      "image": "examples/illustration-3d/x-02255.webp"
+    },
+    {
+      "id": "x-02256",
+      "category": "Illustration & 3D",
+      "title": "Chinese Opera Ink Wash Chronophotography Motion Study",
+      "model": "GPT Image 2.6",
+      "prompt": "中國梨園文化 × 水墨動畫 × Chronophotography 連續動作攝影 × 東方留白美學。\n\n每張獨立選取一種中國傳統戲曲劇種、成年人物行當及具有代表性的表演身段，保留符合劇種與劇目的妝容、戲服及道具。\n\n捕捉演員完成一段戲曲動作的精彩瞬間，將水袖、衣襬、翎子或道具的連續運動軌跡轉化為具有真實筆墨質感的水墨筆勢。\n\n人物以清晰細膩的形象呈現，運動軌跡沿實際表演方向逐漸化為濃淡相間的墨痕，使戲曲身段與書畫筆法共同構成完整畫面。\n\n依據表演的情緒與節奏自由設計構圖、墨色及留白，呈現中國戲曲特有的虛實相生與形神兼備。\n\n9:16 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+      "author": {
+        "name": "DeepBlue深藍",
+        "handle": "DeepBlueX0",
+        "profile_url": "https://x.com/DeepBlueX0"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/DeepBlueX0/status/2132706571671007570",
+      "image": "examples/illustration-3d/x-02256.webp"
+    },
+    {
+      "id": "x-02257",
+      "category": "Illustration & 3D",
+      "title": "Layered Handmade Paper Cut-Out Folk Story Character",
+      "model": "AI Image",
+      "prompt": "Paper cut-out animation of a [subject] [simple action], full-body character, layered paper shapes, handmade paper texture, visible cut edges, soft shadows between layers, flat colorful paper tones, slightly imperfect handcrafted details, minimal paper-collage scenery, charming folk story aesthetic, gentle stop-motion feel, poetic children’s book atmosphere, clean white background",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "profile_url": "https://x.com/azed_ai"
+      },
+      "type": "image",
+      "added": "2026-12-17",
+      "tweet_url": "https://x.com/azed_ai/status/2132793305159397710",
+      "image": "examples/illustration-3d/x-02257.webp"
     }
   ]
 }
