@@ -1,0 +1,13 @@
+# Product & Brand — 242 community examples
+
+[← Back to Community Examples](../EXAMPLES.md) · Page 3 / 3: [1](./x-product-brand.md) · [2](./x-product-brand-2.md) · **3**
+
+Community results kept as posted. Each card credits its creator and links to the original post.
+
+<table>
+<tr><td width="33%" valign="top"><a href="../prompts/x/x-02279.md"><img src="../examples/product-brand/x-02279.webp" alt="Product &amp; Brand example by @Gdgtify" width="100%"></a><br><a href="https://x.com/Gdgtify/status/2133945383122288944"><b>@Gdgtify</b></a> · <a href="../prompts/x/x-02279.md">Prompt</a><br><sub>Muse Image 2.0 · via X</sub></td><td width="33%" valign="top"><a href="../prompts/x/x-02298.md"><img src="../examples/product-brand/x-02298.webp" alt="Product &amp; Brand example by @AmirMushich" width="100%"></a><br><a href="https://x.com/AmirMushich/status/2133324405975449865"><b>@AmirMushich</b></a> · <a href="../prompts/x/x-02298.md">Prompt</a><br><sub>Nano Banana 3 · via X</sub></td><td width="33%"></td></tr>
+</table>
+
+
+
+**[▶ Generate your own version on vinano.ai](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=x-gallery-bottom)**

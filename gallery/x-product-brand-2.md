@@ -1,6 +1,6 @@
-# Product & Brand — 240 community examples
+# Product & Brand — 242 community examples
 
-[← Back to Community Examples](../EXAMPLES.md) · Page 2 / 2: [1](./x-product-brand.md) · **2**
+[← Back to Community Examples](../EXAMPLES.md) · Page 2 / 3: [1](./x-product-brand.md) · **2** · [3](./x-product-brand-3.md)
 
 Community results kept as posted. Each card credits its creator and links to the original post.
 
@@ -47,6 +47,6 @@ Community results kept as posted. Each card credits its creator and links to the
 <tr><td width="33%" valign="top"><a href="../prompts/x/x-02165.md"><img src="../examples/product-brand/x-02165.webp" alt="Product &amp; Brand example by @DeepBlueX0" width="100%"></a><br><a href="https://x.com/DeepBlueX0/status/2131041622645522806"><b>@DeepBlueX0</b></a> · <a href="../prompts/x/x-02165.md">Prompt</a><br><sub>GPT Image 2.6 · via X</sub></td><td width="33%" valign="top"><a href="../prompts/x/x-02230.md"><img src="../examples/product-brand/x-02230.webp" alt="Product &amp; Brand example by @heathergreen" width="100%"></a><br><a href="https://x.com/heathergreen/status/2133275977354563796"><b>@heathergreen</b></a> · <a href="../prompts/x/x-02230.md">Prompt</a><br><sub>Seedream 5 Pro · via X</sub></td><td width="33%" valign="top"><a href="../prompts/x/x-02251.md"><img src="../examples/product-brand/x-02251.webp" alt="Product &amp; Brand example by @AllaAisling" width="100%"></a><br><a href="https://x.com/AllaAisling/status/2132812163987484785"><b>@AllaAisling</b></a> · <a href="../prompts/x/x-02251.md">Prompt</a><br><sub>AI Image · via X</sub></td></tr>
 </table>
 
-
+[Next page →](./x-product-brand-3.md)
 
 **[▶ Generate your own version on vinano.ai](https://vinano.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-image-video-prompts-updating&utm_content=x-gallery-bottom)**
