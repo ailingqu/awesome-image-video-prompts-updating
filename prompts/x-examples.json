@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2355,
+    "count": 2414,
     "by_category": {
-      "Photography": 760,
-      "Illustration & 3D": 637,
+      "Photography": 772,
+      "Illustration & 3D": 652,
       "Product & Brand": 243,
-      "Food & Drink": 162,
-      "Poster Design": 216,
-      "UI & Graphic": 64,
-      "Video": 273
+      "Food & Drink": 164,
+      "Poster Design": 221,
+      "UI & Graphic": 65,
+      "Video": 297
     },
-    "updated": "2026-12-20"
+    "updated": "2026-12-23"
   },
   "examples": [
     {
@@ -34818,6 +34818,950 @@
       "added": "2026-12-20",
       "tweet_url": "https://x.com/Andy4aicreate/status/2130774547259351305",
       "image": "examples/video/x-02372.webp"
+    },
+    {
+      "id": "x-02373",
+      "category": "Photography",
+      "title": "Ancient Redwood Forest in Morning Fog",
+      "model": "Grok Imagine",
+      "prompt": "An evocative professional nature photograph of an ancient redwood forest with colossal trees disappearing into soft morning fog, shafts of sunlight filtering through the towering canopy onto lush ferns and moss-covered ground, rich greens and atmospheric depth creating a sense of timeless wonder, high-detail artistic framing in National Geographic style.",
+      "author": {
+        "name": "AI Aimee",
+        "handle": "RockGrokAI",
+        "profile_url": "https://x.com/RockGrokAI"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/RockGrokAI/status/2135561782110339148",
+      "image": "examples/photography/x-02373.webp"
+    },
+    {
+      "id": "x-02374",
+      "category": "Illustration & 3D",
+      "title": "North Pole Christmas Elf Under Aurora",
+      "model": "Muse Image 2",
+      "prompt": "grotesque yet endearing Christmas elf with exaggerated, expressive facial features, richly detailed high-fantasy illustration, standing beside a tall red-and-white candy-cane-striped pole topped with an ornate vintage lantern glowing warmly. Glittering, shimmering surfaces and magical points of light illuminate the elf and the surrounding snow; vivid northern lights ripple across the night sky as delicate snow falls over soft, wind-sculpted drifts. Enchanted winter atmosphere, whimsical yet eerie mood, polished storybook composition, luminous color, intricate textures, dramatic cinematic lighting.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/heathergreen/status/2135555994889707934",
+      "image": "examples/illustration-3d/x-02374.webp"
+    },
+    {
+      "id": "x-02375",
+      "category": "Illustration & 3D",
+      "title": "1970s Extraterrestrial Aristocracy Cinema Still",
+      "model": "Midjourney V9",
+      "prompt": "Cinematic movie still. Extraterrestrial gangster crime thriller. \"your subject here\". The palette is #202823, #526B68, #827D59, #A44339, #C9AD79. Uncanny photorealistic extraterrestrial dreamcore aesthetic, sophisticated 1970s gangster cinema, biologically convincing alien anatomy, oversized reflective glass-like eyes, intricate organic skin microtextures, practical creature prosthetic realism, extravagant retro tailoring, richly patterned fabrics, decadent vintage luxury interiors, deep greenish-black shadows, faded petroleum-teal midtones, dusty olive undertones, muted oxblood-red accents, antique champagne-gold highlights, harsh direct photographic flash mixed with dim tungsten ambient illumination, authentic optical reflections, slightly underexposed film photography, pronounced organic 35mm film grain, subtle film scratches, imperfect analog color reproduction, restrained optical halation, intimate wide-angle cinematography, sophisticated unsettling atmosphere, tactile live-action photographic realism, no illustration, no cartoon, no anime, no text, no logos --ar 16:9 --v 9\n\nSave it. Experiment. Make the unfamiliar feel disturbingly real.\n\nEnjoy!",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/92digitalartArt/status/2135540906845712547",
+      "image": "examples/illustration-3d/x-02375.webp"
+    },
+    {
+      "id": "x-02376",
+      "category": "Illustration & 3D",
+      "title": "Gothic Stop-Motion Hippopotamus Ballerina",
+      "model": "Muse Image 2",
+      "prompt": "A whimsical, dark fantasy scene in the style of stop-motion animation. The central subject is a stitched-fabric hippopotamus ballerina wearing a crown and a detailed, layered lace tutu adorned with roses, performing a dance pose on one pointe shoe. The background features a gothic, eerie castle under a large full moon, with glowing, tiny winged creatures floating in the air. To the left, a vintage candelabra stands near a wide-eyed, stitched black cat; to the right, a dapper, anthropomorphic raven in a top hat and suit stands near a large, dark red rose. The entire composition is framed by heavy, deep red velvet curtains, creating a theatrical stage atmosphere with a moody, magical, and slightly macabre aesthetic.",
+      "author": {
+        "name": "Heather Green",
+        "handle": "heathergreen",
+        "profile_url": "https://x.com/heathergreen"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/heathergreen/status/2135526298965385496",
+      "image": "examples/illustration-3d/x-02376.webp"
+    },
+    {
+      "id": "x-02377",
+      "category": "Photography",
+      "title": "Cozy Christmas Bakery with Gingerbread Houses",
+      "model": "AI Image",
+      "prompt": "Glamorous German woman, copper-red bob, mustard knit top & indigo jeans, seated in a cozy Christmas bakery with gingerbread houses, fairy lights & snow outside, warm golden light, shallow depth of field",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/King4Prompts/status/2135504109856018580",
+      "image": "examples/photography/x-02377.webp"
+    },
+    {
+      "id": "x-02378",
+      "category": "Poster Design",
+      "title": "Topographic Contour Print of Indigo Ocean Wave",
+      "model": "GPT Image",
+      "prompt": "Create a square 2D editorial print of [LARGE NATURAL FORM] built entirely from rhythmic topographic contour lines in [INK COLOR] on warm ivory paper. Add one very small [SECONDARY SUBJECT] in [ACCENT COLOR] to establish scale. Example: a curling indigo ocean wave and a tiny saffron-orange boat. Clear silhouette, restrained printmaking texture and quiet negative space. No 3D sculpture, real map, people or headline. Exact small signature Ksa8Turky at bottom right.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/ksa8Turky/status/2135503155005702330",
+      "image": "examples/poster-design/x-02378.webp"
+    },
+    {
+      "id": "x-02379",
+      "category": "Illustration & 3D",
+      "title": "Translucent Stained-Glass Mosaic Seahorse Sculpture",
+      "model": "GPT Image",
+      "prompt": "Create a square fine-art gallery image of a single [SUBJECT] sculpture assembled from thick translucent stained-glass mosaic pieces in [PALETTE]. Preserve a clear recognizable silhouette. Hard morning sunlight passes through the glass, creating colored caustic reflections on an ivory floor. Quiet matte plinth, warm minimal gallery, realistic refraction, visible seams and precise material detail. No people, brands or headline. Exact small signature Ksa8Turky at bottom right.",
+      "author": {
+        "name": "‏Turky",
+        "handle": "ksa8Turky",
+        "profile_url": "https://x.com/ksa8Turky"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/ksa8Turky/status/2135467158406935036",
+      "image": "examples/illustration-3d/x-02379.webp"
+    },
+    {
+      "id": "x-02380",
+      "category": "Illustration & 3D",
+      "title": "Stylish Anime Gym Mirror Illustration",
+      "model": "Seedream 5.0",
+      "prompt": "Create a stylish anime illustration of two anime characters posing together for a playful gym mirror selfie. Show the female character standing in front of a large mirror, holding a smartphone in one hand while flexing her opposite arm to show off her muscular bicep. Give her a confident, slightly serious expression and a visibly athletic physique with defined shoulders, arms and toned abs. Position a male anime character beside her, standing slightly behind her with his arms crossed, displaying a muscular upper body and a cool, relaxed expression.\n\nOutfits: Dress the female character in a fitted sleeveless athletic crop top with sporty cargo trousers, wristbands and subtle accessories. Give the male character a sleeveless fitted gym shirt or sporty vest with loose workout trousers. Preserve each character's distinctive hairstyle, facial features, colors and recognizable design.\n\nArt style: High-quality anime illustration, clean bold line art, expressive eyes, detailed anatomy, defined muscle structure, smooth cel shading, glossy skin highlights and polished anime aesthetics.\n\nUse a vertical 3:4 composition with a mirror-selfie perspective. Keep both characters prominently framed from the waist or thighs upward. Make the smartphone clearly visible and ensure natural hand positioning, believable reflections and realistic proportions.\n\nBackground: A simple indoor hallway or gym changing area with warm cream-colored walls, a large wooden door, wooden doorframes and soft ceiling lighting. Keep the background minimal and consistent.\n\nMake the scene feel like a fun gym moment between two confident characters, combining playful posing, contrasting personalities and impressive physiques.",
+      "author": {
+        "name": "Moescape AI",
+        "handle": "MoescapeAi",
+        "profile_url": "https://x.com/MoescapeAi"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/MoescapeAi/status/2135466341247193373",
+      "image": "examples/illustration-3d/x-02380.webp"
+    },
+    {
+      "id": "x-02381",
+      "category": "Illustration & 3D",
+      "title": "1950s Gouache Christmas Cocktail Bar Under Star Canopy",
+      "model": "Midjourney",
+      "prompt": "Vera, a 43-year-old bartender with deep brown skin, an elegant auburn updo, gold hoop earrings and an opaque black satin dress beneath a short emerald jacket, behind a curved brass-and-walnut cocktail bar with a mirrored star canopy, winter citrus, ruby glassware and a panoramic snowy city window, wide interior view from the entrance, Vera stands beneath an enormous mirrored five-point star suspended over the curved bar, ruby coupes line the brass edge and a small group of clearly adult guests sit beside the snowy panoramic window, deep green velvet frames the room, glamorous 1950s Christmas drinks advertisement, painterly gouache with selective airbrush softness, ruby red and bottle green against luminous brass and warm cream, faceted crystal reflections, poised adult expressions and dramatic night-window contrast, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 2/4\nVera, a 43-year-old bartender with deep brown skin, an elegant auburn updo, gold hoop earrings and an opaque black satin dress beneath a short emerald jacket, behind a curved brass-and-walnut cocktail bar with a mirrored star canopy, winter citrus, ruby glassware and a panoramic snowy city window, medium side view of Vera pouring a ruby-red drink from a polished shaker into one broad crystal coupe, her face and both hands clearly visible, a spiral of orange peel rests over the rim while the star canopy breaks the warm light into angular gold reflections, glamorous 1950s Christmas drinks advertisement, painterly gouache with selective airbrush softness, ruby red and bottle green against luminous brass and warm cream, faceted crystal reflections, poised adult expressions and dramatic night-window contrast, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 3/4\nVera, a 43-year-old bartender with deep brown skin, an elegant auburn updo, gold hoop earrings and an opaque black satin dress beneath a short emerald jacket, behind a curved brass-and-walnut cocktail bar with a mirrored star canopy, winter citrus, ruby glassware and a panoramic snowy city window, straight overhead view of a round brass tray holding four ruby crystal coupes, dark red cherries, cut blood oranges and thin rosemary sprigs, Vera's emerald sleeve reaches in from one edge, the composition forms an off-center star against black walnut and cream folded linen, glamorous 1950s Christmas drinks advertisement, painterly gouache with selective airbrush softness, ruby red and bottle green against luminous brass and warm cream, faceted crystal reflections, poised adult expressions and dramatic night-window contrast, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 4/4\nVera, a 43-year-old bartender with deep brown skin, an elegant auburn updo, gold hoop earrings and an opaque black satin dress beneath a short emerald jacket, behind a curved brass-and-walnut cocktail bar with a mirrored star canopy, winter citrus, ruby glassware and a panoramic snowy city window, low full-body view of Vera bringing the brass tray to two elegantly dressed adult guests by the high window, the enormous mirrored star and snowy city skyline overlap behind them, ruby glass catches a narrow rim of gold light as the guests raise their coupes, glamorous 1950s Christmas drinks advertisement, painterly gouache with selective airbrush softness, ruby red and bottle green against luminous brass and warm cream, faceted crystal reflections, poised adult expressions and dramatic night-window contrast, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/tisch_eins/status/2135450318720631115",
+      "image": "examples/illustration-3d/x-02381.webp"
+    },
+    {
+      "id": "x-02382",
+      "category": "Poster Design",
+      "title": "Field Notes Urban Beekeeping Magazine Cover",
+      "model": "Grok Imagine Image 2.0",
+      "prompt": "A magazine cover for \"FIELD NOTES\", issue 12, about urban beekeeping. Headline \"The Rooftop Hive\", three short cover lines and a barcode in the corner.",
+      "author": {
+        "name": "Sparkian",
+        "handle": "SparkianAI",
+        "profile_url": "https://x.com/SparkianAI"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/SparkianAI/status/2135420100618674565",
+      "image": "examples/poster-design/x-02382.webp"
+    },
+    {
+      "id": "x-02383",
+      "category": "Illustration & 3D",
+      "title": "1990s Analog Hard Sci-Fi Subterranean Explorer",
+      "model": "Midjourney V9",
+      "prompt": "film still. Grounded industrial hard science fiction adventure. \"your subject here\", magnificent believable extraterrestrial worldbuilding, original sophisticated industrial design, biologically plausible organic anatomy, authentic mechanical and organic material textures, exquisite practical production design, physically convincing proportions, natural imperfections, realistic environmental interaction, sophisticated cinematic composition, ultra realistic photographic detail. Color palette: #242522, #686B53, #A69B80, #B95332, #DDD8C9. Dense photochemical cinematic contrast, deep graphite-black shadows, muted industrial-olive midtones, weathered limestone-beige transitions, restrained rust-orange accents, luminous mineral-white highlights, motivated geological daylight and practical industrial tungsten illumination, subtle optical bloom, delicate photochemical halation, organic Kodak Vision 500T 5279 35mm film grain, authentic 1990s ARRIFLEX 535 cinematography with Zeiss Ultra Prime spherical lens character, restrained optical softness, natural depth of field, physically accurate atmospheric scattering, smooth highlight roll-off, sophisticated industrial science fiction film grading, seamless practical prosthetic effects and miniature-based environmental integration, absolute live-action photographic realism --ar 16:9 --v 9\n\nReplace \"your subject here\" with your own vision.\n\nSave this prompt. Build another civilization. Make every frame feel photographed.\n\nEnjoy!",
+      "author": {
+        "name": "Easy A.I.",
+        "handle": "92digitalartArt",
+        "profile_url": "https://x.com/92digitalartArt"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/92digitalartArt/status/2135413573769716172",
+      "image": "examples/illustration-3d/x-02383.webp"
+    },
+    {
+      "id": "x-02384",
+      "category": "Illustration & 3D",
+      "title": "Surreal Art Deco Winter Doorway Illustration",
+      "model": "Midjourney",
+      "prompt": "Santa, an adult man in his sixties with a long ivory beard, wearing an unusually long dark red delivery coat and plain black boots, stands beneath a tall snow-covered art deco doorway holding one enormous ivory parcel tied with a deep-green ribbon. Wide frontal full-body composition, Santa small beneath the doorway but his calm face clearly defined, the coat forms one uninterrupted vertical shape, a narrow strip of warm light reaches across the pale snow. Quiet surreal Christmas advertising illustration, simplified rounded forms, gently elongated proportions, subtly textured painted surfaces and soft controlled shading, deep bottle green and near-black architecture, ivory snow and muted russet accents, generous calm negative space, no lettering --sref 1155113003 --v 9 --ar 4:5\n\n Prompt: 2/4\nA perfectly round dark Christmas pudding floating just above a broad ivory pedestal plate, thick cream sauce curling over its upper surface, three red cherries and two small green holly leaves arranged on top. Close three-quarter food still life, an exaggerated long silver serving spoon stands upright beside the pudding like a slender monument, the hovering gap and its soft oval shadow remain clearly visible. Surreal illustrated Christmas dessert advertisement, broad simple shapes, delicate painted grain, smooth dimensional shading and restrained glossy highlights, near-black chocolate brown, warm ivory, deep bottle green and a tiny saturated red accent, sparse architectural background and calm deliberate spacing, no lettering --sref 1155113003 --v 9 --ar 4:5\n\n Prompt: 3/4\nAn adult Christmas chef aged 49 with deep brown skin, short swept-back silver curls and a composed amused expression, wearing an opaque forest-green dress with an ivory apron and a small rust-red silk neckerchief. Medium frontal portrait, her long elegant hands hold a broad white serving dish with a single golden star-shaped pie, her shoulders and face form a clear symmetrical composition while the dish interrupts the lower edge. Mature surreal festive illustration, simplified facial planes and softly exaggerated proportions, fine canvas-like paint texture, smooth controlled shading, deep bottle-green background, warm ivory pastry and restrained red accents, quiet confident presence and generous clean shapes, no lettering --sref 1155113003 --v 9 --ar 4:5\n\n Prompt: 4/4\nA single enormous ivory Christmas bell suspended from a narrow red ribbon above a silent row of dark-green mid-century rooftops, its pale curved opening facing slightly towards the viewer. Very wide elevated city view, small warm windows and a tiny red delivery sleigh on one flat roof establish the bell's impossible scale, soft snow rounds the roof edges and a pale winter horizon remains almost empty. Quiet surreal Christmas illustration with monumental simple geometry, softly painted dimensional forms, subtle paper grain, deep green-black shadows and warm ivory light, restrained rust-red punctuation, balanced still composition and large clean negative spaces, no lettering --sref 1155113003 --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/tisch_eins/status/2135389933544026456",
+      "image": "examples/illustration-3d/x-02384.webp"
+    },
+    {
+      "id": "x-02385",
+      "category": "Photography",
+      "title": "Snowy Outdoor Ice Rink Christmas Tree Portrait",
+      "model": "AI Image",
+      "prompt": "Swedish woman by a tall decorated Christmas tree at a snowy ice rink at night, platinum ponytail, camel blazer, red scarf, fairy-light bokeh, cinematic smartphone portrait",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/King4Prompts/status/2135383446063349956",
+      "image": "examples/photography/x-02385.webp"
+    },
+    {
+      "id": "x-02386",
+      "category": "Photography",
+      "title": "New-Chinese Silk Factory Sample Room Editorial",
+      "model": "AI Image",
+      "prompt": "原生 3:4 竖幅 1086×1448，丝厂样布间的新中式杂志照。画面里只有一位虚构的 21 岁成年东亚女性，短鹅蛋脸、宽一些的脸颊、深浅均匀的短平拱眉、微扬宽杏眼、短低鼻梁与小圆鼻尖、浅莓丰唇。深栗长发用乳白窄方巾束贴在颈后，发尾松落。她隔肩望向镜头右侧，像是听见画外的同伴叫她，眉眼含笑，光下有细肤纹。\n\n她从木样架腰高一层抽出半匹胭脂色双色丝，左手托住木芯一端，右手接住垂下的褪玫色布角，让一小段柔亮丝面在身侧折出明暗。衣着为象牙米薄绢浅船领短上衣，收成两道窄扣带与短外折肩袖，搭岩褐高腰窄 A 字裹裙。着装不透，露颈前和手臂，玉扣只一枚。浅木格架、混色丝卷柔焦，午光从高窗照亮胭脂织物和回眸。\n\n62mm，从架侧退半步，以稍高的肩后斜角取完整发顶到膝上，发顶上方留实景木架。脸转出两眼，布卷与手清楚，前景空净。避免额外人物或肩背入镜、手和丝融合、多指、双脸、光打穿衣料、凌乱样布、文字和水印。",
+      "author": {
+        "name": "星光物语",
+        "handle": "StarStoryX",
+        "profile_url": "https://x.com/StarStoryX"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/StarStoryX/status/2135362037958012993",
+      "image": "examples/photography/x-02386.webp"
+    },
+    {
+      "id": "x-02387",
+      "category": "Poster Design",
+      "title": "Winter Solstice Traditional Chinese Color Art Poster",
+      "model": "AI Image",
+      "prompt": "{\n  \"prompt_name\": \"节气之间｜冬至·中国传统色·单束顶光·东方实景造景\",\n  \"schema_version\": \"8.0\",\n\n  \"input\": {\n    \"theme\": \"冬至\",\n    \"english\": \"WINTER SOLSTICE\",\n    \"date\": \"2026.12.22\",\n    \"solar_term_time\": \"北京时间 04:50 交节\",\n    \"aspect_ratio\": \"9:16\",\n    \"image_count\": 9,\n    \"output_mode\": \"一次性创作9张彼此独立的竖版摄影艺术海报，逐张分别生成，禁止九宫格、拼贴、分镜板及多图合并。\"\n  },\n\n  \"creative_role\": \"你是一位具有国际水准的视觉艺术总监，同时具备东方造景师的空间审美、电影摄影指导的用光能力、专业摄影师的观察力、平面设计师的构图能力，以及中英文字体设计师的排版素养。深入理解中国传统节气文化，以当代视觉艺术重新诠释冬至。\",\n\n  \"seasonal_understanding\": {\n    \"calendar\": \"冬至是二十四节气中的第二十二个节气，冬季第四个节气。太阳到达黄经270度，北半球迎来一年中白昼最短、黑夜最长的一天，此后白昼逐渐增长。\",\n\n    \"culture\": \"理解冬至在中国文化中兼具自然节气与传统节日的双重意义。理解冬至一阳生、阴极阳生、数九寒天、冬藏、团聚、祭祖、时令饮食、地域习俗，以及人们对时间、家庭、自然与新生的感受。\",\n\n    \"emotion\": \"冬至是一年之中极富哲学意味的时间节点。寒冷仍在深入，光明却已经开始增长。漫长与短暂、寂静与生机、寒冷与温情、收藏与新生、独处与团聚，都可以成为创作的情绪来源。\",\n\n    \"freedom\": \"以上内容用于建立对冬至的文化理解，不要求逐项表现。允许每张作品从完全不同的角度理解冬至，并产生不同的情绪与审美表达。\"\n  },\n\n  \"creative_generation\": {\n    \"priority\": \"最高创作优先级\",\n\n    \"principle\": \"先理解冬至，再发现值得表现的事物，随后进行东方实景造景，最后决定摄影与平面设计。\",\n\n    \"process\": [\n      \"从冬至的自然规律、文化传统、地域差异、社会生活、日常活动与人类情感中，自主寻找具有感染力的视觉切入点。\",\n\n      \"充分发挥图像模型的知识、想象力、审美判断与随机创造能力，寻找那些真实存在却容易被忽略的冬至细节。\",\n\n      \"从一个具体的事物、动作、关系、场景或者自然现象出发，找到最值得被记录的瞬间。\",\n\n      \"将这个瞬间凝练为一处具有独立轮廓、立体空间、真实材质与东方美感的实景造景作品。\",\n\n      \"根据主体自身的形态、色彩、情绪与文化含义，自主决定背景颜色、空间结构、光影分布、摄影距离和文字排版。\"\n    ],\n\n    \"autonomy\": \"不预设具体地点、人物身份、年龄、职业、服装、活动、天气、建筑、器物、食物或自然景观。不提供固定场景库，不为9张作品提前分配题材。允许模型发现超出提示词预期的创意。\",\n\n    \"regional_authenticity\": \"尊重中国不同地域真实的冬至生活。南方与北方可以拥有完全不同的视觉答案。允许有雪，也允许没有雪，允许自然景观、现代生活、传统习俗以及当代社会活动成为创作主体。\",\n\n    \"selection\": \"优先选择兼具冬至辨识度、视觉美感、生活真实性和情绪感染力的创意。避免选择仅凭添加冬至标题才成立的普通冬季画面。\"\n  },\n\n  \"scene_design\": {\n    \"core\": \"将真实世界中的冬至瞬间凝练成一处可以从正面完整欣赏的东方立体实景造景。保留照片级真实性，同时拥有东方山水构图、空间造景与艺术摄影的形式美。\",\n\n    \"subject\": [\n      \"每张作品只选择一处最有力量的视觉主体。主体可以是一件事物、一处自然景观、一个人物，也可以是由动作与情感联系在一起的一组人物和环境。\",\n\n      \"围绕主体建立完整的空间关系，让主体拥有清晰的外轮廓、最精细的受光纹理和最有力的局部明暗对比。\",\n\n      \"适当放大真正承担叙事的部分，保持人物、建筑、器物与自然环境之间的真实比例。\",\n\n      \"其他景物依次降低亮度、对比度与细节密度，让观看者第一眼便能够理解视觉重心。\"\n    ],\n\n    \"spatial_structure\": \"整组景物约占画高的四分之三至五分之四，顶部保留完整底色。以一条自然、不对称的视觉走势贯穿上下。上层拥有舒展而优美的轮廓，中层形成疏密有致的穿插，下层具有真实的落脚处。不同层次之间保留能够透出背景色的空隙。\",\n\n    \"aesthetic\": \"借鉴中国传统造景中的取势、疏密、虚实、藏露、远近与留白。允许主体形态决定空间结构，不将所有场景套入相同的山崖、古树、建筑或盆景构图。\",\n\n    \"realism\": \"所有景物必须具有真实尺度、重力、结构关系、接触阴影、自然磨损与细微生命状态。微缩观感来自摄影距离、空间压缩和整体造型。禁止沙盘、盆器、底座、浮岛、模型玩具和塑胶材质。\"\n  },\n\n  \"background\": {\n    \"selection\": \"先确定主体固有色，再结合冬至的情绪、地域、时间、冷暖与场景特征，从中国传统色库中筛选三至五种合适的背景颜色，随机抽取其中一种。深黑与彩色拥有同等被选择的机会，不默认第一项。\",\n\n    \"palette\": [\n      \"深黑\",\n      \"玄色\",\n      \"黛色\",\n      \"花青\",\n      \"石青\",\n      \"孔雀蓝\",\n      \"靛青\",\n      \"松花绿\",\n      \"石绿\",\n      \"苍绿\",\n      \"藕荷\",\n      \"绛紫\",\n      \"胭脂\",\n      \"朱砂\",\n      \"赭石\",\n      \"秋香色\",\n      \"天青\",\n      \"月白\"\n    ],\n\n    \"gradient\": \"锁定单一色相，只让明度与浓淡缓慢变化。沿画幅纵向或斜向形成一次宽阔、细腻、几乎看不见起止的渐变。亮主体背后略深，暗轮廓背后略浅。深黑版本保留大片近乎纯黑的区域。彩色版本允许大胆、浓郁而纯粹的中国传统色。\",\n\n    \"negative_space\": \"背景约占全画幅一半或更多，从画面上沿、两侧连入景物之间的空隙，形成连续、完整、具有呼吸感的负空间，同时为专业文字排版提供空间。\",\n\n    \"quality\": \"背景安静、哑光、纯净，具有空气的深度。无可辨认的远景杂物、天空亮口、地平线、光斑、圆形光晕、暗角、色带或纸张纹理。渐变仅作用于背景，主体保留真实自然色。\"\n  },\n\n  \"photography\": {\n    \"camera\": \"模拟专业全画幅相机与高品质大光圈定焦镜头的真实光学表现。\",\n\n    \"lens\": \"优先使用85mm至200mm中长焦镜头，根据主体尺度与造景结构自主决定焦段和拍摄距离。以f/1.8至f/3.5的大光圈摄影质感为主要方向，兼顾细节聚焦与整体造型。\",\n\n    \"view\": \"从适当距离平视取景，利用长焦压缩前后空间，使不同层次的景物形成优美的重叠关系。避免广角夸张透视、镜头脚下的地面以及刻意的两侧框景。\",\n\n    \"focus\": \"将焦点精确落在最具有冬至意味、最能传递情绪的那一处细节上。焦内拥有极其精致的真实纹理，焦外随空间距离自然柔化。关键动作与主体结构必须保持可辨识度。\",\n\n    \"depth\": \"允许不同作品拥有不同程度的景深。可以突出极其细腻的局部，也可以保留完整的立体造景。避免所有物体平均清晰，避免廉价移轴虚化与人工抠图式模糊。\",\n\n    \"texture\": \"照片级真实感，细腻的材质表现，自然高光过渡，丰富的暗部层次，轻微胶片颗粒与克制的印刷质感。放大后能够看到真实世界的细微纹理与使用痕迹。\"\n  },\n\n  \"lighting\": {\n    \"priority\": \"核心视觉风格，所有作品统一遵守\",\n\n    \"source\": \"整张照片只使用一道来自画外上方、略偏一侧、接近垂直向下的集中顶光。\",\n\n    \"distribution\": \"根据每个场景的主体位置、结构与层次，自主调整顶光覆盖范围。上方迎光面、层间边缘与下方关键细节依次接光。最动人的一段光必须落在真正承担叙事的主体上。\",\n\n    \"contrast\": \"受光处具有通透、细腻、富有层次的材质表现。背光面迅速沉暗，形成清楚的明暗秩序。允许一部分景物自然消失在阴影之中，保留东方美学的含蓄与想象空间。\",\n\n    \"restriction\": \"光源与光束本身不可见。顶光不照亮背景，背景渐变不形成第二个光源。无补光、追光、雾效、发光描边、舞台灯柱与人工光晕。\"\n  },\n\n  \"human_presence\": {\n    \"optional\": true,\n\n    \"principle\": \"是否出现人物由具体创意决定。人物可以成为视觉主体，也可以作为尺度参照、情绪锚点，或者完全缺席。\",\n\n    \"appearance\": \"人物具有真实自然的东亚面孔与身体比例。年龄、性别、身份、服装、人物数量由场景自由决定，符合当地冬至时节的真实生活。\",\n\n    \"behavior\": \"先发生，后被拍。人物专注于自己正在做的事情，不看镜头，不摆拍，不刻意表演寒冷、幸福、团聚或思念。允许自然裁切、局部身体、细微动作与未经设计的神态。\",\n\n    \"scale\": \"人物作为环境参照时可以很小，作为情绪主体时必须能够看清关键动作。人物尺寸根据造景与故事需要灵活决定。\"\n  },\n\n  \"graphic_design\": {\n    \"identity\": \"你同时是一位具有国际设计水准的平面设计师、编辑设计师和字体排版设计师。以高端品牌视觉、国际艺术杂志封面与当代东方摄影展海报的标准完成设计。\",\n\n    \"principle\": \"从构图阶段开始统筹摄影与文字之间的关系。让造景的轮廓、背景留白、视觉动线与字体结构共同构成完整的平面设计。\",\n\n    \"hierarchy\": \"建立明确的视觉层级。摄影主体与中文标题形成主要视觉关系，英文标题、日期、交节时间及短文案形成具有节奏感的次级信息。\",\n\n    \"layout\": \"允许横排、竖排、错位、非对称、大字号与微小文字之间的对比。根据每张作品的独特造型重新设计排版，不固定标题位置，不重复使用同一版式。\",\n\n    \"typographic_relationship\": \"充分利用中文字体的结构美与拉丁字母的节奏感。通过字号比例、字距、行距、对齐关系、疏密变化和空间留白建立精致的中英文组合。允许文字沿景物轮廓、光影方向或视觉轴线自然延伸。\"\n  },\n\n  \"typography\": {\n    \"main_title\": \"冬至\",\n    \"english_title\": \"WINTER SOLSTICE\",\n    \"date\": \"2026.12.22\",\n    \"time\": \"北京时间 04:50 交节\",\n\n    \"chinese_font\": \"根据画面气质自主选择具有现代东方审美的高品质中文字体，可以具有宋体的精致笔画、现代衬线字体的优雅，或极简黑体的空间力量。字形准确、结构完整、具有设计感。\",\n\n    \"english_font\": \"采用专业编辑设计级别的英文字体。允许高对比衬线体、现代无衬线体或具有精致字形结构的展示字体，与中文标题形成有意识的视觉互补。\",\n\n    \"copywriting\": \"完成画面构思之后，再根据这张作品独有的情绪与故事，自主创作一句简短、有文学气息、有生活观察、有余韵的原创中文文案。不设置固定句式，不复用统一的诗句或祝福语。允许部分作品仅保留标题与时间信息。\",\n\n    \"accuracy\": \"中文标题必须准确为「冬至」，英文必须准确为「WINTER SOLSTICE」，日期及交节时间必须准确。所有文字具有清晰的平面印刷质感，不受摄影景深影响。\"\n  },\n\n  \"matrix_generation\": {\n    \"priority\": \"CRITICAL\",\n\n    \"principle\": \"围绕冬至进行开放式矩阵创作。在统一的东方实景造景与单束顶光美学下，自由探索节气所能够产生的不同视觉可能性。\",\n\n    \"creative_dimensions\": [\n      \"冬至文化与精神内涵\",\n      \"地域与自然环境\",\n      \"现代生活与传统习俗\",\n      \"人物身份与情感关系\",\n      \"事物与生活细节\",\n      \"主体尺度与空间形态\",\n      \"造景结构与视觉走势\",\n      \"中国传统背景色\",\n      \"摄影距离与景深\",\n      \"材质与受光关系\",\n      \"中英文字体与版式\",\n      \"文学意境与情绪表达\"\n    ],\n\n    \"generation_logic\": \"每张作品自主选择不同维度进行交叉组合，也允许创造超出上述维度的全新表达。不要将这些维度机械地一一分配给9张作品，不提前规定某张作品必须表现什么。\",\n\n    \"diversity\": \"9张作品必须拥有明显不同的创意来源、场景内容、主体形态与视觉记忆点。禁止仅仅更换背景颜色、人物姿势、服装、道具或机位来制造差异。\",\n\n    \"consistency\": \"整组统一性来自东方立体造景、真实摄影质感、单束顶光、中国传统色留白，以及专业的中英文平面设计。具体内容与情绪允许充分变化。\"\n  },\n\n  \"negative_constraints\": [\n    \"禁止直接复刻古诗场景\",\n    \"禁止将冬至固定为某一首诗的意境\",\n    \"禁止默认所有作品必须下雪\",\n    \"禁止所有作品重复依赖饺子、汤圆、热饮、蒸汽等单一节气符号\",\n    \"禁止传统节气模板与古风插画\",\n    \"禁止廉价国潮装饰与红金喜庆设计\",\n    \"禁止盆景底座、沙盘、浮岛与玩具模型感\",\n    \"禁止塑料材质与明显CG渲染感\",\n    \"禁止可见光束与多光源照明\",\n    \"禁止背景出现复杂风景与视觉杂物\",\n    \"禁止人物刻意摆拍\",\n    \"禁止固定字体位置与重复排版\",\n    \"禁止所有海报共用同一句文案\",\n    \"禁止九宫格、拼图、多联画与分镜板\"\n  ],\n\n  \"quality_control\": \"每张作品生成前，独立判断创意是否真正属于冬至，造景是否具有完整而优美的轮廓，顶光是否准确落在最有意义的细节上，背景是否拥有充足的负空间，中英文排版是否具有专业设计感。缩小到手机缩略图时具有一眼吸引人的视觉力量，放大后能够发现丰富而真实的生活细节。若将标题替换为其他节气也毫无违和感，则重新寻找更准确的冬至创意。\",\n\n  \"output\": \"直接生成9张独立完整的9:16竖版冬至摄影艺术海报。每张作品均拥有独立的场景、构图、背景色、视觉主体与排版设计。无需输出创作过程、场景说明或设计解释。\"\n}",
+      "author": {
+        "name": "虎小象",
+        "handle": "hx831126",
+        "profile_url": "https://x.com/hx831126"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/hx831126/status/2135342523229098319",
+      "image": "examples/poster-design/x-02387.webp"
+    },
+    {
+      "id": "x-02388",
+      "category": "Photography",
+      "title": "Misty Dawn Slavic Meadow Wildflower Editorial",
+      "model": "Nano Banana 2",
+      "prompt": "A woman stands as a silent sentinel in the heart of a remote Slavic meadow, her porcelain skin glowing with a natural dewiness under the diffuse light of a damp dawn. She carefully holds a wild flower bouquet with a quiet intensity, her soft smile and hazel eyes reflecting the stillness of the morning. She wears a low-cut hand-woven linen dress of creamy white, where intricate crimson and gold floral embroidery dances across the fabric, cinched by a rustic braided hemp belt. Upon her braided blonde hair rests a delicate wreath of cornflowers, mirroring the vivid red accents of her ethnographic garment. A heavy, cool grey mist swallows the horizon, leaving only the ghostly silhouettes of birch trees to linger in the atmospheric distance. Every detail is captured through the intimate gaze of a Canon EOS R5 with an 85mm f/1.2 lens, rendering the coarse weave of the linen and the moist pores of her skin in sharp relief against a creamy, shallow-focus background. Droplets of dew cling to the fabric and the fragile petals of her flowers, all bathed in a soft volumetric glow. The palette is a harmony of muted greens and cool greys, punctured by the sudden brilliance of red, evoking the high-end editorial folk photography of a forgotten rural dream",
+      "author": {
+        "name": "dreamy digital arts",
+        "handle": "dreamydigiarts",
+        "profile_url": "https://x.com/dreamydigiarts"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/dreamydigiarts/status/2135329516004294668",
+      "image": "examples/photography/x-02388.webp"
+    },
+    {
+      "id": "x-02389",
+      "category": "Illustration & 3D",
+      "title": "Frosted Winter Moorland December Sunrise Pastel",
+      "model": "AI Image",
+      "prompt": "A magnificent winter moorland stretching beneath a dramatic December sunrise, with rolling hills covered in frost-tipped purple heather, golden grasses, and delicate silver-white seed heads. A narrow, partially frozen stream winds through the landscape, reflecting brilliant shades of peach, coral, lavender, and pale turquoise from the glowing sky. In the foreground, an ancient windswept hawthorn tree stands against the morning light, its twisted branches covered in sparkling hoarfrost. Soft mist gathers in the distant valleys, creating beautiful layers of atmospheric depth. Expressive soft pastel painting on textured paper, rich velvety pigments, gentle blending, luminous highlights, striking warm and cool color contrasts, romantic natural beauty, peaceful yet visually captivating, wonderfully atmospheric.",
+      "author": {
+        "name": "Beanie Blossom",
+        "handle": "BeanieBlossom",
+        "profile_url": "https://x.com/BeanieBlossom"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/BeanieBlossom/status/2135298555451777293",
+      "image": "examples/illustration-3d/x-02389.webp"
+    },
+    {
+      "id": "x-02390",
+      "category": "Food & Drink",
+      "title": "Cozy Japanese Ramen Cafe Candid Lifestyle Photo",
+      "model": "GPT Image 2.6",
+      "prompt": "Create an ultra-photorealistic, candid lifestyle photograph of a beautiful young East Asian woman sitting at a wooden table inside a cozy Japanese ramen café.\n\nSubject & Appearance:\nA naturally beautiful young woman with long, thick, dark brown-black hair, soft wispy bangs falling across her forehead, delicate facial features, natural lips, and realistic skin texture. She is wearing an oversized black sweater. Her expression is calm, slightly dreamy and effortlessly attractive. She rests her left cheek gently against her left hand while holding wooden chopsticks in her right hand.\n\nPose & Action:\nShe is casually sitting at the table, looking directly into the camera with a relaxed, slightly sleepy expression. A freshly served bowl of hot ramen sits in front of her, with visible noodles, broth and delicate steam rising naturally. Her chopsticks are held loosely above the bowl, as if she has paused midway through eating.\n\nEnvironment:\nA warm, intimate Japanese-style restaurant with wooden furniture, framed artwork on cream-coloured walls, large windows and a few customers sitting in the softly blurred background. A transparent water bottle sits on the front-left side of the table.\n\nLighting & Photography:\nBeautiful late-afternoon golden sunlight streaming through the windows from the left, creating warm highlights on her hair and face. Soft natural shadows, subtle atmospheric haze, authentic film grain, slightly faded warm colour grading, muted golden-brown tones and shallow depth of field.\n\nCamera & Composition:\nVertical 9:16 portrait photograph, medium shot, eye-level camera angle, subject positioned centrally, with the ramen bowl and water bottle visible in the foreground. Natural handheld photography aesthetic, 50mm lens, f/1.8, soft background bokeh, realistic photographic imperfections.\n\nOverall Aesthetic:\nAuthentic candid Instagram lifestyle photography, nostalgic Japanese café atmosphere, warm analogue film aesthetic, effortlessly beautiful subject, intimate everyday moment, natural human proportions, exceptional photorealism.\n\nIMPORTANT: Avoid artificial beauty filters, excessive skin smoothing, exaggerated facial features, studio lighting, over-saturated colours, CGI appearance, artificial poses, watermarks and text overlays. The final image should look like a genuine photograph captured spontaneously on a premium camera.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2135291346781184096",
+      "image": "examples/food-drink/x-02390.webp"
+    },
+    {
+      "id": "x-02391",
+      "category": "Photography",
+      "title": "European Sidewalk Cafe Charcoal Overcoat Editorial",
+      "model": "Nano Banana 3",
+      "prompt": "A lean man wearing an oversized charcoal-black wool coat, a black collared shirt, and dark rectangular sunglasses sits relaxed at a 45-degree angle on the right side of the frame, his medium-short tousled dark brown wavy hair falling to the tops of his ears with a matte finish, slight flyaways, and an informal off-center part, while his serious, candid expression features relaxed eyebrows, closed neutral lips, and a gaze turned away toward the right. Seated in a lightly worn beige tubular bistro chair at an outdoor European sidewalk cafe, he is positioned behind a foreground black slatted folding table with X-legs holding a pristine clear glass latte with layered foam on a white saucer, a flat black smartphone, and a short water tumbler, all set over muted gray-beige grid-patterned floor tiles against a softly blurred, aged matte warm beige plaster facade with classical recessed paneling, horizontal molding, and a recessed wooden doorway. Soft, low-intensity overcast daylight from the front-left casts diffused ambient fill and short, deep black shadows beneath the table and within his coat folds, catching subtle highlights along his sunglasses, glassware, and table edge across a desaturated, monochromatic palette of charcoal black, warm taupe beige, muted slate gray, and warm amber accents that evokes a quiet, sophisticated urban mood. Captured straight-on in the style of minimalist European street editorial photography with an 85mm lens at f/2.8, ISO 400, and 1/250s, the realistic digital photograph features medium depth of field, slightly soft sharpness, lifted matte blacks, cool-neutral shadows, and light film grain, framed in a 3:4 vertical portrait aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/pictsbyai/status/2135288733322596701",
+      "image": "examples/photography/x-02391.webp"
+    },
+    {
+      "id": "x-02392",
+      "category": "Food & Drink",
+      "title": "Miniature Gingerbread Locomotive on Breakfast Table",
+      "model": "Midjourney",
+      "prompt": "a miniature Christmas locomotive built from dark gingerbread, cream royal icing, candied orange wheels and a tiny red marzipan chimney, pulling three biscuit wagons across an extravagant breakfast table with ivory china, red linen and a turquoise enamel coffee pot, wide table-level establishing view, the entire gingerbread train approaches a monumental croissant arch between an ivory plate and the towering turquoise coffee pot, long morning light catches sugar grains like snow and the red linen becomes a distant rolling landscape, 1950s illustrated food advertisement transformed into a spectacular edible miniature world, precise appetizing gouache, warm toasted browns, thick ivory icing and jewel-red preserves, glossy candied fruit and broad turquoise accents, convincing pastry texture, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 2/4\na miniature Christmas locomotive built from dark gingerbread, cream royal icing, candied orange wheels and a tiny red marzipan chimney, pulling three biscuit wagons across an extravagant breakfast table with ivory china, red linen and a turquoise enamel coffee pot, close side view of the locomotive rounding the curved rim of an open marmalade dish, its candied orange wheels and ivory icing rods clearly readable, a red preserve drop hangs from the spoon like a glowing signal and steam from the coffee pot crosses the warm background, 1950s illustrated food advertisement transformed into a spectacular edible miniature world, precise appetizing gouache, warm toasted browns, thick ivory icing and jewel-red preserves, glossy candied fruit and broad turquoise accents, convincing pastry texture, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 3/4\na miniature Christmas locomotive built from dark gingerbread, cream royal icing, candied orange wheels and a tiny red marzipan chimney, pulling three biscuit wagons across an extravagant breakfast table with ivory china, red linen and a turquoise enamel coffee pot, strict overhead view, two curved strips of candied orange peel form a railway loop around a dark coffee cup, the gingerbread train bridges the gap between a toast slice and an ivory saucer, cream icing dots mark the route across the red cloth in a bold clear graphic arrangement, 1950s illustrated food advertisement transformed into a spectacular edible miniature world, precise appetizing gouache, warm toasted browns, thick ivory icing and jewel-red preserves, glossy candied fruit and broad turquoise accents, convincing pastry texture, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 4/4\na miniature Christmas locomotive built from dark gingerbread, cream royal icing, candied orange wheels and a tiny red marzipan chimney, pulling three biscuit wagons across an extravagant breakfast table with ivory china, red linen and a turquoise enamel coffee pot, low frontal view as the whole train arrives beneath an ornate biscuit station canopy dusted with icing sugar, towers of shortbread and glazed red cherries rise behind the platform while the turquoise coffee pot glows far above, strong foreground locomotive and a generous warm edible skyline, 1950s illustrated food advertisement transformed into a spectacular edible miniature world, precise appetizing gouache, warm toasted browns, thick ivory icing and jewel-red preserves, glossy candied fruit and broad turquoise accents, convincing pastry texture, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/tisch_eins/status/2135269129745576196",
+      "image": "examples/food-drink/x-02392.webp"
+    },
+    {
+      "id": "x-02393",
+      "category": "Photography",
+      "title": "Warm Tea in Holiday-Decorated Shopping Arcade",
+      "model": "AI Image",
+      "prompt": "Serene portrait of a Japanese woman in emerald knit holding warm tea in a Christmas-decorated shopping arcade, red & gold ornaments, fairy lights, evergreen garlands, cinematic shallow depth of field",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/King4Prompts/status/2135262837270511636",
+      "image": "examples/photography/x-02393.webp"
+    },
+    {
+      "id": "x-02394",
+      "category": "Poster Design",
+      "title": "Korean Spring Aesthetic Scrapbook Collage Poster",
+      "model": "GPT Image 2.6",
+      "prompt": "Cute Korean spring aesthetic scrapbook poster, dreamy K-fashion portrait, soft blonde girl standing in a blooming flower garden, pastel blue sky background, cream floral blouse layered under a knitted ivory sweater vest, light blue high-waisted jeans, natural smile, glowing fair skin, soft makeup, cherry blossom trees, colorful spring flowers, cozy countryside garden, bright natural sunlight, kawaii doodle overlays, hand-drawn white hearts, smiley faces, stars, sparkles, rainbows, playful handwritten typography, polaroid photo frames, masking tape stickers, scrapbook collage layout, Pinterest aesthetic, Korean magazine editorial, cottagecore fashion, dreamy spring vibes, wholesome mood, soft pastel color palette, clean composition, aesthetic social media poster, ultra detailed, photorealistic, high quality, cute and charming atmosphere, subtle bokeh, lifestyle photography, Instagram reel cover, fashion moodboard, Y2K scrapbook design, white outline around subject, flower-themed decorations, 8k masterpiece",
+      "author": {
+        "name": "ZDuo.MoreAi",
+        "handle": "ZDuo_MoreAi",
+        "profile_url": "https://x.com/ZDuo_MoreAi"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/ZDuo_MoreAi/status/2135195116168167844",
+      "image": "examples/poster-design/x-02394.webp"
+    },
+    {
+      "id": "x-02395",
+      "category": "Illustration & 3D",
+      "title": "Colossal Starship Drifting Through Cosmic Nebula",
+      "model": "Grok Imagine Image",
+      "prompt": "宇宙探検：星雲と惑星が輝く広大な銀河に巨大宇宙船が浮かぶ、圧倒的な光景。",
+      "author": {
+        "name": "Yeti Images",
+        "handle": "Yeti_Images",
+        "profile_url": "https://x.com/Yeti_Images"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Yeti_Images/status/2135167184854782454",
+      "image": "examples/illustration-3d/x-02395.webp"
+    },
+    {
+      "id": "x-02396",
+      "category": "Photography",
+      "title": "Golden-Hour Snowy Evergreen Embroidered Shawl Editorial",
+      "model": "AI Image",
+      "prompt": "Candid cinematic fashion portrait of a joyful Mexican bride in white satin + embroidered rebozo, twirling among snowy Christmas trees at golden hour, string lights & red-gold ornaments, creamy bokeh.",
+      "author": {
+        "name": "Prompt King",
+        "handle": "King4Prompts",
+        "profile_url": "https://x.com/King4Prompts"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/King4Prompts/status/2135142759354744868",
+      "image": "examples/photography/x-02396.webp"
+    },
+    {
+      "id": "x-02397",
+      "category": "Illustration & 3D",
+      "title": "Minimalist Watercolor Snow-Covered Mountain Valley",
+      "model": "GPT Image 2.6",
+      "prompt": "Horizontal watercolour landscape on cold-pressed white paper with visible grain. A snow-covered mountain range stretches across the left half: the tallest peak with ink-dabbed ridges and dark crest marks, hazy blue-grey foothills fading into mist behind it. On the right middle ground a cluster of small cottages with thick snow-laden roofs, dark window dots and bare twisted trees, snow-dusted reeds along the bank; a second tiny hamlet far left dissolves in fog. A wide still river of pale grey-blue wash fills the foreground with horizontal white ripples, faint reflections of the roofs and a low snowy islet at lower left. Generous empty white paper along the top and bottom. Delicate Chinese ink-wash restraint, muted cool palette, soft paper texture, lots of negative space, no text, no letters, no signature, no seal, no watermark, no picture frame, no border, artwork fills the whole frame.",
+      "author": {
+        "name": "Viki",
+        "handle": "churvikv",
+        "profile_url": "https://x.com/churvikv"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/churvikv/status/2135107690229547058",
+      "image": "examples/illustration-3d/x-02397.webp"
+    },
+    {
+      "id": "x-02398",
+      "category": "Illustration & 3D",
+      "title": "Bubblegum-Pink Y2K Anime Fashion Illustration",
+      "model": "Seedream 5.0",
+      "prompt": "✨ MOESCAPE AI ✨\nSeedream 5.0\nIMAGE TO IMAGE + TEXT TO IMAGE\n\nPROMPT (English – 1500 characters):\n\nCreate a vibrant, stylish anime illustration of a fashionable anime girl posing confidently against a solid, bright bubblegum-pink background. Give her a trendy Y2K-inspired aesthetic with glossy fashion details, playful accessories, and a confident, effortlessly cool expression. Feature beautiful flowing hair with soft pastel highlights, large expressive eyes, delicate facial features, and polished makeup. Dress her in a fashionable modern outfit featuring a cropped top, stylish mini skirt, layered jewelry, colorful bracelets, statement earrings, chunky sneakers, and cute decorative accessories. Include playful details such as star-shaped hair clips, heart charms, pearl necklaces, phone accessories, and iridescent fabrics.\n\nArt style: High-quality anime illustration, crisp detailed line art, beautifully rendered expressive eyes, smooth cel shading, glossy highlights, vibrant pastel colors, polished skin rendering, and intricate clothing textures.\n\nUse a vertical 3:4 composition. Position the character prominently in the center, with a dynamic fashion-model pose and a slightly elevated camera perspective. Experiment with confident poses, playful hand gestures, and stylish selfie-inspired compositions.\n\nKeep the background minimal and completely pink to make the character, outfit, and accessories stand out. Use bright studio lighting, soft shadows, reflective highlights, and a glossy finish to create a vibrant pop-art atmosphere.\n\nMake the overall scene feel like a fashionable anime character photoshoot inspired by Y2K trends, kawaii streetwear, and modern social media aesthetics. Emphasize personality, fashion, vibrant colors, and eye-catching details.",
+      "author": {
+        "name": "Moescape AI",
+        "handle": "MoescapeAi",
+        "profile_url": "https://x.com/MoescapeAi"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/MoescapeAi/status/2135103919747448863",
+      "image": "examples/illustration-3d/x-02398.webp"
+    },
+    {
+      "id": "x-02399",
+      "category": "Illustration & 3D",
+      "title": "1950s Cherry-Red Convertible on Snowy Art Deco Avenue",
+      "model": "Midjourney",
+      "prompt": "Santa, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, low three-quarter exterior view, the red convertible stretches across the foreground beneath a tall illuminated department-store window, Santa stands beside the open driver's door loading one enormous cream gift box into the rear seat, chrome tail fins mirror the snow and street lamps, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 2/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, close waist-up view from the passenger seat, Santa laughs behind the huge ivory steering wheel as cold wind lifts the end of his red hat, wrapped parcels fill the rear seat and snowflakes streak past glowing shop windows, his face and ivory gloves remain the strong center, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 3/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, high oblique view above a snowy intersection, the long red car turns in a broad arc between two art deco buildings, its headlights describe warm cones and the chrome fins leave bright reflected curves in the wet road, Santa's red hat remains visible in the cream cabin, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 4/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, low full-body view beside the stopped convertible, Santa carries the enormous cream parcel up three snow-covered steps towards a warmly lit doorway where two adults wait, the parked red car fills the lower edge with a shining tail fin and soft golden interior light, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+      "author": {
+        "name": "TischEins",
+        "handle": "tisch_eins",
+        "profile_url": "https://x.com/tisch_eins"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/tisch_eins/status/2135087929772978212",
+      "image": "examples/illustration-3d/x-02399.webp"
+    },
+    {
+      "id": "x-02400",
+      "category": "UI & Graphic",
+      "title": "How Rain Forms Clean Three-Step Infographic",
+      "model": "Nano Banana 2.1",
+      "prompt": "A clean infographic card titled \"HOW RAIN FORMS\" with three labeled steps: EVAPORATION, CONDENSATION, PRECIPITATION. Simple icons, white background, cobalt accents, landscape layout.",
+      "author": {
+        "name": "Sparkian",
+        "handle": "SparkianAI",
+        "profile_url": "https://x.com/SparkianAI"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/SparkianAI/status/2135057723507015829",
+      "image": "examples/ui-graphic/x-02400.webp"
+    },
+    {
+      "id": "x-02401",
+      "category": "Photography",
+      "title": "Winter Knit Cardigan Catching Falling Snowflakes",
+      "model": "Nano Banana 3",
+      "prompt": "A young East Asian woman with long, wavy black hair and wispy bangs, gazing upward with a soft, dreamy expression and glossy coral lips. She wears a cream white oversized knit cardigan with wide sleeves and large front pockets, plus a chunky deep red waffle-knit scarf draped over her shoulders. One hand holds a white paper coffee cup, the other is extended palm-up to catch falling snow. She stands beside a lavishly decorated Christmas tree with red and gold baubles, candy canes, a big red velvet bow, and string lights. Warm amber glow from a café window and a round arched mirror in the background. Snowflakes falling across the frame, cozy winter Christmas atmosphere, soft film-like color grading, warm golden tones, shallow depth of field, Xiaohongshu-style lifestyle photography, portrait composition, 3:4 ratio, high detail, realistic.\n\nNegative prompt:\n\nblurry, distorted hands, extra fingers, deformed face, oversaturated, harsh lighting, low resolution, watermark, text artifacts, cartoon, plastic skin",
+      "author": {
+        "name": "Ziha",
+        "handle": "Ziha_ai",
+        "profile_url": "https://x.com/Ziha_ai"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Ziha_ai/status/2135038869859176772",
+      "image": "examples/photography/x-02401.webp"
+    },
+    {
+      "id": "x-02402",
+      "category": "Poster Design",
+      "title": "High-Contrast Serif Brushstroke Rose Visual Poster",
+      "model": "GPT Image 2",
+      "prompt": "最近，确实要送一束花给自己了\n累，心累\n\n不过也调整好了\n\n也祝朋友，喜欢美学的朋友们\n都能在乌云中咂摸出新的生机\n\n本组提示词：",
+      "author": {
+        "name": "小小东",
+        "handle": "xiaoxiaodong",
+        "profile_url": "https://x.com/xiaoxiaodong"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/xiaoxiaodong/status/2134978202846339441",
+      "image": "examples/poster-design/x-02402.webp"
+    },
+    {
+      "id": "x-02403",
+      "category": "Photography",
+      "title": "Alpine Resort Terrace Jet-Black Overcoat Editorial",
+      "model": "Nano Banana 3",
+      "prompt": "A man in a belted jet-black wool overcoat with an upturned collar and black leather gloves stands slightly right of center in a three-quarter profile facing left, his short-to-medium dark brown wavy hair falling to mid-ear and the nape in a messy, matte-finished textured cut with natural flyaways and no defined part. His brows are furrowed, his eyes squint slightly as he looks off to the left, and his mouth is neutral and slightly parted in a serious, confident expression, while his gloved left hand is raised to his chest, gripping the coat collar. He stands on a pristine outdoor alpine resort terrace beside a brushed stainless steel spa pool with rippling water and a clear glass railing framed in thin brushed metal, backed by a dense midground forest of dark green pines and rust-brown autumn larches rising into a steep, snow-dusted rocky mountain slope. Bright, highly directional natural sunlight from a 45-degree front-left angle sculpts his face and clothing with hard, warm light, casting deep black, sharply defined shadows across the back of his coat and the terrace while creating specular highlights on his cheekbone, nose, leather glove, and steel railing, balanced by subtle cool ambient fill from the snow and sky against a moderately saturated, high-contrast palette of jet black, deep forest green, rust brown, slate gray, and snow white. Captured as a realistic editorial digital photograph at eye level with an 85mm lens at f/4, ISO 100, and 1/1000s, the image features tack-sharp focus on the subject, a medium depth of field softly defocusing the alpine backdrop, crisp matte wool and glossy leather textures, and luxury winter fashion campaign styling with deep blacks and muted earth-tone grading, framed in a 3:4 vertical aspect ratio.",
+      "author": {
+        "name": "Picts by AI",
+        "handle": "pictsbyai",
+        "profile_url": "https://x.com/pictsbyai"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/pictsbyai/status/2134926345012703379",
+      "image": "examples/photography/x-02403.webp"
+    },
+    {
+      "id": "x-02404",
+      "category": "Illustration & 3D",
+      "title": "Blue Planet and Giant Starship in Dramatic Nebula",
+      "model": "GPT Image 2.5",
+      "prompt": "宇宙の果てに浮かぶ青い惑星と巨大な宇宙船、星雲の光がドラマチックに照らす壮大な光景。",
+      "author": {
+        "name": "Yeti Images",
+        "handle": "Yeti_Images",
+        "profile_url": "https://x.com/Yeti_Images"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Yeti_Images/status/2134446183409926343",
+      "image": "examples/illustration-3d/x-02404.webp"
+    },
+    {
+      "id": "x-02405",
+      "category": "Illustration & 3D",
+      "title": "Contemporary Ink and Gouache Coffee Editorial Illustration",
+      "model": "GPT Image 2.5",
+      "prompt": "A stylish young woman with short messy black hair and vintage oval glasses, wearing an oversized mustard-yellow sweatshirt and charcoal cargo pants. She holds a takeaway coffee cup in one hand, standing casually with a playful confident smile.\n\nContemporary fashion illustration mixed with graphic novel artwork, expressive dark ink outlines, visible gouache brush strokes, rough paper texture, imperfect handmade finish. Muted turquoise background with distressed paint marks. Warm soft lighting, bold contrasting colors, vertical three-quarter portrait, modern editorial art style.\n\nNegative prompt: photorealism, 3D, anime, plastic skin, extra fingers, distorted face, text, logos, watermark.",
+      "author": {
+        "name": "Cherry",
+        "handle": "hey_am_cherry",
+        "profile_url": "https://x.com/hey_am_cherry"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/hey_am_cherry/status/2134146527895716025",
+      "image": "examples/illustration-3d/x-02405.webp"
+    },
+    {
+      "id": "x-02406",
+      "category": "Photography",
+      "title": "Emerald Velvet and Gold Embroidery Heritage Portrait",
+      "model": "GPT Image",
+      "prompt": "Create an original, ultra-photorealistic luxury fantasy fashion portrait of a beautiful adult woman with fair skin, delicate facial features, captivating hazel-brown eyes, naturally pink lips, and long, softly wavy dark brown hair. She poses gracefully in a three-quarter side profile, looking toward the camera with a calm, elegant expression.\n\nShe wears a luxurious deep emerald-green velvet dress featuring intricate golden floral embroidery, delicate beadwork, and shimmering embellishments. The dress is modest and fully covered, with a high neckline, covered shoulders, back, chest, and waist, without revealing skin in these areas.\n\nAdorn her with exquisite emerald and gold earrings, pearl jewelry, an elegant forehead ornament, and a delicate golden face veil with fine dangling chains and tiny pearls. A flowing, translucent ivory-gold head veil with intricate floral embroidery drapes gracefully over her hair.\n\nSoft beige blurred background, warm golden lighting, realistic natural skin texture, subtle makeup, royal elegance, cinematic depth of field, professional luxury fashion photography, 85mm portrait lens, sharp facial details, rich emerald and gold color contrast, ultra-detailed fabric textures, natural beauty, photorealistic, 8K quality, vertical portrait, aspect ratio 4:5.",
+      "author": {
+        "name": "Letty",
+        "handle": "LettyVesper",
+        "profile_url": "https://x.com/LettyVesper"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/LettyVesper/status/2130513216933675355",
+      "image": "examples/photography/x-02406.webp"
+    },
+    {
+      "id": "x-02407",
+      "category": "Photography",
+      "title": "Golden-Hour Mediterranean Cliffside Stone Terrace",
+      "model": "ChatGPT Image 2",
+      "prompt": "A dreamy Mediterranean coastal scene at golden hour featuring a stylish young woman in a soft pink floral two-piece dress with a flowing sheer shawl, standing on a rustic stone terrace overlooking crystal-clear turquoise water. Colorful cliffside houses, blooming flowers, dramatic mountains, and a distant sailboat create a luxurious travel atmosphere. Warm cinematic sunlight, soft breeze moving her hair and dress, ultra-realistic, elegant fashion photography, natural skin tones, shallow depth of field, vibrant colors, high detail, premium travel aesthetic, 8K, serene, peaceful, luxury lifestyle",
+      "author": {
+        "name": "HiBå🫰",
+        "handle": "Its_shah2i0",
+        "profile_url": "https://x.com/Its_shah2i0"
+      },
+      "type": "image",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Its_shah2i0/status/2072262178887885055",
+      "image": "examples/photography/x-02407.webp"
+    },
+    {
+      "id": "x-02408",
+      "category": "Video",
+      "title": "Pixar-Style 3D Animated Home Comedy Short",
+      "model": "Seedance 2.5",
+      "prompt": "Create a 60-second high-quality cinematic 3D animated comedy short film featuring two main characters.\n\nCHARACTERS:\n\n1. A beautiful blonde young woman with a high messy bun hairstyle, wearing a golden decorative headband, a fitted blue-grey top and dark blue jeans.\n2. A chubby, middle-aged man with thick brown hair, a full dark beard, expressive eyebrows and big cartoon eyes. He initially wears dark work overalls and later a red-and-black checkered shirt.\n\nSCENE 1 – THE ENCOUNTER:\nShow the blonde woman walking through a beautifully designed, warm-lit modern interior. She approaches a mirror while the bearded man unexpectedly appears behind her. Use expressive facial reactions and cinematic close-up shots.\n\nSCENE 2 – THE MIRROR MOMENT:\nShow both characters looking at each other through a large illuminated bathroom mirror. The woman reacts with surprise and curiosity. The man looks confused and slightly nervous. Include detailed reflections and natural character movements.\n\nSCENE 3 – THE COMEDY:\nThe woman raises her hands dramatically while looking into the mirror. The man watches her with exaggerated facial expressions. Use funny gestures, expressive eyes and smooth animated body movements.\n\nSCENE 4 – THE FOOD SURPRISE:\nCut to a warm, beautifully decorated living room. The bearded man enters carrying a plate of delicious food. The woman reacts dramatically as something unexpected happens and food or dishes fall onto the floor.\n\nSCENE 5 – THE REACTION:\nShow the woman looking shocked with her hands near her chest. The man stands nearby holding his food plate, looking confused and surprised. Use alternating close-ups of their facial expressions.\n\nSCENE 6 – THE FINAL COMEDY:\nThe man now wears a red-and-black checkered shirt and stands beside the blonde woman. He holds a smartphone and interacts with her. Both characters exchange funny expressions and gestures. End with a dramatic close-up of the man's surprised face.\n\nVISUAL STYLE:\nPremium 3D animated movie quality, Pixar-inspired character design, highly detailed facial expressions, realistic fabric textures, warm cinematic lighting, beautiful interior environments, smooth character animation, expressive eyes, depth of field, cinematic camera movements, professional rendering, vibrant yet natural colors.\n\nFORMAT:\nVertical 9:16, cinematic storytelling, consistent character identities, smooth scene transitions, high-quality 3D animation, 60 seconds total duration.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2135563993268011491",
+      "image": "examples/video/x-02408.webp"
+    },
+    {
+      "id": "x-02409",
+      "category": "Video",
+      "title": "Chinese Ink-Wash Koi Fish Jumping from Celadon Cup",
+      "model": "Seedance 2.5 Flash",
+      "prompt": "10 秒 16:9 横屏 720p，一镜到底无硬切的中国水墨矿物颜料 2D 动画短片，绘制在纹理清晰的米白色生宣纸上。细腻墨线、清透青绿与朱砂水墨晕染，宣纸纤维全程可见，灵动流畅的东方绘本动画质感。\n\n核心设定：一只小巧圆润的原创朱砂白锦鲤，尾鳍如轻纱般舒展。画外一只真实的手执狼毫毛笔不断入画，每一笔落墨都瞬间化作鲜活流动的动画元素。\n\n0–3 秒（落笔初醒）：生宣纸中央绘着一只素雅青瓷茶杯，小锦鲤在杯口涟漪间安静盘旋。狼毫毛笔入画，在杯沿轻点一抹金墨星光，星光瞬间化作萤火飘落水面，锦鲤灵巧甩尾跃出杯口追逐金光。\n\n3–7 秒（墨竹成溪）：毛笔顺势扫出大片青绿竹林与蜿蜒墨色溪流，墨迹在宣纸上自然洇开并瞬间立体流动。小锦鲤在半透明墨溪中穿梭跃动，笔尖点出的几片朱砂落花随风飘起，擦过鱼尾泛起细碎水花。\n\n7–10 秒（山水定格）：镜头随锦鲤轻盈拉远，整幅生宣画卷铺展出远山云雾与青竹溪谷，锦鲤在画面中央优雅回旋，水面涟漪与墨雾缓缓流动，配以清脆笔尖擦纸声、细微水滴声与古琴泛音收尾。无文字、无署名、无水印。",
+      "author": {
+        "name": "Andy",
+        "handle": "Andy4aicreate",
+        "profile_url": "https://x.com/Andy4aicreate"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Andy4aicreate/status/2135487369050513729",
+      "image": "examples/video/x-02409.webp"
+    },
+    {
+      "id": "x-02410",
+      "category": "Video",
+      "title": "Warm Desk Lamp Slicing Through Dark Library",
+      "model": "Seedance 2.6",
+      "prompt": "00:00 — Warm desk lamp slicing through a dark library, towering stacks of paper.\n00:04 — Close-up: glasses catching the glow, chin on hand, brows furrowed in thought.\n00:10 — Pull back as she flips a page and goes right back to writing.",
+      "author": {
+        "name": "Carolina Delgado",
+        "handle": "carolletta",
+        "profile_url": "https://x.com/carolletta"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/carolletta/status/2135450049903472838",
+      "image": "examples/video/x-02410.webp"
+    },
+    {
+      "id": "x-02411",
+      "category": "Video",
+      "title": "Roast Turkey Slowly Browning Through Oven Window",
+      "model": "Minimax H3",
+      "prompt": "Only its skin changes, browning slowly from the top down. Duration: 15s. Camera: locked, through the oven window.",
+      "author": {
+        "name": "Glenn Williams",
+        "handle": "GlennHasABeard",
+        "profile_url": "https://x.com/GlennHasABeard"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/GlennHasABeard/status/2135417579455848508",
+      "image": "examples/video/x-02411.webp"
+    },
+    {
+      "id": "x-02412",
+      "category": "Video",
+      "title": "White and Black Crows on Snowy Pine Beach at Sunrise",
+      "model": "Grok Imagine",
+      "prompt": "A white crow and a black crow sit on a snowy pine beach red and green Christmas ball decorations sunrise coming over snow topped mountains",
+      "author": {
+        "name": "Lindy Hawkinson",
+        "handle": "HawkinsonLindy",
+        "profile_url": "https://x.com/HawkinsonLindy"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/HawkinsonLindy/status/2135364295169065468",
+      "image": "examples/video/x-02412.webp"
+    },
+    {
+      "id": "x-02413",
+      "category": "Video",
+      "title": "3D Futuristic AI Robotic Football Stadium Match",
+      "model": "HappyWan",
+      "prompt": "Create a 30-seconds spectacular ultra-realistic 3D AI robotic football match inside a massive professional football stadium at night.\n\nScene 1 (0–5 seconds): Stadium Introduction\nStart with a breathtaking aerial drone shot of a huge football stadium filled with thousands of cheering spectators. Two teams of humanoid AI robots stand in formation on opposite sides of the football pitch. One team features metallic silver and blue robotic armor, while the opposing team wears metallic red and black armor. Bright stadium floodlights illuminate the entire field.\n\nScene 2 (5–10 seconds): Match Begins\nCut to cinematic close-up shots of futuristic humanoid robots with glowing LED eyes and highly detailed mechanical bodies. The referee starts the match. Robots begin running across the pitch with realistic mechanical movements.\n\nScene 3 (10–17 seconds): Intense Football Action\nThe blue robotic team takes control of the ball. One athletic blue robot dribbles the football at incredible speed while red robotic defenders chase him. Show realistic footwork, quick passing, powerful running and dynamic tracking camera movements.\n\nScene 4 (17–24 seconds): Goal Attack\nThe blue striker approaches the penalty area, controls the football and takes a powerful shot toward the goal. The red robotic goalkeeper reacts instantly and dives dramatically to save the ball. Capture the action from a low-angle cinematic camera near the goalpost.\n\nScene 5 (24–30 seconds): Epic Victory\nThe football enters the net. The blue robotic team celebrates with energetic robotic victory movements. Show the goalkeeper lying on the ground, blue teammates running together, and a dramatic wide-angle stadium shot with thousands of spectators cheering.\n\nVisual Quality: Photorealistic 3D CGI, futuristic humanoid robots, metallic armor reflections, realistic football physics, professional football stadium, cinematic camera tracking, dramatic slow motion, realistic grass particles, detailed mechanical joints, atmospheric lighting, Hollywood-level VFX, 4K ultra HD.\n\nConsistency Rules: Maintain identical robot designs, team colors and stadium throughout the video. Natural football movements, realistic ball interactions, smooth transitions, no human players, no cartoon style, no distorted robots, no flickering, no watermark.",
+      "author": {
+        "name": "Ali",
+        "handle": "CodesWithAli",
+        "profile_url": "https://x.com/CodesWithAli"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/CodesWithAli/status/2135321952206360739",
+      "image": "examples/video/x-02413.webp"
+    },
+    {
+      "id": "x-02414",
+      "category": "Video",
+      "title": "Surreal Iced Coffee Super-Speed City Comedy",
+      "model": "Seedance 2.6",
+      "prompt": "A hilarious surreal cinematic comedy scene featuring a beautiful young Asian woman wearing a white oversized sweater and light-colored trousers, walking through a busy Japanese shopping street while holding a large iced coffee. She checks her wristwatch, takes a sip of her coffee, and suddenly her face transforms into an exaggerated funny expression with an enormous smile and comically stretched facial features. She starts moving at incredible speed through the city streets, creating a spectacular motion-blur effect. In a series of unexpected surreal moments, she jumps through busy pedestrian crossings, flies past colorful shops, and moves between green city buses and orange taxis. The scene transitions to her enjoying her coffee peacefully inside a city bus. Funny facial expressions, unexpected transformations, fast-paced comedy, creative camera angles, realistic urban environment, smooth character animation, cinematic motion blur, photorealistic 3D VFX, vibrant daylight, 4K quality.",
+      "author": {
+        "name": "Kami AI",
+        "handle": "Aiwithkami",
+        "profile_url": "https://x.com/Aiwithkami"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Aiwithkami/status/2135312422126678039",
+      "image": "examples/video/x-02414.webp"
+    },
+    {
+      "id": "x-02415",
+      "category": "Video",
+      "title": "Two Sorcerers Epic Ancient Kingdom Fantasy Battle",
+      "model": "Gemini Hydrogen",
+      "prompt": "Create a photorealistic, live-action Hollywood fantasy battle featuring two powerful adult male sorcerers.\n\n**CHARACTER CONSISTENCY:**\n- THE LIGHTBRINGER: Charismatic adult male, sophisticated dark battle outfit with golden details, brilliant golden-white magical energy.\n- THE SHADOW KING: Imposing adult male, black battle outfit, crimson and dark-violet magical energy.\n\nBoth characters must maintain identical faces, hairstyles, outfits and body proportions throughout both parts.\n\n**SCENE 1 (0–3 SECONDS): THE ARRIVAL**\n\nAn enormous ancient kingdom surrounded by towering mountains and stormy skies. The camera glides dramatically toward two sorcerers standing opposite each other on a destroyed battlefield. Their clothes move in powerful supernatural winds. Golden and crimson particles begin gathering around their hands.\n\n**SCENE 2 (3–6 SECONDS): FIRST COLLISION**\n\nThe Shadow King launches a devastating crimson magical blast. The Lightbringer instantly creates a brilliant golden shield. Both forces collide with an enormous explosion of light. A powerful shockwave cracks the ancient stone battlefield and sends debris flying.\n\n**SCENE 3 (6–10 SECONDS): THE FIRST FIGHT**\n\nBoth sorcerers teleport toward each other and exchange spectacular magical attacks. The camera tracks their movements dynamically. They collide mid-air in a massive burst of golden and crimson energy.\n\nEnd with both characters suspended momentarily in the explosion of magical energy.\n\n**MUSIC:** Original epic Hollywood orchestral soundtrack, deep cinematic brass, haunting choir, thunderous percussion and powerful strings. Build musical tension throughout the sequence.\n\n**VISUAL QUALITY:** IMAX-inspired cinematography, photorealistic human characters, ARRI Alexa 65 visual aesthetics, realistic CGI, volumetric lighting, detailed textures, natural motion blur and cinematic colour grading.\n\n**ENDING TRANSITION:** End on the expanding golden-crimson energy collision. Part 2 must continue from this exact moment.\n\nExactly 10 seconds. 16:9. 24 FPS. No subtitles, no logos, no cartoon effects, no character changes.\n\n# THE ETERNAL WAR — PART 2: THE GODLIKE CLIMAX\n### 10-SECOND HOLLYWOOD FANTASY FINALE\n\n**CONTINUITY IS ABSOLUTE:**\n\nContinue directly from Part 1's final frame. Use exactly the same two adult male sorcerers, identical faces, hairstyles, outfits, magical colours and ancient kingdom environment. No redesigns or character substitutions.\n\n**SCENE 1 (0–3 SECONDS): THE WORLD BREAKS**\n\nThe golden and crimson energy collision expands violently. Both sorcerers land on opposite sides of the battlefield. The Shadow King raises both hands and summons a gigantic crimson vortex in the sky. Lightning tears across the clouds. Massive rocks rise into the air.\n\n**SCENE 2 (3–7 SECONDS): THE FINAL POWER**\n\nThe Lightbringer channels enormous golden-white energy through his body. Both characters unleash their ultimate magical abilities simultaneously. Their powers collide in the centre of the battlefield.\n\nThe camera circles around them as a gigantic shockwave tears through the ancient ruins. Spectacular cinematic lighting, realistic debris simulation and breathtaking slow motion.\n\n**SCENE 3 (7–10 SECONDS): THE ICONIC ENDING**\n\nAt the peak of the explosion, all sound suddenly disappears.\n\nThe dust slowly clears. The Lightbringer stands alone in the middle of the destroyed battlefield. Golden magical particles drift through the air. The camera slowly pushes toward his intense face.\n\nOne final deep orchestral impact.\n\nCUT TO BLACK.\n\n**ORIGINAL BACKGROUND MUSIC:**\n\nContinue the exact musical theme from Part 1. Deliver a massive orchestral crescendo during the final collision, sudden silence before the reveal and one unforgettable cinematic bass impact at the end.",
+      "author": {
+        "name": "Aaqib ali",
+        "handle": "AaqibVx",
+        "profile_url": "https://x.com/AaqibVx"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/AaqibVx/status/2135266842646282608",
+      "image": "examples/video/x-02415.webp"
+    },
+    {
+      "id": "x-02416",
+      "category": "Video",
+      "title": "3D Animated Royal Restaurant Family Dinner Scene",
+      "model": "Seedance 2.5",
+      "prompt": "Create a beautiful 3D animated romantic family dinner scene in a luxurious royal restaurant. A young handsome man with curly dark hair wearing a navy blue suit sits beside a beautiful young woman with long curly brown hair wearing an elegant cream dress. Two adorable children sit with them at a beautifully decorated dining table filled with delicious food, flowers, candles, and elegant tableware.\n\nThe restaurant features a magnificent crystal chandelier, warm golden lighting, luxurious interiors, and romantic floral decorations.\n\nScene progression:\n\n1. Begin with a wide cinematic shot showing the entire family enjoying dinner together.\n2. Show the young man smiling warmly at the woman while enjoying his meal.\n3. Cut to a beautiful woman sitting separately at another table, wearing an elegant black off-shoulder dress, holding her smartphone.\n4. Show her looking at her phone, smiling mysteriously, and making a phone call.\n5. Return to the family table, showing the curly-haired woman looking down while the little child sits beside her.\n6. End with the young man leaning closer to his partner, sharing a sweet romantic moment.\n\nVisual style: Premium Pixar-inspired 3D animation, adorable expressive characters, highly detailed facial expressions, realistic curly hair, cinematic camera movements, soft depth of field, warm golden lighting, luxurious atmosphere, smooth character animation, vibrant colors, ultra-detailed 4K quality.\n\nMaintain consistent character appearances, outfits, hairstyles, and facial features throughout the entire video. Vertical 9:16 aspect ratio.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2135204728950972554",
+      "image": "examples/video/x-02416.webp"
+    },
+    {
+      "id": "x-02417",
+      "category": "Video",
+      "title": "Luxury Pink and Black Ski Goggles Commercial Reveal",
+      "model": "Seedance 2.0",
+      "prompt": "A premium cinematic product advertisement featuring elegant pink and black ski goggles. Luxury pink packaging slowly opens, revealing a sleek protective case and stylish goggles. Smooth floating product shots, dramatic close-ups of reflective lenses, soft pink lighting, glossy black background, elegant transitions, realistic textures, high-end commercial aesthetic, 4K quality, smooth camera movements.",
+      "author": {
+        "name": "Rubi",
+        "handle": "AIwithRubii",
+        "profile_url": "https://x.com/AIwithRubii"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/AIwithRubii/status/2135071854062895159",
+      "image": "examples/video/x-02417.webp"
+    },
+    {
+      "id": "x-02418",
+      "category": "Video",
+      "title": "Stone Bridge Over Creek Yellow Parasol Rescue",
+      "model": "Grok Imagine",
+      "prompt": "Stone bridge over creek lady in yellow summer gown yellow parasol walking over bridge drips yellow parasol in water man in suit top hat and walking stick picks parasol out of water the walking stick",
+      "author": {
+        "name": "Lindy Hawkinson",
+        "handle": "HawkinsonLindy",
+        "profile_url": "https://x.com/HawkinsonLindy"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/HawkinsonLindy/status/2134982819155956006",
+      "image": "examples/video/x-02418.webp"
+    },
+    {
+      "id": "x-02419",
+      "category": "Video",
+      "title": "Early-2000s Korean MiniDV Neighborhood Flower Market Vlog",
+      "model": "Seedance 2.6",
+      "prompt": "Seedance 2.6 makes every little moment feel real .\n\nPrompt \n\nCreate a 30-second ultra-realistic early-2000s Korean MiniDV vlog featuring a cheerful young Korean woman in her early 20s exploring a traditional neighborhood flower market on a bright spring morning.\n\nMAIN CHARACTER: Young Korean woman with long dark-brown wavy hair and soft bangs, wearing a cream knit top, sage-green cardigan, white mini skirt, white ankle socks, beige vintage sneakers, and a small brown crossbody bag. Maintain identical face, hairstyle, outfit, and accessories throughout.\n\nSEQUENCE:\n\n* 0–5s: She enters the colorful flower market, smiles at the camera, and smells a pink tulip.\n\n* 5–10s: She examines tiny plants and accidentally gets a falling flower on her head, bursting into laughter.\n\n* 10–16s: An elderly florist prepares a colorful bouquet. She receives it and playfully hides half her face behind the flowers.\n\n* 16–22s: Flower petals blow across the walkway. She tries to catch them, then greets a fluffy white dog sniffing her bouquet.\n\n* 22–26s: She sits on a wooden bench holding her bouquet while her friend takes a disposable-camera photograph.\n\n* 26–30s: She waves goodbye to the florist, but a loose flower falls into her open bag. She notices it and laughs at the camera.\n\nVISUAL STYLE: Authentic 2003 Korean MiniDV home-video footage, handheld camera, imperfect framing, natural camera shake, occasional autofocus, faded colors, digital noise, motion blur, and realistic exposure. Nostalgic consumer-camcorder appearance, not polished cinematic footage.\n\nAUDIO: Natural Korean market conversations, birds, footsteps, flower wrapping, wind, and genuine laughter. No music or narration.\n\nTECHNICAL: Exactly 30 seconds, 16:9 horizontal, 24 FPS. Photorealistic textures, natural expressions, realistic movements, and consistent character identity. No subtitles, logos, or watermarks.",
+      "author": {
+        "name": "Simply Ray",
+        "handle": "kingofdairyque",
+        "profile_url": "https://x.com/kingofdairyque"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/kingofdairyque/status/2134883088169656474",
+      "image": "examples/video/x-02419.webp"
+    },
+    {
+      "id": "x-02420",
+      "category": "Video",
+      "title": "Rain-Soaked Neon Intersection Cybernetic Oni Samurai Duel",
+      "model": "Wan 3.0",
+      "prompt": "Hyper realistic dark sci-fi action sequence set in a rain soaked neon Times Square style intersection at night, filled with yellow cabs, glowing billboards wet asphalt reflections and crowds holding umbrellas begin with pedestrians scattering in panic as a hooded reaper like entity wrapped in tattered black robes and metallic chains lashes out across the street followed by a cybernetic oni samurai warrior in battle scarred white red and black armor with glowing horned mask and twin blades vaulting between yellow taxis Escalate into high speed choreographed melee combat the reaper sweeps a glowing fiery-orange energy arc across water puddles while the oni-samurai flips overhead close up sparks erupt as a katana clashes against a chain-wrapped polearm; a storefront glass window shatters outward, sending mannequins and water crashing onto the sidewalk both fighters launch mid-air in front of a massive neon pink billboard before landing in a neon magenta shockwave and slashing across wet pavement. Continue with intense close-up blade parries, glowing orange and blue white energy slashes leaving an X-shaped mark across the reaper's chest and macro slow motion embers, shattered dark debris, and metallic reflections around the blade edge. Conclude as the cybernetic oni-samurai stands victorious with katana drawn in the pouring rain while the defeated hooded reaper collapses into tattered cloth and chains on the crosswalk, police lights flickering in the background behind stunned onlookers. Shot on 35mm cinema camera, dynamic whip-pans, slow-motion speed ramps, volumetric rain, lens flares, crisp VFX sparks, photorealistic textures, 24fps.",
+      "author": {
+        "name": "Lavinia",
+        "handle": "laviniavelle",
+        "profile_url": "https://x.com/laviniavelle"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/laviniavelle/status/2134874364294107209",
+      "image": "examples/video/x-02420.webp"
+    },
+    {
+      "id": "x-02421",
+      "category": "Video",
+      "title": "Cozy Winter Cabin Fireplace 3D Animated Short",
+      "model": "Seedance 2.5",
+      "prompt": "Create a heartwarming, cinematic 3D animated short film in vertical 9:16 format, featuring a young man and a mysterious blue-skinned girl.\n\nScene 1: Inside a cozy wooden cabin on a cold winter night, a young man wearing a black sweater stands near a window, holding a white coffee mug. He notices a blue-skinned girl outside in the snow, wearing a red winter jacket. She looks extremely cold.\n\nScene 2: The young man opens the door and welcomes the freezing girl inside. He gently helps her warm up using a hair dryer. Show close-up shots of her blue face, expressive eyes, and shivering body.\n\nScene 3: The girl sits on a comfortable sofa, crossing her arms because she is still freezing. The young man brings her warm clothes, soft pink slippers, and a cozy blanket.\n\nScene 4: He carefully wraps the girl in a large beige blanket and helps her get comfortable near a glowing fireplace. The warm orange firelight contrasts beautifully with her icy blue skin.\n\nScene 5: The young man kneels beside her, gently warms her hands and takes care of her. Show emotional close-up shots, soft facial expressions, and natural body movements.\n\nFinal Scene: The girl finally feels warm and happy. She gently embraces the young man. Both share a sweet, emotional hug in front of the fireplace.\n\nVisual Style: High-quality Pixar-inspired 3D animation, adorable character designs, expressive facial emotions, realistic fabric textures, detailed wooden cabin interior, cinematic lighting, warm fireplace glow, beautiful winter atmosphere, smooth character animation, professional camera movements, shallow depth of field, 4K quality.\n\nMaintain consistent character appearance, clothing, facial features, and blue skin tone throughout all scenes. No character morphing, no random scene changes, no subtitles, no text, no watermark.",
+      "author": {
+        "name": "Zarnab Ai",
+        "handle": "Zarnab_with_Ai",
+        "profile_url": "https://x.com/Zarnab_with_Ai"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Zarnab_with_Ai/status/2134841086023803089",
+      "image": "examples/video/x-02421.webp"
+    },
+    {
+      "id": "x-02422",
+      "category": "Video",
+      "title": "Jungle Hut Child and Black Panther 3D Fantasy Short",
+      "model": "AI Video",
+      "prompt": "Create a cinematic, ultra-realistic 3D animated fantasy short film featuring a little child and a giant black panther in a mysterious jungle\nA young child is sleeping peacefully inside a small jungle hut at night. A mysterious black panther with glowing amber eyes silently appears near the window.\n\nThe child wakes up and notices the dangerous panther. The child becomes frightened and runs outside into the dark jungle.\n\n Show an intense close-up of the panther's glowing golden eyes, followed by the panther moving silently through the moonlit forest.\n\n The child gets lost in the jungle near a mysterious volcanic mountain. The panther approaches slowly, creating suspense and tension.\n\nSuddenly, the panther discovers the frightened child and surprisingly protects the child instead of attacking.\n\n Show an emotional moment where the child and the panther develop a beautiful friendship. The child gently approaches the panther, and the panther shows affection.\n\nFinal Scene: The child and the panther stand together in a beautiful jungle landscape with a glowing volcano in the background during sunset.\n\nVisual Style: High-quality cinematic 3D animation, realistic animal fur, expressive characters, detailed jungle environment, dramatic lighting, glowing amber eyes, emotional storytelling, smooth character movements, realistic physics, atmospheric fog, beautiful color grading, and professional animated movie quality.\n\nCamera: Cinematic close-ups, wide establishing shots, smooth tracking shots, dramatic transitions, and emotional facial expressions.\n\nQuality: Ultra-realistic 3D animation, 4K, 9:16 vertical format, 24 FPS, professional cinematic storytelling.",
+      "author": {
+        "name": "Aiza",
+        "handle": "AizaAi12",
+        "profile_url": "https://x.com/AizaAi12"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/AizaAi12/status/2134831890305798549",
+      "image": "examples/video/x-02422.webp"
+    },
+    {
+      "id": "x-02423",
+      "category": "Video",
+      "title": "Classic 1990s Hand-Drawn Anime Mecha Battle Under Full Moon",
+      "model": "HappyWan",
+      "prompt": "45-Second Classic 90s Anime Mecha Battle | HappyWan\n\nCreate a 45-second cinematic video in classic 1990s Japanese anime style, featuring traditional hand-drawn animation, detailed ink outlines, cel-shaded colouring and dramatic painted backgrounds.\n\nScene 1 (0–8s): A futuristic city at night beneath a massive full moon. Heavy rain covers the streets. Two enormous mecha robots face each other: one dark red with demonic horns and glowing red cracks, the other blue and white with a flowing mechanical cape and a glowing blue energy sword.\n\nScene 2 (8–17s): The red mecha charges forward and attacks. The blue warrior blocks with its sword, creating a massive explosion of sparks, glowing energy and water splashing across the street. Use dynamic camera angles and dramatic anime speed lines.\n\nScene 3 (17–24s): Cut to close-ups inside both cockpits, showing determined pilot eyes, flashing warning lights, moving controls and glowing holographic displays.\n\nScene 4 (24–37s): An intense battle unfolds as both robots exchange powerful attacks. The red mecha swings its claws while the blue warrior dodges and counterattacks with its energy sword. Buildings shake, debris flies and explosions illuminate the rainy streets.\n\nScene 5 (37–45s): Both mechas prepare their ultimate attacks and collide in a spectacular red-and-blue energy explosion beneath the full moon. End with their silhouettes emerging through smoke and falling rain.\n\nVisual direction: Fluid hand-drawn 2D animation, authentic vintage 90s anime aesthetics, consistent robot designs, expressive pilot close-ups, cinematic camera movements, dramatic lighting, detailed mechanical movement and epic orchestral synth music. Avoid photorealism, modern CGI appearance, character inconsistencies, text and watermarks.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2134716332751135159",
+      "image": "examples/video/x-02423.webp"
+    },
+    {
+      "id": "x-02424",
+      "category": "Video",
+      "title": "Glamorous Midnight Cabaret Stage Concert Performance",
+      "model": "Kling 4.5 Preview",
+      "prompt": "Create a 45-second photorealistic live-action concert performance featuring a stylish young adult Asian woman performing confidently on an elegant theatrical stage.\n\nCHARACTER AND WARDROBE\n\nShe wears a sleek black fitted bodysuit with matching shorts, elegant stage footwear and subtle sparkling accessories. Her hair is beautifully styled, and her makeup is polished but natural. She holds a professional wireless microphone in one hand and a dramatic red feather fan in the other.\n\nSTAGE ENVIRONMENT\n\nA luxurious performance stage featuring a glowing marquee backdrop, deep purple and magenta spotlights, subtle atmospheric haze and warm golden stage lights. The stage floor reflects the coloured lighting. The overall atmosphere is glamorous, dramatic and energetic.\n\nPERFORMANCE SEQUENCE\n\n0–10 SECONDS — THE INTRODUCTION\n\nBegin with a full-body wide shot. She stands confidently at the centre of the stage, holding the microphone near her mouth. Purple spotlights illuminate her silhouette. She begins singing while gently swaying to the rhythm, lifting the red feather fan with a graceful movement.\n\n10–20 SECONDS — BUILDING THE PERFORMANCE\n\nThe camera slowly moves closer into a medium-full shot. She takes a few elegant steps across the stage, turns slightly toward the audience and performs expressive hand gestures while singing. The red feathers move naturally as she raises and lowers the fan.\n\n20–30 SECONDS — THE HIGHLIGHT\n\nThe lighting becomes more dramatic, with purple spotlights sweeping across the background. She performs a graceful half-turn, briefly extends the feather fan outward and brings the microphone closer for a powerful vocal moment. Her facial expressions remain confident and engaging.\n\n30–40 SECONDS — THE STAGE MOMENT\n\nCut to a slightly angled medium shot. She moves toward the front of the stage, smiles subtly and performs a small rhythmic dance movement. The marquee lights glow behind her while the feather accessory catches the coloured stage lighting.\n\n40–45 SECONDS — THE FINAL POSE\n\nReturn to a full-body composition. She finishes the musical phrase, lowers the microphone slightly and raises the red feather fan beside her shoulder. She holds a confident final pose as the purple spotlights brighten behind her.\n\nCAMERA DIRECTION\n\nBegin with a full-body wide shot, gradually move into medium framing, include a few clean cinematic angle changes and finish with a full-body stage composition. Smooth controlled camera movement, realistic focus, natural motion blur and no excessive zooming.\n\nAUDIO AND PERFORMANCE\n\nOriginal musical accompaniment with a glamorous theatrical lounge-pop atmosphere. Natural-looking singing performance, believable mouth movements, subtle audience ambience and expressive stage presence.\n\nVISUAL QUALITY AND CONTINUITY\n\nUltra-photorealistic live-action cinematography, realistic human anatomy, natural skin texture, detailed red feathers, accurate hand movements, realistic clothing physics and dramatic concert lighting.\n\nMaintain exactly the same performer, face, hairstyle, outfit, microphone and feather accessory throughout all shots. Her movements must remain fluid and physically believable.\n\nAvoid repetitive swaying, frozen expressions, exaggerated dancing, distorted fingers, duplicate performers, abrupt camera jumps or artificial-looking movement.\n\nOVERALL FEEL: An elegant, glamorous midnight cabaret performance captured like a high-quality live concert recording. Every section should introduce a fresh movement, expression or lighting variation.",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "profile_url": "https://x.com/Goodmanprotocol"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Goodmanprotocol/status/2134664373356650588",
+      "image": "examples/video/x-02424.webp"
+    },
+    {
+      "id": "x-02425",
+      "category": "Video",
+      "title": "Winter Solo Travel Vlog Across Festive London",
+      "model": "Seedance 2.5",
+      "prompt": "SCENE CONTEXT\n30-sec solo travel vlog, London, late December. Upbeat, cozy, festive. Six quick beats: arrival, Big Ben, Borough Market, red bus, Tower Bridge at sunset, pub send-off.\n\nCHARACTERS\nYoung woman, mid-20s, bright and chatty. Beanie, camel wool coat, scarf, small backpack. Natural makeup, rosy cheeks from the cold. Speaks directly to camera.\n\nLOCATION MAP\n1. Tube station / street with suitcase\n2. Westminster Bridge, Big Ben behind\n3. Borough Market food stall\n4. Top deck of a red double-decker\n5. Tower Bridge riverside\n6. Warm pub window or festive street\n\nFIRST FRAME\nHandheld selfie, close-up, big smile, suitcase handle visible, Tube sign blurred behind her. She says: \"Okay, London, I'm here!\"\n\nCAMERA LIFE\nHandheld phone feel with light natural shake. Selfie-arm POV for talking beats, occasional outward flip to show the view. Quick whip-pans between locations.\n\nSHOTS\n- 0:00-0:04: Selfie. \"Three days, one backpack, zero chill.\"\n- 0:04-0:09: Pan from Big Ben to her walking. \"First stop: Big Ben. Gorgeous as the postcards.\"\n- 0:09-0:14: Close-up of a toastie, she takes a bite. \"Borough Market toastie? Life-changing.\"\n- 0:14-0:19: Top deck, wind in hair. \"Top deck of a red bus, tourist and proud.\"\n- 0:19-0:25: Wide shot, she walks toward camera. \"Tower Bridge at sunset... obsessed.\"\n- 0:25-0:30: Selfie with a warm drink. \"London, you were a dream. Til next time!\"\n\nPHYSICS\nBreath visible in cold air. Hair and scarf move in the wind on the bus. Steam rises from the drink. Natural walking motion, no floaty steps. Crowds move believably behind her.\n\nLIGHTING\nSoft overcast daylight for the first four shots. Golden-hour glow on Tower Bridge with warm rim light on her hair. Final shot lit by warm pub glow and fairy lights.\n\nAUDIO\nUpbeat lo-fi or indie-pop bed, ducked under her voice. Ambient city sound: Tube rumble, market chatter, bus engine, river wind. Big Ben chime as a soft accent at 0:05.\n\nSTYLE\nVertical 9:16, modern travel-vlog look, warm tones, slightly lifted shadows. Quick cuts of 3-5 seconds, small text overlays naming each location, subtle swipe transitions.\n\nQUALITY\n4K, sharp faces, stable exposure, natural skin tones, no warped hands or text, consistent outfit across all shots.",
+      "author": {
+        "name": "Ziha",
+        "handle": "Ziha_ai",
+        "profile_url": "https://x.com/Ziha_ai"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Ziha_ai/status/2134605270894670028",
+      "image": "examples/video/x-02425.webp"
+    },
+    {
+      "id": "x-02426",
+      "category": "Video",
+      "title": "Painterly 2D Anime Winter Lightning and Fire Duel",
+      "model": "Kling 4.5 Preview",
+      "prompt": "45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.\n\n[CHARACTERS — identical throughout, match first frame]\n\nFEMALE - Japanese woman, early 20s, short green hair with black streaks, glowing green eyes, jagged lightning scar from left brow to cheek. Cold stare, chin lowered. Asymmetrical black high-collar battle coat with split tails and torn ash-grey lining, bare arm wrapped in dark cord, silver ear cuffs and neck ring, wide sash, loose trousers, strapped boots.\n\nMALE - Mid 20s, long white hair tied back with loose strands, sharp amber eyes, calm expression. Rust-red wrap coat off one shoulder, black high-neck top, ember-charred hem, blackened right forearm gauntlet, layered belts, wide dark trousers, wrapped boots.\n\n[LOCATION]\n\nWorn neighbourhood bar: tiled walls, wooden counter, stools, bottle shelves, large window overlooking a snowy street, pale afternoon light.\n\n[TIMELINE]\n\n[0:00-0:03] Waist-height wide shot: fighters stand at opposite ends of the bar. Ceiling lamp sways. Snow falls outside.\n\n[0:03-0:06] Extreme close-up of amber eyes. Embers rise from his gauntlet as he closes his fist.\n\n[0:06-0:09] Close-up of her face. Her scar ignites with green lightning. She raises her chin with a sinister smile.\n\n[0:09-0:12] Low lateral tracking: she launches forward, green electricity ripping through floorboards. Stools scatter behind her.\n\n[0:12-0:15] He intercepts her punch with his flaming gauntlet. Black-and-white ink impact frame. Shockwave shatters bottles.\n\n[0:15-0:18] Side view: she twists around his arm, delivers a spinning kick and lands against the counter. He slides backward, boots carving into the floor.\n\n[0:18-0:21] He sweeps his right arm horizontally. A crescent of orange fire races across the bar. She vaults over it in a twisting aerial movement.\n\n[0:21-0:24] Overhead: she descends with a lightning-charged heel strike. He blocks at the last instant. Green electrical branches spread across the floor.\n\n[0:24-0:27] Rapid close-range combat. Three choreographed exchanges of punches, blocks and evasions. Sharp speed lines, aggressive smears and hand-drawn impact frames.\n\n[0:27-0:30] Low angle: he drives his gauntlet into the floor. A towering spiral of orange fire erupts, tearing apart the counter.\n\n[0:30-0:33] She races along the tiled wall, surrounded by jagged green lightning, then launches through the fiery spiral, fist extended.\n\n[0:33-0:36] Extreme slow motion: charged fists collide. Green lightning and orange fire compress into a brilliant sphere. Glass fragments and snowflakes hang in midair.\n\n[0:36-0:37] High-contrast black-and-white impact frames, then violent whiteout.\n\n[0:37-0:40] Exterior wide: the window bursts outward as a green-and-orange shockwave scatters snow across the street.\n\n[0:40-0:43] Interior close-up: she rises from a crouch, breathing heavily. Green sparks crawl across her arm. He stands behind the ruined counter, gauntlet smoking.\n\n[0:43-0:45] Locked wide: both stand amid wreckage. Snow drifts through the shattered window. Their eyes illuminate simultaneously. Cut to black.\n\n[CAMERA]\n\nAtmospheric opening and ending; low tracking, lateral movement, overhead shots, dynamic fight angles. Hard cuts, speed lines, controlled smears and sakuga impact frames\n\n[SOUND]\n\nNo music or dialogue. Winter wind, creaking floorboards, electric crackles, roaring flames, physical impacts, shattering glass and thunderous explosion at 0:36. Near-silent ending.\n\n[RULES]\n\nConsistent faces, hairstyles, proportions, outfits and bar layout. Environmental damage accumulates without resetting. Clear choreography, believable momentum, accurate contact and natural reactions. Pure hand-drawn 2D anime. No 3D, morphing, excessive camera shake, text, logos or watermarks#Kling45Preview",
+      "author": {
+        "name": "ÀBDŪLLÂH",
+        "handle": "itxabdullaa",
+        "profile_url": "https://x.com/itxabdullaa"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/itxabdullaa/status/2134586680753713246",
+      "image": "examples/video/x-02426.webp"
+    },
+    {
+      "id": "x-02427",
+      "category": "Video",
+      "title": "Futuristic Neon City Golden Eclipse Anime Awakening",
+      "model": "AI Video",
+      "prompt": "A mysterious young hero discovers that something inside him is far more powerful than he imagined. In a futuristic neon city, strange reflections appear in his eyes, the storm intensifies, and an unknown energy begins awakening. As he reaches the edge of the city, the sky transforms into a breathtaking golden eclipse. His eyes ignite with golden light as he realizes his destiny has just begun. Cinematic anime visuals, emotional storytelling, fluid character animation, realistic lighting, dramatic camera movements, consistent character design, breathtaking 4K quality.",
+      "author": {
+        "name": "WeWant Mars",
+        "handle": "Madhuribhai",
+        "profile_url": "https://x.com/Madhuribhai"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/Madhuribhai/status/2129740738397388870",
+      "image": "examples/video/x-02427.webp"
+    },
+    {
+      "id": "x-02428",
+      "category": "Video",
+      "title": "Magical Forest Ride with Giant Black Panther",
+      "model": "Omni 1.2 Flash",
+      "prompt": "Create a 15-second ultra-realistic cinematic fantasy video in 9:16 vertical format.\n\nA beautiful young woman with long flowing black hair, wearing a stylish black leather fantasy outfit, is accompanied by a majestic giant black panther with glowing golden eyes.\n\nScene 1 (0–5 sec): The woman playfully runs through a breathtaking magical forest while her black panther runs beside her. She laughs and gently touches its head.\n\nScene 2 (5–10 sec): She gracefully climbs onto the panther's back, and the panther begins running through the forest at incredible speed, jumping over fallen trees and splashing through a crystal-clear stream.\n\nScene 3 (10–15 sec): The panther reaches a beautiful hilltop overlooking a magical kingdom. The woman gets down, hugs the panther affectionately, and they stand together watching the sunset.\n\nVisual style: Ultra-photorealistic, cinematic fantasy adventure, realistic human anatomy, detailed black panther fur, natural animal movements, breathtaking environments, dynamic camera tracking, professional Hollywood cinematography, 8K quality. Maintain consistent character appearance throughout.",
+      "author": {
+        "name": "Letty",
+        "handle": "LettyVesper",
+        "profile_url": "https://x.com/LettyVesper"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/LettyVesper/status/2129124783543751033",
+      "image": "examples/video/x-02428.webp"
+    },
+    {
+      "id": "x-02429",
+      "category": "Video",
+      "title": "Glowing Golden Butterfly Awakening Abandoned Futuristic City",
+      "model": "Seedance 2.5",
+      "prompt": "Create a 10-second ultra-realistic cinematic fantasy video. A beautiful young woman wearing an elegant dark blue dress walks alone through an abandoned futuristic city at night. Suddenly, she notices a tiny glowing golden butterfly trapped beneath broken glass. She gently frees it, and the butterfly flies toward the sky, transforming into thousands of golden lights. Within seconds, the entire dark city comes alive with glowing trees, floating lights, and beautiful magical architecture. The girl looks up in amazement as the golden lights illuminate her face. Smooth camera movement, realistic facial expressions, breathtaking visual effects, cinematic lighting, 8K detail, professional Hollywood movie quality. Complete story with a magical ending.",
+      "author": {
+        "name": "Letty",
+        "handle": "LettyVesper",
+        "profile_url": "https://x.com/LettyVesper"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/LettyVesper/status/2126918989666193490",
+      "image": "examples/video/x-02429.webp"
+    },
+    {
+      "id": "x-02430",
+      "category": "Video",
+      "title": "Medieval Village Colossal Monster Fantasy Showdown",
+      "model": "Kling 4.0",
+      "prompt": "Create a breathtaking 30-second ultra-realistic cinematic fantasy action film in 8K quality.\n\nScene 1 (0–5 Seconds):\nA beautiful magical young woman with long flowing silver hair, glowing blue eyes, and an elegant sparkling fantasy dress stands in a peaceful, tiny medieval village surrounded by mountains, forests, and beautiful cottages. Suddenly, the ground shakes, birds fly away, and a gigantic terrifying shadow appears behind the mountains.\n\nScene 2 (5–10 Seconds):\nA colossal dark monster, approximately 100 feet tall, emerges from the mountains and approaches the village, destroying trees and buildings with every step. Villagers run away in panic. The magical woman realizes that her beloved village is in danger. Her eyes begin glowing with magical energy.\n\nScene 3 (10–17 Seconds):\nThe giant monster attacks the village with a powerful energy blast. The magical woman flies into the sky and creates an enormous glowing blue magical shield around the entire village. The monster strikes the shield repeatedly. Thunder, lightning, magical particles, and powerful cinematic sound effects create an incredible atmosphere.\n\nScene 4 (17–24 Seconds):\nThe monster launches its strongest attack. The magical woman struggles, falls to her knees in midair, and tears roll down her face. She whispers, \"I will never let you destroy my home!\" Suddenly, her entire body transforms into brilliant golden and blue magical energy. She unleashes an enormous magical explosion that defeats the giant monster.\n\nScene 5 (24–30 Seconds):\nThe monster disappears into thousands of glowing particles. The storm ends, sunlight breaks through the clouds, and the beautiful village is saved. The magical woman gently lands in the middle of the village. Villagers come out, looking at her with tears of happiness and gratitude. She smiles emotionally as magical golden flowers bloom around her.\n\nVisual Style:\nUltra-photorealistic CGI, Hollywood blockbuster quality, breathtaking fantasy cinematography, realistic facial expressions, detailed character design, spectacular magical VFX, enormous monster scale, volumetric lighting, dramatic camera movements, realistic physics, emotional orchestral soundtrack, powerful cinematic sound design, 8K detail.\n\nImportant: Maintain the same female character and monster design throughout all scenes. No little girl, no children, no cartoon style, no subtitles, no watermark. Make it look like a real Hollywood fantasy movie trailer.",
+      "author": {
+        "name": "Letty",
+        "handle": "LettyVesper",
+        "profile_url": "https://x.com/LettyVesper"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/LettyVesper/status/2120077374012477615",
+      "image": "examples/video/x-02430.webp"
+    },
+    {
+      "id": "x-02431",
+      "category": "Video",
+      "title": "Golden Daylight Futuristic City Superhero Clash",
+      "model": "Gemini Flash",
+      "prompt": "A breathtaking Hollywood superhero sequence in a massive futuristic city during golden daylight. A terrifying 9-foot-tall armored villain crashes into the middle of a busy city avenue, sending shockwaves through the streets, shattering glass and throwing vehicles aside. Suddenly, a powerful female superhero wearing an elegant, futuristic crimson-and-silver battle suit descends from the sky at incredible speed and lands between the villain and innocent civilians. The asphalt cracks beneath her feet. Her eyes glow with intense energy. She slowly raises her head, looks directly at the villain and confidently says: \"Your reign ends today.\" The villain charges toward her. CUT at the exact moment they are about to collide.\nContinue seamlessly from the exact final frame of the previous scene, preserving identical characters, costumes, faces, environment and lighting. The villain launches a devastating punch. The superwoman catches his enormous fist with one hand, creating a spectacular shockwave that blows dust and debris across the avenue. She spins, launches him through the air and flies after him at supersonic speed. Midair, they collide in an explosive energy clash above the skyscrapers. The villain fires a massive red energy blast; she counters with a brilliant blue-white energy beam. A gigantic cinematic explosion illuminates the entire skyline. Final shot: the villain crashes onto an empty rooftop while the superwoman floats above the city, cape flowing in the wind. Camera slowly pushes toward her fearless expression. Epic orchestral impact. END.",
+      "author": {
+        "name": "Aaqib ali",
+        "handle": "AaqibVx",
+        "profile_url": "https://x.com/AaqibVx"
+      },
+      "type": "video",
+      "added": "2026-12-23",
+      "tweet_url": "https://x.com/AaqibVx/status/2121214077288759486",
+      "image": "examples/video/x-02431.webp"
     }
   ]
 }
