@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2458,
+    "count": 2502,
     "by_category": {
-      "Photography": 779,
-      "Illustration & 3D": 670,
+      "Photography": 788,
+      "Illustration & 3D": 688,
       "Product & Brand": 243,
-      "Food & Drink": 172,
+      "Food & Drink": 180,
       "Poster Design": 221,
       "UI & Graphic": 65,
-      "Video": 308
+      "Video": 317
     },
-    "updated": "2026-12-25"
+    "updated": "2026-12-27"
   },
   "examples": [
     {
@@ -36500,6 +36500,745 @@
       "platform": "Google Research",
       "source_url": "https://lumiere-video.github.io/#w-node-_32a21c44-1116-d473-3658-3c32c2988e92-47edbc52",
       "image": "examples/video/x-02475.webp"
+    },
+    {
+      "id": "x-02476",
+      "category": "Illustration & 3D",
+      "title": "Watercolor Fox in a Knitted Scarf",
+      "model": "flux-2-pro",
+      "prompt": "A friendly red fox wearing a knitted scarf in a snowy forest, watercolor illustration",
+      "author": {
+        "name": "d7830372d20",
+        "handle": "d7830372d20",
+        "profile_url": "https://prompthero.com/user/d7830372d20"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f55407208b2-flux-flux-2-pro-a-friendly-red-fox-wearing-a-knitted-scarf-in-a-snowy-forest-watercolor-illustration",
+      "image": "examples/illustration-3d/x-02476.webp"
+    },
+    {
+      "id": "x-02477",
+      "category": "Photography",
+      "title": "Violet Aurora over Rows of Lavender",
+      "model": "Seedream 5 v2",
+      "prompt": "Photoreal cinematic night panorama of violet auroras undulating over misty lavender plains — low-angle wide shot (14mm) with leading rows of lavender in the foreground, long-exposure feel (silky aurora motion), subtle star field, and thin ground-hugging mist. Emphasize volumetric light shafts and soft rim-light on flower tips from the aurora glow, high dynamic range color grading (deep violets, cool teals), slight film grain, crisp midground detail and gradual atmospheric fade into the background; serene and ethereal mood.",
+      "author": {
+        "name": "6a0768155bb",
+        "handle": "6a0768155bb",
+        "profile_url": "https://prompthero.com/user/6a0768155bb"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/01713a9bc46-seedream-5-v2-photoreal-cinematic-night-panorama-of-violet-auroras-undulating-over-misty-lavender-plains-low-angle-wide-shot-14mm-with-leading-rows",
+      "image": "examples/photography/x-02477.webp"
+    },
+    {
+      "id": "x-02478",
+      "category": "Photography",
+      "title": "Red Boat on a Black Sand Beach",
+      "model": "FLUX Pro",
+      "prompt": "small, red wooden boat rests on a dark, volcanic beach.  The boat is centered in the image, positioned on a strip of black sand that divides the frame vertically.  White foamy waves crash against the dark shore on either side of the boat. The perspective is a high-angle, bird's-eye view, showcasing the textures of the dark sand and the sea foam. The colors are primarily black, dark gray, and white, with a vivid red boat as a striking contrast",
+      "author": {
+        "name": "Lunethar",
+        "handle": "Lunethar",
+        "profile_url": "https://prompthero.com/user/Lunethar"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ee2648f6405-flux-pro-small-red-wooden-boat-rests-on-a-dark-volcanic-beach-the-boat-is-centered-in-the-image-positioned-on-a",
+      "image": "examples/photography/x-02478.webp"
+    },
+    {
+      "id": "x-02479",
+      "category": "Food & Drink",
+      "title": "Cookie in a Swirl of Melted Chocolate",
+      "model": "Midjourney 7",
+      "prompt": "chocolate chip cookie is centered in a close-up image, surrounded by splashes and streams of melted chocolate. The cookie is a rich brown color, with visible chocolate chips embedded within its surface.  The chocolate is a dark, glossy brown, with a smooth, flowing texture in the splashes and streams. The lighting emphasizes the texture and highlights the contrasts between the cookie and the chocolate.  The background is a deep brown, which complements the chocolate's color.  The image has a dramatic and appetizing quality, focusing on the interplay of textures and colors",
+      "author": {
+        "name": "cecil",
+        "handle": "cecil",
+        "profile_url": "https://prompthero.com/user/cecil"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/dbdbff95722-midjourney-7-chocolate-chip-cookie-is-centered-in-a-close-up-image-surrounded-by-splashes-and-streams-of-melted-chocolate-the-cookie",
+      "image": "examples/food-drink/x-02479.webp"
+    },
+    {
+      "id": "x-02480",
+      "category": "Illustration & 3D",
+      "title": "A Fly Agaric Finds Its Reflection",
+      "model": "FLUX.1-schnell",
+      "prompt": "Mushroom: An adorable animated fly agaric mushroom, displaying a smile and funny bright eyes. The mushroom must have a textured red fly agaric cap, with white to green spots and a red head, no hands, no feet, no eyebrows. Its large expressive eyes add a touch of tenderness. (Fly agaric: 1.12) Humorous scene: the fly agaric is sitting on the moss near a stream, where it looks at its reflection in a puddle in front of it, in a forest, a ray of sunlight illuminates it precisely. Undergrowth, sunset ray. 4K, natural light, undergrowth, sunset ray, the eye is drawn to the sharpness of the reflection in the puddle, no hands, no feet, no eyebrows.",
+      "author": {
+        "name": "Djzebulon",
+        "handle": "Djzebulon",
+        "profile_url": "https://prompthero.com/user/Djzebulon"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/7efe37dd7b9-flux-flux1-schnell-mushroom-an-adorable-animated-fly-agaric-mushroom-displaying-a-smile-and-funny-bright-eyes-the-mushroom-must-have-a-textured",
+      "image": "examples/illustration-3d/x-02480.webp"
+    },
+    {
+      "id": "x-02481",
+      "category": "Photography",
+      "title": "Dappled Stream in a Bamboo Grove",
+      "model": "FLUX Dev",
+      "prompt": "A dense bamboo forest with tall, swaying bamboo canes and hidden paths winding through the thick undergrowth at mid-day. The sun filters through the bamboo in dappled patterns while a small river flows nearby, reflecting the vibrant green of the surrounding trees. High angle shot capturing both the intricate details and the overall atmosphere of the place.",
+      "author": {
+        "name": "FatTerryDododo",
+        "handle": "FatTerryDododo",
+        "profile_url": "https://prompthero.com/user/FatTerryDododo"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/650008c9315-flux-dev-httpstheblokelive",
+      "image": "examples/photography/x-02481.webp"
+    },
+    {
+      "id": "x-02482",
+      "category": "Photography",
+      "title": "Lakeside Campfire beneath the Milky Way",
+      "model": "flux-1.1-pro",
+      "prompt": "Lakefront cabin scene at night, tranquil and serene, tranquil scene, calm atmosphere, majestic milky way, dark teal sky, golden hour, cozy campfire, two wooden Adirondack chairs facing the fire, placid lake reflecting the starry sky and warm cabin lights, rows of rustic wooden cabins, dark evergreen forest surrounding the lake, distant snow-capped mountains, warm golden firelight, calm waters of the lake, panoramic view, full shot, outdoor scene, night, realistic, detailed, cinematic lighting, serene, peaceful, beautiful, vibrant colors, detailed reflections in the water, wooden cabins, glowing windows, tranquil,8k",
+      "author": {
+        "name": "7013859ce93",
+        "handle": "7013859ce93",
+        "profile_url": "https://prompthero.com/user/7013859ce93"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c3d88626a52-flux-flux-11-pro-lakefront-cabin-scene-at-night-tranquil-and-serene-tranquil-scene-calm-atmosphere-majestic-milky-way-dark-teal-sky-golden-hour",
+      "image": "examples/photography/x-02482.webp"
+    },
+    {
+      "id": "x-02483",
+      "category": "Illustration & 3D",
+      "title": "Moonlit Waterfall in Stained Glass",
+      "model": "gpt-image-2.5",
+      "prompt": "A beautiful stained-glass piece of Japanese art.",
+      "author": {
+        "name": "7711c8b7212",
+        "handle": "7711c8b7212",
+        "profile_url": "https://prompthero.com/user/7711c8b7212"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/9585e554785-chatgpt-image-gpt-image-25-a-beautiful-stained-glass-piece-of-japanese-art",
+      "image": "examples/illustration-3d/x-02483.webp"
+    },
+    {
+      "id": "x-02484",
+      "category": "Photography",
+      "title": "Ice Channel across the Tundra",
+      "model": "Midjourney 6.1",
+      "prompt": "drone shot, frozen tundra, snow-laden stretches, massive ice formations, realistic, cinematic, 16K, rich detailed --ar 9:16 --quality 2 --style raw",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a0c3654cb3a-midjourney-61-drone-shot-frozen-tundra-snow-laden-stretches-massive-ice-formations-realistic-cinematic-16k-rich-detailed-ar-916-quality-2-style",
+      "image": "examples/photography/x-02484.webp"
+    },
+    {
+      "id": "x-02485",
+      "category": "Illustration & 3D",
+      "title": "Little Owl on a Rainy Branch",
+      "model": "FLUX Dev",
+      "prompt": "A small, ruffled owl perches on a rain-soaked branch, its feathers puffed up as droplets fall from the dark sky above. The owl’s large, round eyes blink softly, reflecting the misty, rain-drenched forest around it. Water collects on its head and wings, tiny droplets clinging to its feathers as it shakes slightly, trying to dry off. The atmosphere is calm and serene, with soft rain falling in the background, highlighting the owl’s endearing, slightly disheveled appearance.",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2d78e9b9dda-flux-dev-a-small-ruffled-owl-perches-on-a-rain-soaked-branch-its-feathers-puffed-up-as-droplets-fall-from-the-dark",
+      "image": "examples/illustration-3d/x-02485.webp"
+    },
+    {
+      "id": "x-02486",
+      "category": "Illustration & 3D",
+      "title": "Layered Paper Mountain Park",
+      "model": "Midjourney 6",
+      "prompt": "3d rendering, isometric, mountain park, paper work for a tactile style, select a color palette with vibrant colors, blue, and white with green, emphasize textures that rough-textured colored paper, with lighting that creates a warm, golden-hour glow, handmade --ar 9:16 --style raw --stylize 300 --v 6",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5f599a89cbc-midjourney-6-3d-rendering-isometric-mountain-park-paper-work-for-a-tactile-style-select-a-color-palette-with-vibrant-colors-blue-and",
+      "image": "examples/illustration-3d/x-02486.webp"
+    },
+    {
+      "id": "x-02487",
+      "category": "Photography",
+      "title": "Lighthouse beneath a Green Aurora",
+      "model": "flux-1.1-pro",
+      "prompt": "A breathtaking coastal landscape at night with dramatic green aurora lights filling the sky. Waves crash gently against rugged sea cliffs under the glowing aurora. A small lighthouse stands on the cliff edge, illuminated faintly against the night sky filled with stars. The ocean reflects the green aurora glow, with misty clouds on the horizon. Cinematic composition, ultra-detailed textures, soft moonlight reflections, high contrast between sea and sky, photorealistic, 8K, masterpiece landscape photography style.",
+      "author": {
+        "name": "Cooleey",
+        "handle": "Cooleey",
+        "profile_url": "https://prompthero.com/user/Cooleey"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e1f5bd944cc-flux-flux-11-pro-a-breathtaking-coastal-landscape-at-night-with-dramatic-green-aurora-lights-filling-the-sky-waves-crash-gently-against-rugged-sea",
+      "image": "examples/photography/x-02487.webp"
+    },
+    {
+      "id": "x-02488",
+      "category": "Food & Drink",
+      "title": "Harvest Vegetables in a Flat Lay",
+      "model": "FLUX.1 [Dev]",
+      "prompt": "Knolling Photography, flat lay photography, object arrangement, knolling photography, agriculture.",
+      "author": {
+        "name": "slider01",
+        "handle": "slider01",
+        "profile_url": "https://prompthero.com/user/slider01"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2bcaebb27f7-flux-flux1-dev-knolling-photography-flat-lay-photography-object-arrangement-knolling-photography-agriculture",
+      "image": "examples/food-drink/x-02488.webp"
+    },
+    {
+      "id": "x-02489",
+      "category": "Food & Drink",
+      "title": "Tea Tray in Afternoon Sunlight",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "A serene Japanese tea ceremony scene, with a steaming cup of tea placed on a delicate wooden tray. Soft light filters through a traditional paper window, casting calming shadows on the tatami mat. The tea is a warm, inviting shade, and a peaceful atmosphere surrounds the room. A small teapot with intricate designs rests beside the cup, symbolizing the concept of 'tea as the warm water for the soul.' The environment is minimalist and tranquil, evoking a sense of calm and reflection.\"",
+      "author": {
+        "name": "d6806ee6f8a",
+        "handle": "d6806ee6f8a",
+        "profile_url": "https://prompthero.com/user/d6806ee6f8a"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3481eb231ad-flux-flux-11-pro-ultra-a-serene-japanese-tea-ceremony-scene-with-a-steaming-cup-of-tea-placed-on-a-delicate-wooden-tray-soft-light",
+      "image": "examples/food-drink/x-02489.webp"
+    },
+    {
+      "id": "x-02490",
+      "category": "Photography",
+      "title": "Wooden Jetty into a Mountain Reflection",
+      "model": "FLUX Schnell",
+      "prompt": "A clear, reflective mountain lake surrounded by lush pine forests and towering peaks. The surface of the lake is perfectly still, mirroring the surrounding landscape with crisp detail. The sky is clear and blue, with a few fluffy white clouds drifting overhead. A small wooden dock extends into the lake, inviting quiet contemplation.",
+      "author": {
+        "name": "emperor",
+        "handle": "emperor",
+        "profile_url": "https://prompthero.com/user/emperor"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/fb9a641a648-flux-schnell-a-clear-reflective-mountain-lake-surrounded-by-lush-pine-forests-and-towering-peaks-the-surface-of-the-lake-is-perfectly",
+      "image": "examples/photography/x-02490.webp"
+    },
+    {
+      "id": "x-02491",
+      "category": "Illustration & 3D",
+      "title": "Cut Paper Islands in a Turquoise Sea",
+      "model": "Midjourney 6",
+      "prompt": "3d, ocean and island, paper work, cyan, and white with emerald green, rough-textured colored paper, masterpiece, handmade --ar 9:16 --style raw --stylize 200",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/38bec01a70f-midjourney-6-httpspromptbasecomprofilegrayve-3d-ocean-and-island-paper-work-cyan-and-white-with-emerald-green-rough-textured-colored-paper-masterpiece-handmade-ar-916",
+      "image": "examples/illustration-3d/x-02491.webp"
+    },
+    {
+      "id": "x-02492",
+      "category": "Illustration & 3D",
+      "title": "Big Cat in Layers of Colored Paper",
+      "model": "Midjourney 6",
+      "prompt": "3d rendering, front view, beautiful animals, paper work for a tactile style, select a color palette with vibrant colors, blue, and white with yellow, emphasize textures that rough-textured colored paper, masterpiece, handmade --ar 9:16 --style raw --stylize 500",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/08c13bc57bf-midjourney-6-3d-rendering-front-view-beautiful-animals-paper-work-for-a-tactile-style-select-a-color-palette-with-vibrant-colors-blue",
+      "image": "examples/illustration-3d/x-02492.webp"
+    },
+    {
+      "id": "x-02493",
+      "category": "Illustration & 3D",
+      "title": "Origami Fishing Boat on a Painted Sea",
+      "model": "DALL·E 3",
+      "prompt": "japanese fisher boat as Origami, paper quilting, background  coast painted on rice-paper in classic japanese style",
+      "author": {
+        "name": "MadScientist",
+        "handle": "MadScientist",
+        "profile_url": "https://prompthero.com/user/MadScientist"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/611ebc3cf88-dalle-3-origami-fisher-boat",
+      "image": "examples/illustration-3d/x-02493.webp"
+    },
+    {
+      "id": "x-02494",
+      "category": "Illustration & 3D",
+      "title": "Heart Cloud over a Pink Sea",
+      "model": "DALL·E 3",
+      "prompt": "Envision a serene dawn over a tranquil sea, where a heart-shaped cloud, ethereal and light, floats in the sky. The cloud is imbued with the softest pink hues, capturing the tender essence of the early morning light. It's a delicate, almost translucent cloud, lending a sense of weightlessness and dreamy romanticism to the scene. The sea below mirrors this pastel vision, its surface a perfect reflection of the cloud's gentle colors. The horizon is faint, bathed in the quiet light of dawn, adding to the overall ethereal and romantic atmosphere.",
+      "author": {
+        "name": "dSave",
+        "handle": "dSave",
+        "profile_url": "https://prompthero.com/user/dSave"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c27647b2f0e-dalle-3-envision-a-serene-dawn-over-a-tranquil-sea-where-a-heart-shaped-cloud-ethereal-and-light-floats-in-the-sky",
+      "image": "examples/illustration-3d/x-02494.webp"
+    },
+    {
+      "id": "x-02495",
+      "category": "Illustration & 3D",
+      "title": "Blue Dragon in a Cascade of Flowers",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "a chinease dragon surrounded by flowers, the dragon has a long body akin to a snake, his long body curls forming a elegan image, the dragon skin is scaled, the dragon has a beautiful color, the dragon has horns, (elegant),traditional chinease image aesthetic,mytological creature",
+      "author": {
+        "name": "Atheist",
+        "handle": "Atheist",
+        "profile_url": "https://prompthero.com/user/Atheist"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e4a56f12d13-stable-diffusion-xl-base-09-chinese-dragon",
+      "image": "examples/illustration-3d/x-02495.webp"
+    },
+    {
+      "id": "x-02496",
+      "category": "Food & Drink",
+      "title": "Sculpted Chimera Cake with Twisted Horns",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "Illuminate the intricate details of a chimera cake as if it were a living creature, chimera is made of cake, highly detailed, 8k",
+      "author": {
+        "name": "Atheist",
+        "handle": "Atheist",
+        "profile_url": "https://prompthero.com/user/Atheist"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3c87e915a5d-stable-diffusion-xl-base-09-chimera-cake",
+      "image": "examples/food-drink/x-02496.webp"
+    },
+    {
+      "id": "x-02497",
+      "category": "Illustration & 3D",
+      "title": "Goldfish and Blossoms around a Clock",
+      "model": "Midjourney 5.2",
+      "prompt": "fancy, isolated subjects, surreal still life, twisted reality --v 5.2 --ar 2:3 --s 1000",
+      "author": {
+        "name": "aaaail_kim",
+        "handle": "aaaail_kim",
+        "profile_url": "https://prompthero.com/user/aaaail_kim"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/73ab6128318-midjourney-52-fancy-isolated-subjects-surreal-still-life-twisted-reality-v-52-ar-23-s-1000",
+      "image": "examples/illustration-3d/x-02497.webp"
+    },
+    {
+      "id": "x-02498",
+      "category": "Illustration & 3D",
+      "title": "Luminous Pink Mushrooms at Night",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "(dark shot:1.1), luminous backlit glowing forest mushroom, drops, neon lights around the mushroom, faded, hyperdetailed",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/fe1bf079900-stable-diffusion-15-please-add-support-for-comfyui-files",
+      "image": "examples/illustration-3d/x-02498.webp"
+    },
+    {
+      "id": "x-02499",
+      "category": "Food & Drink",
+      "title": "Chinese Pastries on Silk and Porcelain",
+      "model": "Midjourney 5",
+      "prompt": "knolling photography of chinese pastries,exquisite pastry shape,osmanthus decoration,peach blossom decoration,blue and white porcelain decoration,high end silk tablecloth with golden silk thread texture,studio lights,high details,knolling,center composition,background with meticulous texture,8k",
+      "author": {
+        "name": "xiaoxifei1223",
+        "handle": "xiaoxifei1223",
+        "profile_url": "https://prompthero.com/user/xiaoxifei1223"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/55df3b68ff4-midjourney-5-knolling-photography-of-chinese-pastriesexquisite-pastry-shapeosmanthus-decorationpeach-blossom-decorationblue-and-white-porcelain-decorationhigh-end-silk-tablecloth-with-golden-silk",
+      "image": "examples/food-drink/x-02499.webp"
+    },
+    {
+      "id": "x-02500",
+      "category": "Illustration & 3D",
+      "title": "Shoal of Fish at a Sea Cave Entrance",
+      "model": "RPG V4",
+      "prompt": "Marine Life Landscape, CARTOON STYLE, Ocean underwater world. Ocean nature inhabitants. Silhouette ocean bottom. retro dark vintage sci-fi : : 2D matte dark gouache illustration : : dark underwater enchanted caves of no return",
+      "author": {
+        "name": "Joviex",
+        "handle": "Joviex",
+        "profile_url": "https://prompthero.com/user/Joviex"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/9767916ee6c-rpg-rpg-v4-marine-life-landscape-cartoon-style-ocean-underwater-world-ocean-nature-inhabitants-silhouette-ocean-bottom-retro-dark-vintage-sci-fi-2d",
+      "image": "examples/illustration-3d/x-02500.webp"
+    },
+    {
+      "id": "x-02501",
+      "category": "Illustration & 3D",
+      "title": "Round Dining Table in a Gray Kitchen",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "a small kitchen with a gray kitchen set, light floor,gray wooden walls, with a round table in the middle of the kitchen, with green plants in flower pots, in the style of minimalism,hi-tech, interior design",
+      "author": {
+        "name": "KsuxaRinka",
+        "handle": "KsuxaRinka",
+        "profile_url": "https://prompthero.com/user/KsuxaRinka"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/63b701f2dbc-stable-diffusion-xl-base-09-a-small-kitchen-with-a-gray-kitchen-set-light-floorgray-wooden-walls-with-a-round-table-in-the-middle-of",
+      "image": "examples/illustration-3d/x-02501.webp"
+    },
+    {
+      "id": "x-02502",
+      "category": "Illustration & 3D",
+      "title": "Bamboo Leaves in Black and White",
+      "model": "DreamShaper 7",
+      "prompt": "Bamboo and drooping bamboo leaves in black and white and gray",
+      "author": {
+        "name": "sonbongju",
+        "handle": "sonbongju",
+        "profile_url": "https://prompthero.com/user/sonbongju"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/fb262f056fa-dreamshaper-7-bamboo-and-drooping-bamboo-leaves-in-black-and-white-and-gray",
+      "image": "examples/illustration-3d/x-02502.webp"
+    },
+    {
+      "id": "x-02503",
+      "category": "Photography",
+      "title": "Forest Green Reading Corner",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "high resolution photography interior design, wooden floor, small windows opening onto the garden, eclectic furniture and decoration, low ceilings, dark green amber palette, interior design magazine, cozy atmosphere",
+      "author": {
+        "name": "175e44a5fe3",
+        "handle": "175e44a5fe3",
+        "profile_url": "https://prompthero.com/user/175e44a5fe3"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/7de4803e0d5-stable-diffusion-15-high-resolution-photography-interior-design-wooden-floor-small-windows-opening-onto-the-garden-eclectic-furniture-and-decoration-low-ceilings-dark",
+      "image": "examples/photography/x-02503.webp"
+    },
+    {
+      "id": "x-02504",
+      "category": "Food & Drink",
+      "title": "Strawberries beneath the Waterline",
+      "model": "DreamShaper 7",
+      "prompt": "fresh strawberries, strawberries in water, strawberries floating on water",
+      "author": {
+        "name": "3ccd44c61f1",
+        "handle": "3ccd44c61f1",
+        "profile_url": "https://prompthero.com/user/3ccd44c61f1"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/823dab5ee36-dreamshaper-7-fresh-strawberries-strawberries-in-water-strawberries-floating-on-water",
+      "image": "examples/food-drink/x-02504.webp"
+    },
+    {
+      "id": "x-02505",
+      "category": "Illustration & 3D",
+      "title": "Tiny Fairy Cottages in a Flower Garden",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "Fairy village buildings inspired by Thomas Kinkade's artwork, beautiful and luminous artwork of country cottages and sun-kissed gardens, fairy garden houses, superbly handcrafted, enchanting fairy garden houses, fairy sculptures, with townsfolk tending to their gardens.",
+      "author": {
+        "name": "YellowDog",
+        "handle": "YellowDog",
+        "profile_url": "https://prompthero.com/user/YellowDog"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b53741f9883-stable-diffusion-15-fairy-village-buildings-inspired-by-thomas-kinkades-artwork-beautiful-and-luminous-artwork-of-country-cottages-and-sun-kissed-gardens-fairy",
+      "image": "examples/illustration-3d/x-02505.webp"
+    },
+    {
+      "id": "x-02506",
+      "category": "Food & Drink",
+      "title": "Ramen with Eggs and Scallions",
+      "model": "DreamShaper 7",
+      "prompt": "A bowl of Japanese ramen noodles with sliced meat, a fried egg, and green onions",
+      "author": {
+        "name": "9213880d424",
+        "handle": "9213880d424",
+        "profile_url": "https://prompthero.com/user/9213880d424"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ac5955259b1-dreamshaper-7-a-bowl-of-japanese-ramen-noodles-with-sliced-meat-a-fried-egg-and-green-onions",
+      "image": "examples/food-drink/x-02506.webp"
+    },
+    {
+      "id": "x-02507",
+      "category": "Illustration & 3D",
+      "title": "Isometric Cutaway of Two Living Rooms",
+      "model": "DreamShaper 7",
+      "prompt": "Isometric Fantasy Room ,mansion\nsofa，television， Realistic style, 4k, Aerial View,  octane,  artstation 3d render, 3d rendering，",
+      "author": {
+        "name": "a5e50227260",
+        "handle": "a5e50227260",
+        "profile_url": "https://prompthero.com/user/a5e50227260"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/30a89094428-dreamshaper-7-isometric-fantasy-room-mansion-sofatelevision-realistic-style-4k-aerial-view-octane-artstation-3d-render-3d-rendering",
+      "image": "examples/illustration-3d/x-02507.webp"
+    },
+    {
+      "id": "x-02508",
+      "category": "Food & Drink",
+      "title": "Blue Latte Cup on a Notebook",
+      "model": "DreamShaper 7",
+      "prompt": "coffee cup on a desk in the office with coffee and milk foam next to a notebook and a diary in blue colors high quality photorealism on the background of a city coffee shop",
+      "author": {
+        "name": "Aizhan",
+        "handle": "Aizhan",
+        "profile_url": "https://prompthero.com/user/Aizhan"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c099dc3282e-dreamshaper-7-coffee-cup-on-a-desk-in-the-office-with-coffee-and-milk-foam-next-to-a-notebook-and-a-diary",
+      "image": "examples/food-drink/x-02508.webp"
+    },
+    {
+      "id": "x-02509",
+      "category": "Photography",
+      "title": "Northern Lights over a Snowbound Village",
+      "model": "DALL·E 3",
+      "prompt": "A beautiful winter landscape, the snow glitters in the light of the full moon, the night is clear, cold, northern lights, a small winter village can be seen, photo-realistic, high level of detail, 4k",
+      "author": {
+        "name": "Duffman",
+        "handle": "Duffman",
+        "profile_url": "https://prompthero.com/user/Duffman"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/9d48e58b6a6-dalle-3-a-beautiful-winter-landscape-the-snow-glitters-in-the-light-of-the-full-moon-the-night-is-clear-cold-northern",
+      "image": "examples/photography/x-02509.webp"
+    },
+    {
+      "id": "x-02510",
+      "category": "Illustration & 3D",
+      "title": "Ships in Hongdo Harbor",
+      "model": "DreamShaper 7",
+      "prompt": "Korea Hongdo port, rocks, ships landscape",
+      "author": {
+        "name": "sonbongju",
+        "handle": "sonbongju",
+        "profile_url": "https://prompthero.com/user/sonbongju"
+      },
+      "type": "image",
+      "added": "2026-12-27",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e3c49121852-dreamshaper-7-korea-hongdo-port-rocks-ships-landscape",
+      "image": "examples/illustration-3d/x-02510.webp"
+    },
+    {
+      "id": "x-02511",
+      "category": "Video",
+      "title": "Woolly Mammoths Crossing a Snowy Meadow",
+      "model": "Sora",
+      "prompt": "Several giant wooly mammoths approach treading through a snowy meadow, their long wooly fur lightly blows in the wind as they walk, snow covered trees and dramatic snow capped mountains in the distance, mid afternoon light with wispy clouds and a sun high in the distance creates a warm glow, the low camera view is stunning capturing the large furry mammal with beautiful photography, depth of field.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=Several%20giant%20wooly%20mammoths%20approach%20treading%20through%20a%20snowy",
+      "image": "examples/video/x-02511.webp"
+    },
+    {
+      "id": "x-02512",
+      "category": "Video",
+      "title": "Waves Breaking on the Big Sur Cliffs",
+      "model": "Sora",
+      "prompt": "Drone view of waves crashing against the rugged cliffs along Big Sur’s garay point beach. The crashing blue waters create white-tipped waves, while the golden light of the setting sun illuminates the rocky shore. A small island with a lighthouse sits in the distance, and green shrubbery covers the cliff’s edge. The steep drop from the road down to the beach is a dramatic feat, with the cliff’s edges jutting out over the sea. This is a view that captures the raw beauty of the coast and the rugged landscape of the Pacific Coast Highway.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=Drone%20view%20of%20waves%20crashing%20against%20the%20rugged%20cliffs",
+      "image": "examples/video/x-02512.webp"
+    },
+    {
+      "id": "x-02513",
+      "category": "Video",
+      "title": "A Little Monster Studies a Candle Flame",
+      "model": "Sora",
+      "prompt": "Animated scene features a close-up of a short fluffy monster kneeling beside a melting red candle. The art style is 3D and realistic, with a focus on lighting and texture. The mood of the painting is one of wonder and curiosity, as the monster gazes at the flame with wide eyes and open mouth. Its pose and expression convey a sense of innocence and playfulness, as if it is exploring the world around it for the first time. The use of warm colors and dramatic lighting further enhances the cozy atmosphere of the image.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=Animated%20scene%20features%20a%20close%2Dup%20of%20a%20short%20fluffy",
+      "image": "examples/video/x-02513.webp"
+    },
+    {
+      "id": "x-02514",
+      "category": "Video",
+      "title": "A Zen Garden inside a Glass Sphere",
+      "model": "Sora",
+      "prompt": "A close up view of a glass sphere that has a zen garden within it. There is a small dwarf in the sphere who is raking the zen garden and creating patterns in the sand.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=A%20close%20up%20view%20of%20a%20glass%20sphere%20that",
+      "image": "examples/video/x-02514.webp"
+    },
+    {
+      "id": "x-02515",
+      "category": "Video",
+      "title": "Red Pandas in a Petri Dish",
+      "model": "Sora",
+      "prompt": "A petri dish with a bamboo forest growing within it that has tiny red pandas running around.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=A%20petri%20dish%20with%20a%20bamboo%20forest%20growing%20within",
+      "image": "examples/video/x-02515.webp"
+    },
+    {
+      "id": "x-02516",
+      "category": "Video",
+      "title": "A Fluffy Creature Explores an Enchanted Forest",
+      "model": "Sora",
+      "prompt": "3D animation of a small, round, fluffy creature with big, expressive eyes explores a vibrant, enchanted forest. The creature, a whimsical blend of a rabbit and a squirrel, has soft blue fur and a bushy, striped tail. It hops along a sparkling stream, its eyes wide with wonder. The forest is alive with magical elements: flowers that glow and change colors, trees with leaves in shades of purple and silver, and small floating lights that resemble fireflies. The creature stops to interact playfully with a group of tiny, fairy-like beings dancing around a mushroom ring. The creature looks up in awe at a large, glowing tree that seems to be the heart of the forest.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=3D%20animation%20of%20a%20small%2C%20round%2C%20fluffy%20creature%20with",
+      "image": "examples/video/x-02516.webp"
+    },
+    {
+      "id": "x-02517",
+      "category": "Video",
+      "title": "A Windowsill Flower in Stop Motion",
+      "model": "Sora",
+      "prompt": "A stop motion animation of a flower growing out of the windowsill of a suburban house.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=A%20stop%20motion%20animation%20of%20a%20flower%20growing%20out",
+      "image": "examples/video/x-02517.webp"
+    },
+    {
+      "id": "x-02518",
+      "category": "Video",
+      "title": "An Otter Surfs Tropical Waters",
+      "model": "Sora",
+      "prompt": "An adorable happy otter confidently stands on a surfboard wearing a yellow lifejacket, riding along turquoise tropical waters near lush tropical islands, 3D digital render art style.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=An%20adorable%20happy%20otter%20confidently%20stands%20on%20a%20surfboard",
+      "image": "examples/video/x-02518.webp"
+    },
+    {
+      "id": "x-02519",
+      "category": "Video",
+      "title": "Santorini from Above at Blue Hour",
+      "model": "Sora",
+      "prompt": "Aerial view of Santorini during the blue hour, showcasing the stunning architecture of white Cycladic buildings with blue domes. The caldera views are breathtaking, and the lighting creates a beautiful, serene atmosphere.",
+      "author": {
+        "name": "OpenAI",
+        "profile_url": "https://openai.com/"
+      },
+      "type": "video",
+      "added": "2026-12-27",
+      "platform": "OpenAI",
+      "source_url": "https://openai.com/index/sora/#:~:text=Aerial%20view%20of%20Santorini%20during%20the%20blue%20hour%2C%20showcasing",
+      "image": "examples/video/x-02519.webp"
     }
   ]
 }
