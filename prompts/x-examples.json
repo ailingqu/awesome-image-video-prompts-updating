@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2544,
+    "count": 2586,
     "by_category": {
-      "Photography": 795,
-      "Illustration & 3D": 705,
+      "Photography": 802,
+      "Illustration & 3D": 724,
       "Product & Brand": 243,
-      "Food & Drink": 188,
-      "Poster Design": 221,
+      "Food & Drink": 193,
+      "Poster Design": 222,
       "UI & Graphic": 65,
-      "Video": 327
+      "Video": 337
     },
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "examples": [
     {
@@ -37943,6 +37943,710 @@
       "platform": "OpenAI",
       "source_url": "https://openai.com/index/sora/#:~:text=Borneo%20wildlife%20on%20the%20Kinabatangan%20River",
       "image": "examples/video/x-02561.webp"
+    },
+    {
+      "id": "x-02562",
+      "category": "Photography",
+      "title": "Blue and Orange Wings at the Waterline",
+      "model": "Midjourney 5.2",
+      "prompt": "Create a highly detailed and dynamic image of a swallow in mid-flight just inches above a calm body of water, its wings spread wide and downward as if braking its speed (weight: 0.4). The bird's feathers are a deep blue with a vivid orange underbelly, and its reflection is clear in the glass-like surface of the water (weight: 0.3). The water is a muted green, suggestive of a pond or lake, with ripples emanating from the point of nearest contact to the bird (weight: 0.1). The scene is serene and isolated, with a focus on the precise moment of symmetry between the bird and its reflection (weight: 0.2). Use natural, ambient lighting to emphasize the tranquility of the scene, with a soft bokeh effect in the background to hint at a forest or lush greenery, providing a gentle contrast and depth to the composition (weight: 0.1)",
+      "author": {
+        "name": "ProfessorOG",
+        "handle": "ProfessorOG",
+        "profile_url": "https://prompthero.com/user/ProfessorOG"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/614114b2c11-midjourney-52-water-waltz",
+      "image": "examples/photography/x-02562.webp"
+    },
+    {
+      "id": "x-02563",
+      "category": "Photography",
+      "title": "Crested Raptor against a Soft Green Forest",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "The image captures a regal and striking bird, likely a type of large raptor or eagle, perching on a branch. The bird has a robust physique covered in grey feathers with a darker shading along its wings and back, featuring a distinctive, mohawk-like tuft of feathers on its head that adds to an appearance of formidable elegance. A prominent beak, sharp and slightly open, coupled with piercing eyes, enhances the bird's intense gaze suggesting vigilance or alertness. The backdrop, blurred with hints of green and light, suggests a natural, possibly dense forest habitat, focusing attention squarely on the bird as the central figure. The overall mood of the image, combined with the bird's pose and features, communicates a strong sense of the wild and the untamed essence of nature.",
+      "author": {
+        "name": "ham5193",
+        "handle": "ham5193",
+        "profile_url": "https://prompthero.com/user/ham5193"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/28530f9c3d2-flux-flux-11-pro-ultra-the-image-captures-a-regal-and-striking-bird-likely-a-type-of-large-raptor-or-eagle-perching-on-a-branch",
+      "image": "examples/photography/x-02563.webp"
+    },
+    {
+      "id": "x-02564",
+      "category": "Photography",
+      "title": "Backlit Pink Blossoms by the Window",
+      "model": "Midjourney 5.2",
+      "prompt": "there is a vase with flowers on it in a room, surreal waiizi flowers, intense sunlight, very beautiful ambient light, soft bloom lighting, lights with bloom, beautiful natural backlight, pink zen style, light bloom sunlight, beautiful ambient light, beautifully backlit, stunning sunny lighting, glowing flowers, extremely beautiful lighting, light bloom, glowing from inside, beautifully lit --v 5.2 --q 2 --s 200",
+      "author": {
+        "name": "aaaail_kim",
+        "handle": "aaaail_kim",
+        "profile_url": "https://prompthero.com/user/aaaail_kim"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/bb32473ae48-midjourney-52-there-is-a-vase-with-flowers-on-it-in-a-room-surreal-waiizi-flowers-intense-sunlight-very-beautiful-ambient-light",
+      "image": "examples/photography/x-02564.webp"
+    },
+    {
+      "id": "x-02565",
+      "category": "Photography",
+      "title": "Pale Tidal Pools on a Misty Coast",
+      "model": "Midjourney 5.1",
+      "prompt": "a polaroid picture of a body of water, soft-sanded coastlines, pastel sky, ocean shoreline on the horizon, ocean specular --q 2 --v 5.1 --ar 3:2",
+      "author": {
+        "name": "lexxsand89",
+        "handle": "lexxsand89",
+        "profile_url": "https://prompthero.com/user/lexxsand89"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/6c0715ac4c3-midjourney-51-a-polaroid-picture-of-a-body-of-water-soft-sanded-coastlines-pastel-sky-ocean-shoreline-on-the-horizon-ocean-specular",
+      "image": "examples/photography/x-02565.webp"
+    },
+    {
+      "id": "x-02566",
+      "category": "Photography",
+      "title": "A Sunken Sofa in a Tropical Garden",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "high resolution photography landscape design, absolutely open space and blended with the garden, flat space, monstera deliciosa and other tropical plants, dreamy space for conversation pit, micelio and wood for the floor, begonia rex, sedums, bauhaus futuristic furniture and funny decoration, beige blue salmon pastel palette furniture, landscape design magazine, cozy atmosphere, party",
+      "author": {
+        "name": "Panic",
+        "handle": "Panic",
+        "profile_url": "https://prompthero.com/user/Panic"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3a973266c7a-stable-diffusion-15-high-resolution-photography-landscape-design-absolutely-open-space-and-blended-with-the-garden-flat-space-monstera-deliciosa-and-other-tropical",
+      "image": "examples/photography/x-02566.webp"
+    },
+    {
+      "id": "x-02567",
+      "category": "Photography",
+      "title": "Hot Air Balloon and Birds over Cappadocia",
+      "model": "flux-1.1-pro",
+      "prompt": "realistic soft image of sunrise in cappadocia, close up hot air baloon, birds flaying behind",
+      "author": {
+        "name": "70d813c5292",
+        "handle": "70d813c5292",
+        "profile_url": "https://prompthero.com/user/70d813c5292"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ba830a1d801-flux-flux-11-pro-realistic-soft-image-of-sunrise-in-cappadocia-close-up-hot-air-baloon-birds-flaying-behind",
+      "image": "examples/photography/x-02567.webp"
+    },
+    {
+      "id": "x-02568",
+      "category": "Photography",
+      "title": "Morning Dew on a Mushroom Cap",
+      "model": "Openjourney 4",
+      "prompt": "photo\nclose-up\nAnt perspective\nUmbrella mushroom in the forest\nThere is morning dew\ndrizzling\nLight source shines from top to bottom\nUmbrella mushrooms are very thin and have a light-transmitting effect",
+      "author": {
+        "name": "Jrin",
+        "handle": "Jrin",
+        "profile_url": "https://prompthero.com/user/Jrin"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/88e7d7ff9fd-openjourney-4-photo-close-up-ant-perspective-umbrella-mushroom-in-the-forest-there-is-morning-dew-drizzling-light-source-shines-from-top",
+      "image": "examples/photography/x-02568.webp"
+    },
+    {
+      "id": "x-02569",
+      "category": "Illustration & 3D",
+      "title": "A Phoenix Assembled from Tiny Birds",
+      "model": "flux-1.1-pro",
+      "prompt": "A majestic phoenix-like bird with the Hoopoe bird head ,composed entirely of various smaller birds with a detailed ,Hoopoe bird head , with intricate details and vibrant colors. The bird is in mid-flight, with wings spread wide, showcasing a mix of tropical and forest birds like parrots, doves, and hummingbirds. The background is a soft, ethereal white . The style is a blend of surrealism and detailed illustration, with a watercolor effect,very high detail,",
+      "author": {
+        "name": "706dbfdef7b",
+        "handle": "706dbfdef7b",
+        "profile_url": "https://prompthero.com/user/706dbfdef7b"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f341a87f8b3-flux-flux-11-pro-a-majestic-phoenix-like-bird-with-the-hoopoe-bird-head-composed-entirely-of-various-smaller-birds-with-a-detailed-hoopoe",
+      "image": "examples/illustration-3d/x-02569.webp"
+    },
+    {
+      "id": "x-02570",
+      "category": "Illustration & 3D",
+      "title": "A Castle in an Iridescent Droplet",
+      "model": "FLUX.1 [Dev]",
+      "prompt": "A mesmerizing dance of oil and water, creating intricate, iridescent patterns across the surface. At the heart of the oil slick, a translucent orb shimmers, revealing a miniature castle nestled within, as if glimpsed through a portal to another dimension. Macro perspective, Ultra-detailed, Hyperrealistic, Vivid, iridescent colors swirling in the oil, Water droplets beading on the oil's surface, Castle within the orb meticulously detailed, Sunlight refracting through the oil, casting rainbows, The scene evokes wonder and curiosity. Perfectly spherical, Translucent with subtle distortions, Castle within is clear and in focus, Medieval style, Stone walls, towers, and a drawbridge, Lush green landscape surrounding it, A dark, reflective surface to contrast the colors, Hints of light sources reflecting in the oil",
+      "author": {
+        "name": "Verinax",
+        "handle": "Verinax",
+        "profile_url": "https://prompthero.com/user/Verinax"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/43d6bad8c23-flux-flux1-dev-a-mesmerizing-dance-of-oil-and-water-creating-intricate-iridescent-patterns-across-the-surface-at-the-heart-of-the-oil",
+      "image": "examples/illustration-3d/x-02570.webp"
+    },
+    {
+      "id": "x-02571",
+      "category": "Illustration & 3D",
+      "title": "Floating Castle with a Giant Propeller",
+      "model": "Fluxmania Legacy",
+      "prompt": "An atmospheric painting of ancient castle on an island in the sky. The castle is floating in the air. huge propeller turns and gains thrust. Moss and ivy fringe the spires of the castle, and trees grow in the castle yard, indicating that the castle has long been abandoned. On the ground is a vast expanse of earth. epic,cinematic,trending on artstation, intricate detail, cinematic lighting, epic composition, cinematic, detailed landscape from above, isometric",
+      "author": {
+        "name": "srv85",
+        "handle": "srv85",
+        "profile_url": "https://prompthero.com/user/srv85"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a0978511607-fluxmania-fluxmania-legacy-an-atmospheric-painting-of-ancient-castle-on-an-island-in-the-sky-the-castle-is-floating-in-the-air-huge",
+      "image": "examples/illustration-3d/x-02571.webp"
+    },
+    {
+      "id": "x-02572",
+      "category": "Illustration & 3D",
+      "title": "Moonlit Towers above the Clouds",
+      "model": "Midjourney 6",
+      "prompt": "wide-angle view, grand castle floating in a sky-filled with clouds surrounded by high altitudes, with glowing skyward symbols embedded into the castle walls, the scene is illuminated by a moon in the background, casting a cloudy gray hue over the landscape, in the style of a sky-themed oil painting, ultra-detailed, realistic textures --ar 9:16 --style raw --stylize 300 --v 6.1",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/0ee1225d05b-midjourney-6-wide-angle-view-grand-castle-floating-in-a-sky-filled-with-clouds-surrounded-by-high-altitudes-with-glowing-skyward-symbols",
+      "image": "examples/illustration-3d/x-02572.webp"
+    },
+    {
+      "id": "x-02573",
+      "category": "Illustration & 3D",
+      "title": "A Turquoise Castle in a Medieval Town",
+      "model": "FLUX Dev",
+      "prompt": "From a bird's-eye view, a medieval town sprawls with cobbled streets, stone houses, and bustling market stalls. At the center of this ordinary scene stands a massive turquoise castle, its walls glowing in stark contrast against the muted browns and greys of the surrounding structures. Sunlight catches on the vibrant stone, casting a surreal glow over the square. The castle’s towering spires reach toward the sky, dominating the landscape with an otherworldly aura that clashes beautifully with the familiar, aged surroundings. [Rich contrast, glowing light, dreamlike atmosphere].",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/887d5ca3b87-flux-dev-from-a-birds-eye-view-a-medieval-town-sprawls-with-cobbled-streets-stone-houses-and-bustling-market-stalls-at-the",
+      "image": "examples/illustration-3d/x-02573.webp"
+    },
+    {
+      "id": "x-02574",
+      "category": "Illustration & 3D",
+      "title": "A Chocolate Waterfall at Sunset",
+      "model": "flux-1.1-pro",
+      "prompt": "An awe-inspiring, photorealistic fantasy landscape where everything is made entirely of chocolate. At the heart of the scene is a massive chocolatefall cascading from a towering cliff of dark chocolate, its silky streams flowing smoothly into a wide, glistening river of milk chocolate. The surrounding terrain features hills made of chocolate fudge, trees with branches of chocolate-covered pretzel and leaves shaped like delicate curls of white and ruby chocolate. Chocolate rocks, candy cane reeds, and cocoa bean flowers add intricate details to the landscape. A glossy caramel mist rises from the base of the waterfall, reflecting the golden light of a setting sun in the distance, creating a dreamy and decadent atmosphere. In the foreground, a cobblestone path of chocolate truffles leads toward a quaint chocolate village nestled between the cocoa hills, with gingerbread-roofed cottages and chocolate chip windows. The lighting is golden-hour soft, highlighting the rich textures and reflective surfaces, with highly detailed rendering: wet chocolate glisten, crumbly soil of cocoa powder, and the molten flow of the waterfall. Shot in ultra-wide 24mm cinematic lens, 8K photorealism, highly immersive and visually indulgent, evoking a dreamlike sense of wonder and delicious fantasy.",
+      "author": {
+        "name": "Pulsar212121",
+        "handle": "Pulsar212121",
+        "profile_url": "https://prompthero.com/user/Pulsar212121"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ef8fa8ea4b2-flux-flux-11-pro-an-awe-inspiring-photorealistic-fantasy-landscape-where-everything-is-made-entirely-of-chocolate-at-the-heart-of-the-scene-is",
+      "image": "examples/illustration-3d/x-02574.webp"
+    },
+    {
+      "id": "x-02575",
+      "category": "Illustration & 3D",
+      "title": "A White Dove Rising from a Chocolate Splash",
+      "model": "flux-1.1-pro",
+      "prompt": "dove of chocolate flaying from spread chocolate.",
+      "author": {
+        "name": "amgadR",
+        "handle": "amgadR",
+        "profile_url": "https://prompthero.com/user/amgadR"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/bfae273b1f6-flux-flux-11-pro-dove-of-chocolate-flaying-from-spread-chocolate",
+      "image": "examples/illustration-3d/x-02575.webp"
+    },
+    {
+      "id": "x-02576",
+      "category": "Illustration & 3D",
+      "title": "Isometric Tropical Waterfall Garden",
+      "model": "DreamShaper 7",
+      "prompt": "a 3d model of a tropical garden with waterfall and trees, isometric 3d fantasy island, beautiful isometric garden, very detailed paradise, highly detailed 3 d art, isometric game art, isometric 2 d game art, isometric art, very detailed isometric, 3d game art, 3 d game art, 3d shaded art, 3 d artwork",
+      "author": {
+        "name": "Jayman76",
+        "handle": "Jayman76",
+        "profile_url": "https://prompthero.com/user/Jayman76"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ea2166971ab-dreamshaper-7-a-3d-model-of-a-tropical-garden-with-waterfall-and-trees-isometric-3d-fantasy-island-beautiful-isometric-garden-very-detailed",
+      "image": "examples/illustration-3d/x-02576.webp"
+    },
+    {
+      "id": "x-02577",
+      "category": "Illustration & 3D",
+      "title": "Miniature Glass House for a Botanist",
+      "model": "nano-banana-pro",
+      "prompt": "isometric render, botanist house, potted ferns, misty morning light, blender rendering, 45-degree isometric, highly detailed, cute miniature scale, soft illumination, solid pastel color background --ar 9:16 --raw --stylize 200",
+      "author": {
+        "name": "dinesh",
+        "handle": "dinesh",
+        "profile_url": "https://prompthero.com/user/dinesh"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a2541ace261-nano-banana-nano-banana-pro-isometric-render-botanist-house-potted-ferns-misty-morning-light-blender-rendering-45-degree-isometric-highly-detailed-cute-miniature-scale-soft",
+      "image": "examples/illustration-3d/x-02577.webp"
+    },
+    {
+      "id": "x-02578",
+      "category": "Illustration & 3D",
+      "title": "A Two-Story House in Technical Linework",
+      "model": "DreamShaper 7",
+      "prompt": "isometric technical drawing, a detailed blueprint of a two-tiered residence, presented in the style of an isometric technical drawing. The house features an upper and lower floor, with an array of windows and doors intricately marked on the facade. The drawing boasts a monochromatic color scheme, with each line and angle carefully plotted, evoking a sense of mathematical precision. The overall mood is one of structural elegance and technical mastery, transforming the simple drawing into a labyrinth of geometric beauty",
+      "author": {
+        "name": "ai_track",
+        "handle": "ai_track",
+        "profile_url": "https://prompthero.com/user/ai_track"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2dfae8019ce-dreamshaper-7-isometric-technical-drawing-a-detailed-blueprint-of-a-two-tiered-residence-presented-in-the-style-of-an-isometric-technical-drawing",
+      "image": "examples/illustration-3d/x-02578.webp"
+    },
+    {
+      "id": "x-02579",
+      "category": "Illustration & 3D",
+      "title": "Pink Umbrella Tethered to a Tiny Balloon",
+      "model": "DreamShaper 7",
+      "prompt": "An image of an umbrella flying in the air tied to a balloon",
+      "author": {
+        "name": "7cd2c54c9bc",
+        "handle": "7cd2c54c9bc",
+        "profile_url": "https://prompthero.com/user/7cd2c54c9bc"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/4fb084e3bdd-dreamshaper-7-an-image-of-an-umbrella-flying-in-the-air-tied-to-a-balloon",
+      "image": "examples/illustration-3d/x-02579.webp"
+    },
+    {
+      "id": "x-02580",
+      "category": "Illustration & 3D",
+      "title": "Golden Tree of Life in a Glass Sphere",
+      "model": "Midjourney 5.2",
+      "prompt": "A tree lit in the dark, golden sacred tree, Tree of Life, intricate, its crown within a translucent crystal sphere, Cosmic tree of life, beautiful light upwards, Seed of Doubt, master piece",
+      "author": {
+        "name": "Dallas59",
+        "handle": "Dallas59",
+        "profile_url": "https://prompthero.com/user/Dallas59"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3612a74f18c-midjourney-52-a-tree-lit-in-the-dark-golden-sacred-tree-tree-of-life-intricate-its-crown-within-a-translucent-crystal-sphere",
+      "image": "examples/illustration-3d/x-02580.webp"
+    },
+    {
+      "id": "x-02581",
+      "category": "Illustration & 3D",
+      "title": "A Burning Apple with a Bonsai Inside",
+      "model": "Midjourney 5.2",
+      "prompt": "Surreal image of an apple with a tree inside it. The apple is ablaze, and the tree is at the center of the apple. The background is a dark blue ocean with a red sky. The apple is a deep red color, and the tree is a dark brown. The tree is a bonsai with a twisted trunk and gnarled branches. The fire is a bright orange, surrounding the apple.",
+      "author": {
+        "name": "CesarM1000",
+        "handle": "CesarM1000",
+        "profile_url": "https://prompthero.com/user/CesarM1000"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/0b6713fb640-midjourney-52-the-forbidden-fruit",
+      "image": "examples/illustration-3d/x-02581.webp"
+    },
+    {
+      "id": "x-02582",
+      "category": "Illustration & 3D",
+      "title": "Watercolor City Street after Rain",
+      "model": "Midjourney 6",
+      "prompt": "watercolor textures to bring depth to landscapes or city scenes. --ar 3:2 --v 6.0",
+      "author": {
+        "name": "Yulil",
+        "handle": "Yulil",
+        "profile_url": "https://prompthero.com/user/Yulil"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/dc3f46d7044-midjourney-6-watercolor-textures-to-bring-depth-to-landscapes-or-city-scenes-ar-32-v-60",
+      "image": "examples/illustration-3d/x-02582.webp"
+    },
+    {
+      "id": "x-02583",
+      "category": "Illustration & 3D",
+      "title": "Blue and White Ceramic Pizza",
+      "model": "FLUX Dev",
+      "prompt": "(glossy ceramic object sliced pizza),A photo of a glossy ceramic pizza made of white ceramic in Gzhel style, with intricate blue and white patterns. The ceramic pizza has ceramic toppings in blue hues, and it's set indoors in a cozy, dimly lit pizzeria. (glossy ceramic object sliced pizza)",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/065539ce772-flux-dev-glossy-ceramic-object-sliced-pizzaa-photo-of-a-glossy-ceramic-pizza-made-of-white-ceramic-in-gzhel-style-with-intricate",
+      "image": "examples/illustration-3d/x-02583.webp"
+    },
+    {
+      "id": "x-02584",
+      "category": "Illustration & 3D",
+      "title": "A Glowing Nebula in a Kitchen Jar",
+      "model": "Deliberate v2",
+      "prompt": "a nebula in a glass jar, vivid detail, (nebula), jar standing on the kitchen table, highly detailed, intricate, (bloom), particle effects, cinematic lighting, shallow depth of field, sharp focus, cinematic film still, dynamic angle",
+      "author": {
+        "name": "ArtEnthusiast",
+        "handle": "ArtEnthusiast",
+        "profile_url": "https://prompthero.com/user/ArtEnthusiast"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/84c5a438167-deliberate-v2-a-nebula-in-a-glass-jar-vivid-detail-nebula-jar-standing-on-the-kitchen-table-highly-detailed-intricate-bloom-particle",
+      "image": "examples/illustration-3d/x-02584.webp"
+    },
+    {
+      "id": "x-02585",
+      "category": "Illustration & 3D",
+      "title": "Red and Blue Nebula in a Star Field",
+      "model": "FLUX Dev",
+      "prompt": "A nebula in space resembling a galaxy. An intricate star field stretches out like threads against the nebula's dramatic colors.",
+      "author": {
+        "name": "FatTerryDododo",
+        "handle": "FatTerryDododo",
+        "profile_url": "https://prompthero.com/user/FatTerryDododo"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b25ed8196a4-flux-dev-httpstheblokelive",
+      "image": "examples/illustration-3d/x-02585.webp"
+    },
+    {
+      "id": "x-02586",
+      "category": "Illustration & 3D",
+      "title": "Flowers and an Open Book in Still Life",
+      "model": "DreamShaper 7",
+      "prompt": "a traditional still life painting of a vase full of flowers and some books on a table",
+      "author": {
+        "name": "04d16d9e5aa",
+        "handle": "04d16d9e5aa",
+        "profile_url": "https://prompthero.com/user/04d16d9e5aa"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/568ab9caa0b-dreamshaper-7-a-traditional-still-life-painting-of-a-vase-full-of-flowers-and-some-books-on-a-table",
+      "image": "examples/illustration-3d/x-02586.webp"
+    },
+    {
+      "id": "x-02587",
+      "category": "Illustration & 3D",
+      "title": "A Steam Train Emerging from a Blizzard",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "A lone steam train, its metallic body gleaming faintly under the moonlight, cuts through a fierce snowstorm at night. The train is a classic locomotive design, its powerful form pushing forward through heavy, swirling snow. The surrounding landscape is a dark, frozen forest, with towering, snow-laden trees on either side, their branches heavy with ice. A thick, ethereal mist blankets the scene, partially obscuring the train and the trees, creating an atmosphere of mystery and solitude. The moon, a pale disc in the stormy sky, casts long, dramatic shadows across the snow. The overall lighting is a cool, subdued palette of blues and grays, with the train's headlamp providing a warm, golden glow. The composition is a wide shot, emphasizing the train's journey through the hostile environment. The style blends realism with a touch of romanticism, evoking a sense of adventure and the raw beauty of winter. The scene's mood is one of perseverance and determination.",
+      "author": {
+        "name": "Bumtzi",
+        "handle": "Bumtzi",
+        "profile_url": "https://prompthero.com/user/Bumtzi"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/4686a928b66-flux-flux-11-pro-ultra-a-lone-steam-train-its-metallic-body-gleaming-faintly-under-the-moonlight-cuts-through-a-fierce-snowstorm-at-night-the",
+      "image": "examples/illustration-3d/x-02587.webp"
+    },
+    {
+      "id": "x-02588",
+      "category": "Food & Drink",
+      "title": "Milk Chocolate Bar with Cocoa Pods",
+      "model": "DALL·E 3",
+      "prompt": "A product photography shot in a wide format highlighting a milk chocolate bar. The word 'CHOCOLATE' stands out embossed on its surface. In the backdrop, cocoa pods and chocolate shavings create a bokeh effect. Taken on: DSLR, Wide-angle lens, Canon EOS R6.",
+      "author": {
+        "name": "Mohsene",
+        "handle": "Mohsene",
+        "profile_url": "https://prompthero.com/user/Mohsene"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/8e876430809-dalle-3-a-product-photography-shot-in-a-wide-format-highlighting-a-milk-chocolate-bar-the-word-chocolate-stands-out-embossed-on",
+      "image": "examples/food-drink/x-02588.webp"
+    },
+    {
+      "id": "x-02589",
+      "category": "Food & Drink",
+      "title": "Chocolate Éclair with a Glossy Glaze",
+      "model": "Midjourney 5.2",
+      "prompt": "Decadent Chocolate Treats Present a rich chocolate éclair with creamy filling on a background of deep brown",
+      "author": {
+        "name": "Dallas59",
+        "handle": "Dallas59",
+        "profile_url": "https://prompthero.com/user/Dallas59"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5ff5c2d882c-midjourney-52-decadent-chocolate-treats-present-a-rich-chocolate-clair-with-creamy-filling-on-a-background-of-deep-brown",
+      "image": "examples/food-drink/x-02589.webp"
+    },
+    {
+      "id": "x-02590",
+      "category": "Food & Drink",
+      "title": "Fresh Cookies with Melting Chocolate Chips",
+      "model": "Midjourney 6",
+      "prompt": "A close-up of a plate of chocolate chip cookies showcasing their soft texture and vibrant color, photorealistic, mouthwatering, dripping chocolate on some cookies adds to the visual appeal --ar 9:16 --stylize 750 --v 6.1",
+      "author": {
+        "name": "NorthmoorAI",
+        "handle": "NorthmoorAI",
+        "profile_url": "https://prompthero.com/user/NorthmoorAI"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/6d9ed93dd9e-midjourney-6-a-close-up-of-a-plate-of-chocolate-chip-cookies-showcasing-their-soft-texture-and-vibrant-color-photorealistic-mouthwatering-dripping",
+      "image": "examples/food-drink/x-02590.webp"
+    },
+    {
+      "id": "x-02591",
+      "category": "Food & Drink",
+      "title": "Golden Samosas with Two Chutneys",
+      "model": "Midjourney 7",
+      "prompt": "Several golden-brown, triangular samosas are arranged on a wooden platter.  The samosas are topped with fresh herbs, and their pastry is crisp and flaky.  Small metal bowls containing vibrant, red and pink salsa or chutney are visible in the background, adding color to the image. The wooden platter provides a warm, natural backdrop to the samosas. The lighting is focused on the samosas, highlighting their textures and colors.  The composition showcases the samosas in the foreground, with the bowls of chutney slightly out of focus in the middle ground.  The perspective is slightly above the food, capturing details of the pastry. The atmosphere is warm and inviting, suggesting a restaurant or food presentation.  The focus is entirely on the samosas, which are the central subject of the image.",
+      "author": {
+        "name": "cecil",
+        "handle": "cecil",
+        "profile_url": "https://prompthero.com/user/cecil"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/07e8850c16b-midjourney-7-several-golden-brown-triangular-samosas-are-arranged-on-a-wooden-platter-the-samosas-are-topped-with-fresh-herbs-and-their",
+      "image": "examples/food-drink/x-02591.webp"
+    },
+    {
+      "id": "x-02592",
+      "category": "Food & Drink",
+      "title": "Volcano Cake with Molten Icing",
+      "model": "FLUX Dev",
+      "prompt": "A stunning cake shaped like an erupting volcano, crafted with rich, flowing layers of creamy frosting. The peak oozes with molten lava, made from glossy red and orange icing, spilling dramatically down the sides and onto the table. The texture of the volcano is intricately detailed, with swirls of chocolate and caramel mimicking the rocky surface, while edible smoke billows from the top. The scene is alive with motion, the lava appearing to pool and bubble over the edge, creating a vivid, action-packed centerpiece with a dramatic, high-concept vibe.",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/197bb6868a1-flux-dev-a-stunning-cake-shaped-like-an-erupting-volcano-crafted-with-rich-flowing-layers-of-creamy-frosting-the-peak-oozes-with",
+      "image": "examples/food-drink/x-02592.webp"
+    },
+    {
+      "id": "x-02593",
+      "category": "Poster Design",
+      "title": "Two-Ink Desert Cactus Print",
+      "model": "Midjourney 6",
+      "prompt": "Risograph print of a cactus, simple linocut style, with a colorful background and an orange and blue color palette, featuring simple shapes and a woodcut texture, with a 2D flat design, bold lines, and high contrast --ar 1:2 --stylize 750",
+      "author": {
+        "name": "NorthmoorAI",
+        "handle": "NorthmoorAI",
+        "profile_url": "https://prompthero.com/user/NorthmoorAI"
+      },
+      "type": "image",
+      "added": "2026-12-29",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/6970e60e1f1-midjourney-6-risograph-print-of-a-cactus-simple-linocut-style-with-a-colorful-background-and-an-orange-and-blue-color-palette-featuring",
+      "image": "examples/poster-design/x-02593.webp"
+    },
+    {
+      "id": "x-02594",
+      "category": "Video",
+      "title": "Three Cats in Berets at a Paris Café",
+      "model": "Snap Video",
+      "prompt": "A trio of fashionable, beret-clad cats sips coffee at a chic Parisian cafe., time-lapse photography",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=A%20trio%20of%20fashionable%2C%20beret%2Dclad%20cats%20sips%20coffee%20at%20a%20chic%20Parisian%20cafe.%2C%20time%2Dlapse%20photography",
+      "image": "examples/video/x-02594.webp"
+    },
+    {
+      "id": "x-02595",
+      "category": "Video",
+      "title": "Otters at a Meadow Tea Party",
+      "model": "Snap Video",
+      "prompt": "In a sunlit meadow, otters don tiny bowties and engage in a formal tea party on a miniature table. Cinematic close-ups of their adorable expressions, camera smoothly circling the scene.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=In%20a%20sunlit%20meadow%2C%20otters%20don%20tiny%20bowties%20and%20engage%20in%20a%20formal%20tea%20party%20on%20a%20miniature%20table.%20Cinematic%20close%2Dups%20of%20their%20adorable%20expressions%2C%20camera%20smoothly%20circling%20the%20scene.",
+      "image": "examples/video/x-02595.webp"
+    },
+    {
+      "id": "x-02596",
+      "category": "Video",
+      "title": "A Golden Hamster in Boxing Gloves",
+      "model": "Snap Video",
+      "prompt": "A cute golden hamster throwing punches wearing pair of boxing gloves in a boxing ring",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=A%20cute%20golden%20hamster%20throwing%20punches%20wearing%20pair%20of%20boxing%20gloves%20in%20a%20boxing%20ring",
+      "image": "examples/video/x-02596.webp"
+    },
+    {
+      "id": "x-02597",
+      "category": "Video",
+      "title": "Golden Retriever at a Beach Picnic",
+      "model": "Snap Video",
+      "prompt": "A golden retriever has a picnic on a beautiful tropical beach at sunset, high resolution.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=A%20golden%20retriever%20has%20a%20picnic%20on%20a%20beautiful%20tropical%20beach%20at%20sunset%2C%20high%20resolution.",
+      "image": "examples/video/x-02597.webp"
+    },
+    {
+      "id": "x-02598",
+      "category": "Video",
+      "title": "Raindrop Splash on a Rainforest Leaf",
+      "model": "Snap Video",
+      "prompt": "Within a rainforest, a raindrop splashes onto a lush leaf. Execute rapid, dynamic close-ups to capture the cascading water droplets and the vibrant reflections on the foliage.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Within%20a%20rainforest%2C%20a%20raindrop%20splashes%20onto%20a%20lush%20leaf.%20Execute%20rapid%2C%20dynamic%20close%2Dups%20to%20capture%20the%20cascading%20water%20droplets%20and%20the%20vibrant%20reflections%20on%20the%20foliage.",
+      "image": "examples/video/x-02598.webp"
+    },
+    {
+      "id": "x-02599",
+      "category": "Video",
+      "title": "Two Cats at the Chessboard",
+      "model": "Snap Video",
+      "prompt": "Cats engage in a strategic chess match on an ornate board. High-resolution details of the chess pieces and board, precise camera movements following the strategic moves, and 4K resolution to capture the intensity of the match.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Cats%20engage%20in%20a%20strategic%20chess%20match%20on%20an%20ornate%20board.%20High%2Dresolution%20details%20of%20the%20chess%20pieces%20and%20board%2C%20precise%20camera%20movements%20following%20the%20strategic%20moves%2C%20and%204K%20resolution%20to%20capture%20the%20intensity%20of%20the%20match.",
+      "image": "examples/video/x-02599.webp"
+    },
+    {
+      "id": "x-02600",
+      "category": "Video",
+      "title": "Otters Reading the Morning News",
+      "model": "Snap Video",
+      "prompt": "Within a cozy reading nook, otters don reading glasses and engross themselves in tiny newspapers, appearing absorbed in the latest otter news. Use cinematic framing techniques to capture their expressions, with the camera executing subtle dollying movements to evoke the charm of the otters' human-like activities.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Within%20a%20cozy%20reading%20nook%2C%20otters%20don%20reading%20glasses%20and%20engross%20themselves%20in%20tiny%20newspapers%2C%20appearing%20absorbed%20in%20the%20latest%20otter%20news.%20Use%20cinematic%20framing%20techniques%20to%20capture%20their%20expressions%2C%20with%20the%20camera%20executing%20subtle%20dollying%20movements%20to%20evoke%20the%20charm%20of%20the%20otters%27%20human%2Dlike%20activities.",
+      "image": "examples/video/x-02600.webp"
+    },
+    {
+      "id": "x-02601",
+      "category": "Video",
+      "title": "Clouds Racing over a Fantasy Island",
+      "model": "Snap Video",
+      "prompt": "Time lapse at a fantasy landscape, 4k, high resolution.",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Time%20lapse%20at%20a%20fantasy%20landscape%2C%204k%2C%20high%20resolution.",
+      "image": "examples/video/x-02601.webp"
+    },
+    {
+      "id": "x-02602",
+      "category": "Video",
+      "title": "A Supernova Bursts into Light",
+      "model": "Snap Video",
+      "prompt": "A supernova explosion in space",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=A%20supernova%20explosion%20in%20space",
+      "image": "examples/video/x-02602.webp"
+    },
+    {
+      "id": "x-02603",
+      "category": "Video",
+      "title": "Noodles Falling into a Bowl of Soup",
+      "model": "Snap Video",
+      "prompt": "Noodles falling into a bowl of soup",
+      "author": {
+        "name": "Snap Video team (Willi Menapace et al.)",
+        "profile_url": "https://snap-research.github.io/snapvideo/"
+      },
+      "type": "video",
+      "added": "2026-12-29",
+      "platform": "Snap Research",
+      "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Noodles%20falling%20into%20a%20bowl%20of%20soup",
+      "image": "examples/video/x-02603.webp"
     }
   ]
 }
