@@ -1,4 +1,4 @@
-# Product & Brand — 243 community examples
+# Product & Brand — 244 community examples
 
 [← Back to Community Examples](../EXAMPLES.md) · Page 1 / 3: **1** · [2](./x-product-brand-2.md) · [3](./x-product-brand-3.md)
 

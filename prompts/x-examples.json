@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2586,
+    "count": 2630,
     "by_category": {
-      "Photography": 802,
-      "Illustration & 3D": 724,
-      "Product & Brand": 243,
-      "Food & Drink": 193,
+      "Photography": 813,
+      "Illustration & 3D": 740,
+      "Product & Brand": 244,
+      "Food & Drink": 196,
       "Poster Design": 222,
-      "UI & Graphic": 65,
-      "Video": 337
+      "UI & Graphic": 66,
+      "Video": 349
     },
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "examples": [
     {
@@ -38647,6 +38647,742 @@
       "platform": "Snap Research",
       "source_url": "https://snap-research.github.io/snapvideo/our_samples.html#:~:text=Noodles%20falling%20into%20a%20bowl%20of%20soup",
       "image": "examples/video/x-02603.webp"
+    },
+    {
+      "id": "x-02604",
+      "category": "Product & Brand",
+      "title": "A Ceramic Mug on a Soft Pastel Backdrop",
+      "model": "flux-2-pro",
+      "prompt": "Minimalist product photo of a ceramic mug on a pastel background, soft studio lighting",
+      "author": {
+        "name": "aamrfryfyr",
+        "handle": "aamrfryfyr",
+        "profile_url": "https://prompthero.com/user/aamrfryfyr"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a3103aa7376-flux-flux-2-pro-minimalist-product-photo-of-a-ceramic-mug-on-a-pastel-background-soft-studio-lighting",
+      "image": "examples/product-brand/x-02604.webp"
+    },
+    {
+      "id": "x-02605",
+      "category": "Illustration & 3D",
+      "title": "A City on an Asteroid",
+      "model": "DALL·E 3",
+      "prompt": "A few different sized and shaped asteroids in deep space, asteroids bearing futuristic tech buildings, cosmic Nebula,  retro sci-fi, volumetric Lighting, Celestial background",
+      "author": {
+        "name": "MadScientist",
+        "handle": "MadScientist",
+        "profile_url": "https://prompthero.com/user/MadScientist"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/883fec05399-dalle-3-asteroid-colony",
+      "image": "examples/illustration-3d/x-02605.webp"
+    },
+    {
+      "id": "x-02606",
+      "category": "Photography",
+      "title": "Bonsai in Soft Mist and Bokeh",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "Photograph of a Bonsai Tree, close up, moody lighting, low cover mist, bokeh lights in the background",
+      "author": {
+        "name": "LimTheo",
+        "handle": "LimTheo",
+        "profile_url": "https://prompthero.com/user/LimTheo"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/591765f4e81-stable-diffusion-xl-base-09-photograph-of-a-bonsai-tree-close-up-moody-lighting-low-cover-mist-bokeh-lights-in-the-background",
+      "image": "examples/photography/x-02606.webp"
+    },
+    {
+      "id": "x-02607",
+      "category": "Food & Drink",
+      "title": "Bread Baskets beside a Wood-Fired Oven",
+      "model": "flux-1.1-pro",
+      "prompt": "Still life with traditional breads and Christmas breads, black and gold color palette, wood-fired oven, cozy atmosphere; 8k, intricate details, photorealistic, realistic light, wide angle, kinkfolk photography, A+D architecture",
+      "author": {
+        "name": "David622",
+        "handle": "David622",
+        "profile_url": "https://prompthero.com/user/David622"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/14e64dda117-flux-flux-11-pro-still-life-with-traditional-breads-and-christmas-breads-black-and-gold-color-palette-wood-fired-oven-cozy-atmosphere-8k-intricate",
+      "image": "examples/food-drink/x-02607.webp"
+    },
+    {
+      "id": "x-02608",
+      "category": "Food & Drink",
+      "title": "Watercolor Slices of Bread",
+      "model": "Stable Diffusion 3.5 Large",
+      "prompt": "Bread slices ilustration in watercolor",
+      "author": {
+        "name": "c1e4a01d72d",
+        "handle": "c1e4a01d72d",
+        "profile_url": "https://prompthero.com/user/c1e4a01d72d"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/8ca96ff0e23-stable-diffusion-35-large-bread-slices-ilustration-in-watercolor",
+      "image": "examples/food-drink/x-02608.webp"
+    },
+    {
+      "id": "x-02609",
+      "category": "Photography",
+      "title": "A Riverside Cabin and Fire Pit",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "Rustic mountain cabin retreat.  Peaceful scene of a log cabin nestled amidst lush greenery and a flowing river.  Tranquil outdoor space with wooden chairs positioned around a fire pit.  Blazing fire with dancing flames, surrounded by colorful flowers in terracotta pots.  Riverbank stone path leads to the cabin, with a grassy lawn providing a serene backdrop.  Mountains rise in the background, capped with snow.  Warm, golden light casts soft shadows.  Wooden cabin with visible details, a balcony area is visible.  Calm atmosphere, evokes a feeling of relaxation and tranquility.  Natural, earthy tones dominate the color palette, including browns, greens, and blues.  The image has a pastoral, tranquil, and idyllic feel.  Outdoor seating, and decorative textiles with patterned designs add visual interest.  Focal point is a round, iron fire pit. 8k resolution",
+      "author": {
+        "name": "122fb1d822d",
+        "handle": "122fb1d822d",
+        "profile_url": "https://prompthero.com/user/122fb1d822d"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b501259e36c-flux-flux-11-pro-ultra-rustic-mountain-cabin-retreat-peaceful-scene-of-a-log-cabin-nestled-amidst-lush-greenery-and-a-flowing-river-tranquil-outdoor",
+      "image": "examples/photography/x-02609.webp"
+    },
+    {
+      "id": "x-02610",
+      "category": "Photography",
+      "title": "Candlelit Wildflowers in a Cave",
+      "model": "flux-1.1-pro",
+      "prompt": "A vase full of wild flowers in a clear vase sits on a rock ledge in a cave  there is a small rock table with a candle on it that illuminates the cave there is a bowl of fruits and a small cup of water",
+      "author": {
+        "name": "_OZ_",
+        "handle": "_OZ_",
+        "profile_url": "https://prompthero.com/user/_OZ_"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2f78658dc54-flux-flux-11-pro-a-vase-full-of-wild-flowers-in-a-clear-vase-sits-on-a-rock-ledge-in-a-cave-there-is",
+      "image": "examples/photography/x-02610.webp"
+    },
+    {
+      "id": "x-02611",
+      "category": "Illustration & 3D",
+      "title": "A Woodland Staircase into a Cavern",
+      "model": "DALL·E 3",
+      "prompt": "Staircase in forest leading down to a dark cave",
+      "author": {
+        "name": "MavChat",
+        "handle": "MavChat",
+        "profile_url": "https://prompthero.com/user/MavChat"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/470ac434228-dalle-3-staircase-in-forest-leading-down-to-a-dark-cave",
+      "image": "examples/illustration-3d/x-02611.webp"
+    },
+    {
+      "id": "x-02612",
+      "category": "Photography",
+      "title": "A Bear in the Cave Shadows",
+      "model": "DALL·E 3",
+      "prompt": "Cave Bear in a dark cave, partially obscured behind a rock, glowing eyes, camcorder shot, film grain. photo realistic, low lighting. soft lights",
+      "author": {
+        "name": "Justj_74",
+        "handle": "Justj_74",
+        "profile_url": "https://prompthero.com/user/Justj_74"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e0cd4f84e9e-dalle-3-cave-bear-in-a-dark-cave-partially-obscured-behind-a-rock-glowing-eyes-camcorder-shot-film-grain-photo-realistic-low",
+      "image": "examples/photography/x-02612.webp"
+    },
+    {
+      "id": "x-02613",
+      "category": "Illustration & 3D",
+      "title": "Sunbeams on a Hidden Cave Tree",
+      "model": "DreamShaper 7",
+      "prompt": "beautiful fairy tale tree in a cave, stunning lighting, phraya nakhon cave, stunning, magic, reflections water , god rays, hard shadows --ar 9:16 --q 2",
+      "author": {
+        "name": "4a0a4dcbe6b",
+        "handle": "4a0a4dcbe6b",
+        "profile_url": "https://prompthero.com/user/4a0a4dcbe6b"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e6c6620345a-dreamshaper-7-beautiful-fairy-tale-tree-in-a-cave-stunning-lighting-phraya-nakhon-cave-stunning-magic-reflections-water-god-rays-hard-shadows",
+      "image": "examples/illustration-3d/x-02613.webp"
+    },
+    {
+      "id": "x-02614",
+      "category": "Illustration & 3D",
+      "title": "A Winter Deer in Layered Paper",
+      "model": "flux-1.1-pro",
+      "prompt": "Circular paper cut-out design;  stylized winter forest scene;  silhouette of a deer centrally located;  light teal/mint green background;  dark teal/forest green background layers;  layered paper cut-out effect;  white/off-white  outline;  pine trees, bare branches, and gently sloping hills;  simple, elegant, and peaceful aesthetic;  detailed, precise paper cut style;  flat colors, without gradients;  overall soft pastel and forest green color palette;  light and shadow play within the cut-outs;  wood grain background.",
+      "author": {
+        "name": "JavierGR93",
+        "handle": "JavierGR93",
+        "profile_url": "https://prompthero.com/user/JavierGR93"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/1b3246309c0-flux-flux-11-pro-circular-paper-cut-out-design-stylized-winter-forest-scene-silhouette-of-a-deer-centrally-located-light-tealmint-green-background-dark",
+      "image": "examples/illustration-3d/x-02614.webp"
+    },
+    {
+      "id": "x-02615",
+      "category": "Photography",
+      "title": "A Minimalist Desert House with a Roof Garden",
+      "model": "Midjourney 6",
+      "prompt": "Generate a photorealistic image of a minimalist multi-story house in the United Arab Emirates desert. The house should feature a square-shaped, concrete exterior with a rooftop garden. Include contrasting vegetation against the earthy tones of the desert. Capture this using a high-quality DSLR camera with a sharp lens to emphasize the minimalist design and the vibrant desert landscape. The image should convey a sense of isolation and tranquility, blending modern architecture with the natural beauty of the desert. --ar 16:9 --v 6.0 --s 90 --style raw",
+      "author": {
+        "name": "TheAiChico",
+        "handle": "TheAiChico",
+        "profile_url": "https://prompthero.com/user/TheAiChico"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/7c1ba37423b-midjourney-6-generate-a-photorealistic-image-of-a-minimalist-multi-story-house-in-the-united-arab-emirates-desert-the-house-should-feature",
+      "image": "examples/photography/x-02615.webp"
+    },
+    {
+      "id": "x-02616",
+      "category": "Food & Drink",
+      "title": "A Raspberry on Layered Chocolate Cake",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "The image features a square piece of layered dessert, prominently displayed against a dark, blurred background. The dessert consists of alternating layers of creamy white and rich, dark chocolate, topped with a glossy chocolate glaze. A single, fresh raspberry sits atop the dessert, adding a pop of vibrant red color that contrasts with the dark chocolate. The smooth, reflective surface of the glaze highlights the dessert's elegant presentation. The overall composition emphasizes the dessert's luxurious and indulgent nature, with the raspberry serving as a focal point that draws the viewer's attention. The lighting accentuates the textures and colors, creating a visually appealing and appetizing image.",
+      "author": {
+        "name": "ham5193",
+        "handle": "ham5193",
+        "profile_url": "https://prompthero.com/user/ham5193"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ead366585c7-flux-flux-11-pro-ultra-the-image-features-a-square-piece-of-layered-dessert-prominently-displayed-against-a-dark-blurred-background-the-dessert-consists-of",
+      "image": "examples/food-drink/x-02616.webp"
+    },
+    {
+      "id": "x-02617",
+      "category": "Illustration & 3D",
+      "title": "A Dolphin above a Coral Reef",
+      "model": "Midjourney 5.2",
+      "prompt": "A dolphin swimming in a crystal-clear ocean, with vibrant coral reefs, gracefully gliding, Charles Burns, in fusion of Nuclear, paper art, and captivating beauty --ar 2:3 --v 5.2",
+      "author": {
+        "name": "PromptDoDoAI",
+        "handle": "PromptDoDoAI",
+        "profile_url": "https://prompthero.com/user/PromptDoDoAI"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5989c7c7c23-midjourney-52-a-dolphin-swimming-in-a-crystal-clear-ocean-with-vibrant-coral-reefs-gracefully-gliding-charles-burns-in-fusion-of-nuclear",
+      "image": "examples/illustration-3d/x-02617.webp"
+    },
+    {
+      "id": "x-02618",
+      "category": "Illustration & 3D",
+      "title": "A Clay Mosaic Elephant on an Old Wall",
+      "model": "Midjourney Niji V6",
+      "prompt": "elephant in clay mosaic style on old wall",
+      "author": {
+        "name": "Radzanovski",
+        "handle": "Radzanovski",
+        "profile_url": "https://prompthero.com/user/Radzanovski"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/84fb661a931-midjourney-niji-v6-elephant-in-clay-mosaic-style-on-old-wall",
+      "image": "examples/illustration-3d/x-02618.webp"
+    },
+    {
+      "id": "x-02619",
+      "category": "Illustration & 3D",
+      "title": "A Red Fox in Watercolor",
+      "model": "DreamShaper 7",
+      "prompt": "a watercolor painting of a red fox, an airbrush painting by Lorraine Fox, featured on deviantart, furry art, behance hd, detailed painting, digital illustration",
+      "author": {
+        "name": "5273b5893cb",
+        "handle": "5273b5893cb",
+        "profile_url": "https://prompthero.com/user/5273b5893cb"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b390088a573-dreamshaper-7-a-watercolor-painting-of-a-red-fox-an-airbrush-painting-by-lorraine-fox-featured-on-deviantart-furry-art-behance-hd",
+      "image": "examples/illustration-3d/x-02619.webp"
+    },
+    {
+      "id": "x-02620",
+      "category": "Illustration & 3D",
+      "title": "A Frog with a Tiny Bouquet",
+      "model": "epiCRealism pure Evolution v3",
+      "prompt": "A cartoon Frog holding a bunch of flowers frog amphibian painting",
+      "author": {
+        "name": "589c15dda60",
+        "handle": "589c15dda60",
+        "profile_url": "https://prompthero.com/user/589c15dda60"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/dacbab2a8a3-epicrealism-pure-evolution-v3-a-cartoon-frog-holding-a-bunch-of-flowers-frog-amphibian-painting",
+      "image": "examples/illustration-3d/x-02620.webp"
+    },
+    {
+      "id": "x-02621",
+      "category": "Photography",
+      "title": "A Swamp Frog below a Distant Fortress",
+      "model": "DreamShaper 7",
+      "prompt": "Hyper realistic frog in a Swamp, from the point of view a frog, fortress deep in the background The view is shot by a Nikon dslr with a 20mm.",
+      "author": {
+        "name": "CharliePocketz",
+        "handle": "CharliePocketz",
+        "profile_url": "https://prompthero.com/user/CharliePocketz"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f8673d0a04d-dreamshaper-7-hyper-realistic-frog-in-a-swamp-from-the-point-of-view-a-frog-fortress-deep-in-the-background-the-view",
+      "image": "examples/photography/x-02621.webp"
+    },
+    {
+      "id": "x-02622",
+      "category": "Illustration & 3D",
+      "title": "Sunlight in an Overgrown Victorian Greenhouse",
+      "model": "Midjourney Niji Mode",
+      "prompt": "An abandoned Victorian greenhouse overgrown with lush, exotic plants in the heart of a mystical forest. The style is reminiscent of Claude Monet, Visual Novel, Pastel Art, Splatter Paint, emphasizing natural beauty and detailed flora. Lighting is soft and ethereal, casting a magical glow with a palette of deep greens, earthy browns, and subtle golds. The composition mimics a wide-angle lens, offering a grand, expansive view of the greenhouse's intricate ironwork and the surrounding forest's mystery against an emerald background --stylize 750 --niji",
+      "author": {
+        "name": "charmthirteen",
+        "handle": "charmthirteen",
+        "profile_url": "https://prompthero.com/user/charmthirteen"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/31bade8ee60-midjourney-niji-mode-an-abandoned-victorian-greenhouse-overgrown-with-lush-exotic-plants-in-the-heart-of-a-mystical-forest-the-style-is-reminiscent",
+      "image": "examples/illustration-3d/x-02622.webp"
+    },
+    {
+      "id": "x-02623",
+      "category": "Illustration & 3D",
+      "title": "Pencil Study of a Greenhouse Interior",
+      "model": "Openjourney 4",
+      "prompt": "a pencil drawing of greenhouse, drawn in the style of Leonardo Da Vinci, solar punk, steam punk, photorealistic, diffuse light, artistic, 8k, safe for work",
+      "author": {
+        "name": "13c30bf525d",
+        "handle": "13c30bf525d",
+        "profile_url": "https://prompthero.com/user/13c30bf525d"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/019de206450-openjourney-4-a-pencil-drawing-of-greenhouse-drawn-in-the-style-of-leonardo-da-vinci-solar-punk-steam-punk-photorealistic-diffuse-light",
+      "image": "examples/illustration-3d/x-02623.webp"
+    },
+    {
+      "id": "x-02624",
+      "category": "Photography",
+      "title": "A Seedling inside a Drop of Water",
+      "model": "Stable Diffusion 2.1 768",
+      "prompt": "green plant inside a water drop, volumetric lighting, Photography,",
+      "author": {
+        "name": "Risk_Art077",
+        "handle": "Risk_Art077",
+        "profile_url": "https://prompthero.com/user/Risk_Art077"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/422f64afae9-stable-diffusion-21-768-green-plant-inside-a-water-drop-volumetric-lighting-photography",
+      "image": "examples/photography/x-02624.webp"
+    },
+    {
+      "id": "x-02625",
+      "category": "Illustration & 3D",
+      "title": "A Futuristic Beacon in a Storm",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "minimalist sci-fi, solitary lighthouse stands sentinel amidst swirling storm, massive waves crash against it, lighthouse centered, surrounded by turbulent sea, minimalist details, strong shapes, dynamic composition, minimalism, low angle view, stormy ocean with advanced lighthouse, dark storm clouds and giant waves in background, futuristic lighthouse with glowing forcefield in foreground, evening, rain-soaked atmosphere, turbulent mood, dramatic chiaroscuro blue-gray and white lighting, monochromatic blue-gray color palette",
+      "author": {
+        "name": "ERH",
+        "handle": "ERH",
+        "profile_url": "https://prompthero.com/user/ERH"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3d9acdc03e6-flux-flux-11-pro-ultra-minimalist-sci-fi-solitary-lighthouse-stands-sentinel-amidst-swirling-storm-massive-waves-crash-against-it-lighthouse-centered-surrounded-by-turbulent",
+      "image": "examples/illustration-3d/x-02625.webp"
+    },
+    {
+      "id": "x-02626",
+      "category": "Illustration & 3D",
+      "title": "Lotus Blossoms and Turtles across the Waterline",
+      "model": "flux-1.1-pro",
+      "prompt": "A painting of a lotus flower that is blooming and not blooming, above the water, then a lotus stem underwater, and a lotus root in the mud. There are turtles and small fish.",
+      "author": {
+        "name": "6a460666c1f",
+        "handle": "6a460666c1f",
+        "profile_url": "https://prompthero.com/user/6a460666c1f"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b10f13749d5-flux-flux-11-pro-a-painting-of-a-lotus-flower-that-is-blooming-and-not-blooming-above-the-water-then-a-lotus-stem-underwater",
+      "image": "examples/illustration-3d/x-02626.webp"
+    },
+    {
+      "id": "x-02627",
+      "category": "UI & Graphic",
+      "title": "A Lotus in Rainbow Gradients",
+      "model": "DreamShaper 7",
+      "prompt": "Create a minimalist digital illustration of a lotus flower with clean, simple lines. The petals of the lotus should be colored in a gradient that transitions smoothly through the colors of the rainbow. Each petal should fade gently from one color to the next, creating a harmonious and fluid effect. The background should be plain, allowing the focus to remain on the vibrant, multicolored lotus. Ensure the gradient is soft and subtle, giving the image a serene and balanced appearance",
+      "author": {
+        "name": "tangerine5530",
+        "handle": "tangerine5530",
+        "profile_url": "https://prompthero.com/user/tangerine5530"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/12c37f5671a-dreamshaper-7-create-a-minimalist-digital-illustration-of-a-lotus-flower-with-clean-simple-lines-the-petals-of-the-lotus-should-be",
+      "image": "examples/ui-graphic/x-02627.webp"
+    },
+    {
+      "id": "x-02628",
+      "category": "Illustration & 3D",
+      "title": "A Bouquet of Liquid Paint Orchids",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "3d orchids flowers made of fluids  transparant liquid paint vivid and multicolored wet look joined to form an artful spectacular bouquet",
+      "author": {
+        "name": "91e1b4b2a90",
+        "handle": "91e1b4b2a90",
+        "profile_url": "https://prompthero.com/user/91e1b4b2a90"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/64c8b28addb-flux-flux-11-pro-ultra-3d-orchids-flowers-made-of-fluids-transparant-liquid-paint-vivid-and-multicolored-wet-look-joined-to-form-an-artful-spectacular",
+      "image": "examples/illustration-3d/x-02628.webp"
+    },
+    {
+      "id": "x-02629",
+      "category": "Photography",
+      "title": "A Snowy Owl in a Frosted Forest",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "A majestic snowy owl perched on a frost-covered branch in the middle of a vast, snow-laden wilderness. Its piercing golden eyes glow with intelligence, scanning the frozen landscape. The owl’s pristine white feathers are subtly dusted with ice crystals, blending seamlessly with the serene winter surroundings. Snowflakes drift gently from the overcast sky, settling on the owl’s wings. In the background, towering evergreen trees stand coated in heavy snow, their branches bending under the weight. A soft mist rises from the icy ground, adding a mystical ambiance. The scene is cinematic, ultra-detailed, and hyper-realistic, capturing the raw beauty and solitude of nature. The color palette consists of cool blues, silvers, and whites, enhancing the chilling but tranquil environment. Inspired by National Geographic wildlife photography, 8K resolution, photorealism, dramatic lighting, winter serenity.",
+      "author": {
+        "name": "e8fe82808bf",
+        "handle": "e8fe82808bf",
+        "profile_url": "https://prompthero.com/user/e8fe82808bf"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/1dc2b6cf6ba-flux-flux-11-pro-ultra-a-majestic-snowy-owl-perched-on-a-frost-covered-branch-in-the-middle-of-a-vast-snow-laden-wilderness-its",
+      "image": "examples/photography/x-02629.webp"
+    },
+    {
+      "id": "x-02630",
+      "category": "Illustration & 3D",
+      "title": "A Penguin Surfing a Tropical Wave",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "A Humboldt penguin surfing a giant wave in a paradise beach at sunset, captured with a fisheye lens for a dynamic, immersive effect. The sun shines over the turquoise water, reflecting golden and violet tones. The wave’s foam forms a perfect arc as the penguin, with a bold expression, skillfully rides its surfboard. The close focus on the penguin emphasizes its determination and movement, while the curved distortion of the fisheye lens enhances the intensity of the scene. In the background, palm trees sway with the breeze and seagulls soar over the horizon. The image exudes the thrill and majesty of the ocean in a cinematic and vibrant composition, 4k, hyper realistic, focused, extreme details, unreal engine 5, cinematic, masterpiece",
+      "author": {
+        "name": "FrozenPenguin",
+        "handle": "FrozenPenguin",
+        "profile_url": "https://prompthero.com/user/FrozenPenguin"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/63d427f560d-flux-flux-11-pro-ultra-a-humboldt-penguin-surfing-a-giant-wave-in-a-paradise-beach-at-sunset-captured-with-a-fisheye-lens-for-a",
+      "image": "examples/illustration-3d/x-02630.webp"
+    },
+    {
+      "id": "x-02631",
+      "category": "Photography",
+      "title": "A Sunflower beneath the Milky Way",
+      "model": "FLUX Dev",
+      "prompt": "A single sunflower stands in a field of wildflowers at night. Milkyway Shines brightly in the sky, illuminating the field and making the sunflower appear to glow.",
+      "author": {
+        "name": "FatTerryDododo",
+        "handle": "FatTerryDododo",
+        "profile_url": "https://prompthero.com/user/FatTerryDododo"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/7afaa011b4f-flux-dev-httpstheblokelive",
+      "image": "examples/photography/x-02631.webp"
+    },
+    {
+      "id": "x-02632",
+      "category": "Illustration & 3D",
+      "title": "A Moonlit Temple among Trees",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "Beautiful temple surrounded by dense trees, mysterious ambiance, moonlight shining, 8K resolution",
+      "author": {
+        "name": "kjc9378",
+        "handle": "kjc9378",
+        "profile_url": "https://prompthero.com/user/kjc9378"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/1093d310886-flux-flux-11-pro-ultra-beautiful-temple-surrounded-by-dense-trees-mysterious-ambiance-moonlight-shining-8k-resolution",
+      "image": "examples/illustration-3d/x-02632.webp"
+    },
+    {
+      "id": "x-02633",
+      "category": "Illustration & 3D",
+      "title": "A Waterfall Spills out of a Painting",
+      "model": "FLUX Dev",
+      "prompt": "A cozy living room with a soft, plush sofa and a warm, patterned rug at the center. Hanging on the wall is a large painting of a waterfall, but something magical has happened—the water is spilling out of the frame, cascading down onto the floor. Splashes of water soak the rug and nearby furniture, droplets suspended in midair as they catch the light from the soft glow of a nearby lamp. The room is filled with a surreal energy, as the serene waterfall breaks the boundary between art and reality.",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/facb4b516a4-flux-dev-a-cozy-living-room-with-a-soft-plush-sofa-and-a-warm-patterned-rug-at-the-center-hanging-on-the",
+      "image": "examples/illustration-3d/x-02633.webp"
+    },
+    {
+      "id": "x-02634",
+      "category": "Photography",
+      "title": "Wildflowers by an Alpine Waterfall at Sunset",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "A realistic, mesmerizing, vibrant landscape that has rolling hills, majestic snow-capped mountains with a cascading waterfall. The waterfall falls into a crystal clear lake with a liittle mist rising from the splash of the waterfall. The sunset is giving vibrant colors of orange, yellow, blue, and prutple across the partly cloudy skies with the snow and water reflecting it. The lish greenery and spring wildflowers in full bloom. The photo is in 8K, extremely detailed, and highest quality masterpiece.",
+      "author": {
+        "name": "BoogKitch3n",
+        "handle": "BoogKitch3n",
+        "profile_url": "https://prompthero.com/user/BoogKitch3n"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ae0c142dd6d-flux-flux-11-pro-ultra-a-realistic-mesmerizing-vibrant-landscape-that-has-rolling-hills-majestic-snow-capped-mountains-with-a-cascading-waterfall-the-waterfall-falls",
+      "image": "examples/photography/x-02634.webp"
+    },
+    {
+      "id": "x-02635",
+      "category": "Photography",
+      "title": "A Humpback Whale Breaches at Sunset",
+      "model": "flux-1.1-pro",
+      "prompt": "A huge humpback whale breaches out of the water, the splash of water is spectacular and shocking, and the vibrant orange-blue-purple sunset sky adds to the soft atmosphere",
+      "author": {
+        "name": "Nednut4362",
+        "handle": "Nednut4362",
+        "profile_url": "https://prompthero.com/user/Nednut4362"
+      },
+      "type": "image",
+      "added": "2026-12-30",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5ca0aaca023-flux-flux-11-pro-a-huge-humpback-whale-breaches-out-of-the-water-the-splash-of-water-is-spectacular-and-shocking-and-the-vibrant",
+      "image": "examples/photography/x-02635.webp"
+    },
+    {
+      "id": "x-02636",
+      "category": "Video",
+      "title": "A Tidal Wave Breaks against the Rocks",
+      "model": "VideoPoet",
+      "prompt": "A massive tidal wave crashes dramatically against a rugged coastline, digital art.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20massive%20tidal%20wave%20crashes%20dramatically%20against%20a%20rugged%20coastline%2C%20digital%20art.",
+      "image": "examples/video/x-02636.webp"
+    },
+    {
+      "id": "x-02637",
+      "category": "Video",
+      "title": "A Golden Portal Opens in the Forest",
+      "model": "VideoPoet",
+      "prompt": "A portal of yellow light opening in the forest.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20portal%20of%20yellow%20light%20opening%20in%20the%20forest.",
+      "image": "examples/video/x-02637.webp"
+    },
+    {
+      "id": "x-02638",
+      "category": "Video",
+      "title": "An Apple Emerges from Rainbow Paint",
+      "model": "VideoPoet",
+      "prompt": "A large blob of exploding splashing rainbow paint, with an apple emerging, 8k",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20large%20blob%20of%20exploding%20splashing%20rainbow%20paint%2C%20with%20an%20apple%20emerging%2C%208k",
+      "image": "examples/video/x-02638.webp"
+    },
+    {
+      "id": "x-02639",
+      "category": "Video",
+      "title": "A Robot Cat Eats Spaghetti",
+      "model": "VideoPoet",
+      "prompt": "A robot cat eating spaghetti, digital art.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20robot%20cat%20eating%20spaghetti%2C%20digital%20art.",
+      "image": "examples/video/x-02639.webp"
+    },
+    {
+      "id": "x-02640",
+      "category": "Video",
+      "title": "A Roaring Lion with a Dandelion Mane",
+      "model": "VideoPoet",
+      "prompt": "A lion with a mane made out of yellow dandelion petals roars.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20lion%20with%20a%20mane%20made%20out%20of%20yellow%20dandelion%20petals%20roars.",
+      "image": "examples/video/x-02640.webp"
+    },
+    {
+      "id": "x-02641",
+      "category": "Video",
+      "title": "An Armored Squirrel Rides a Goose",
+      "model": "VideoPoet",
+      "prompt": "A squirrel in armor riding a goose, action shot.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20squirrel%20in%20armor%20riding%20a%20goose%2C%20action%20shot.",
+      "image": "examples/video/x-02641.webp"
+    },
+    {
+      "id": "x-02642",
+      "category": "Video",
+      "title": "A Raccoon in Sunglasses Swims over a Reef",
+      "model": "VideoPoet",
+      "prompt": "A raccoon in sunglasses swimming in a colorful coral reef.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20raccoon%20in%20sunglasses%20swimming%20in%20a%20colorful%20coral%20reef.",
+      "image": "examples/video/x-02642.webp"
+    },
+    {
+      "id": "x-02643",
+      "category": "Video",
+      "title": "An Origami Fox Walks through the Forest",
+      "model": "VideoPoet",
+      "prompt": "An origami fox walking through the forest.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=An%20origami%20fox%20walking%20through%20the%20forest.",
+      "image": "examples/video/x-02643.webp"
+    },
+    {
+      "id": "x-02644",
+      "category": "Video",
+      "title": "Cruise Ships Drift between Planets",
+      "model": "VideoPoet",
+      "prompt": "Cruise ships floating in space near a planetary system.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=Cruise%20ships%20floating%20in%20space%20near%20a%20planetary%20system.",
+      "image": "examples/video/x-02644.webp"
+    },
+    {
+      "id": "x-02645",
+      "category": "Video",
+      "title": "Flower Petals Open at Sunrise",
+      "model": "VideoPoet",
+      "prompt": "Flower petals blooming, sunrise.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=Flower%20petals%20blooming%2C%20sunrise.",
+      "image": "examples/video/x-02645.webp"
+    },
+    {
+      "id": "x-02646",
+      "category": "Video",
+      "title": "A Yeti Snowboards Down a Mountain",
+      "model": "VideoPoet",
+      "prompt": "A yeti in goggles snowboarding down the mountain.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20yeti%20in%20goggles%20snowboarding%20down%20the%20mountain.",
+      "image": "examples/video/x-02646.webp"
+    },
+    {
+      "id": "x-02647",
+      "category": "Video",
+      "title": "An Arc Shot of a Sushi Car",
+      "model": "VideoPoet",
+      "prompt": "A car made out of sushi, arc shot.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-30",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20car%20made%20out%20of%20sushi%2C%20arc%20shot.",
+      "image": "examples/video/x-02647.webp"
     }
   ]
 }
