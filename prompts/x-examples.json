@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2630,
+    "count": 2674,
     "by_category": {
-      "Photography": 813,
-      "Illustration & 3D": 740,
-      "Product & Brand": 244,
-      "Food & Drink": 196,
+      "Photography": 822,
+      "Illustration & 3D": 760,
+      "Product & Brand": 245,
+      "Food & Drink": 197,
       "Poster Design": 222,
-      "UI & Graphic": 66,
-      "Video": 349
+      "UI & Graphic": 67,
+      "Video": 361
     },
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   "examples": [
     {
@@ -39383,6 +39383,742 @@
       "platform": "Google Research",
       "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20car%20made%20out%20of%20sushi%2C%20arc%20shot.",
       "image": "examples/video/x-02647.webp"
+    },
+    {
+      "id": "x-02648",
+      "category": "Photography",
+      "title": "Curtains of Aurora over a Mountain Lake",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "aurora borealis, night time, sky, stars, photorealism, hyper realistic, shot on 65mm, long exposure --ar 9:16 --q 2 --v 4",
+      "author": {
+        "name": "Hawkie",
+        "handle": "Hawkie",
+        "profile_url": "https://prompthero.com/user/Hawkie"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/bf3d642a7f5-stable-diffusion-15-aurora-borealis-night-time-sky-stars-photorealism-hyper-realistic-shot-on-65mm-long-exposure-ar-916-q-2-v-4",
+      "image": "examples/photography/x-02648.webp"
+    },
+    {
+      "id": "x-02649",
+      "category": "Photography",
+      "title": "Autumn Trees Reflected in Rain Puddles",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "In a picturesque macro close up scene, autumn trees stand tall, their branches heavy with water droplets of varying hues dripping from the trees. The colors of the foliage blend seamlessly into the puddles below, creating a stunning reflection of the vibrant foliage above. This image, whether it be a painting or a photograph, showcases the beauty of the changing seasons in exquisite detail. Each tree is a symphony of golds, reds, and oranges, their leaves shimmering with a dewy sheen under the soft sunlight. The water below mirrors the scene above perfectly, adding a sense of tranquility and depth to the overall composition. This breathtaking image captures the essence of autumn in a truly mesmerizing way.",
+      "author": {
+        "name": "91e1b4b2a90",
+        "handle": "91e1b4b2a90",
+        "profile_url": "https://prompthero.com/user/91e1b4b2a90"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e6ae2d541e3-flux-flux-11-pro-ultra-in-a-picturesque-macro-close-up-scene-autumn-trees-stand-tall-their-branches-heavy-with-water-droplets-of-varying-hues",
+      "image": "examples/photography/x-02649.webp"
+    },
+    {
+      "id": "x-02650",
+      "category": "Photography",
+      "title": "Palm Trees against a Tropical Sunset",
+      "model": "DreamShaper 7",
+      "prompt": "palm trees , A serene tropical beach at sunset,",
+      "author": {
+        "name": "FRACTAL",
+        "handle": "FRACTAL",
+        "profile_url": "https://prompthero.com/user/FRACTAL"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/eaa3ea0feb9-dreamshaper-7-palm-trees-a-serene-tropical-beach-at-sunset",
+      "image": "examples/photography/x-02650.webp"
+    },
+    {
+      "id": "x-02651",
+      "category": "Illustration & 3D",
+      "title": "A Rainbow Umbrella on the Sand",
+      "model": "Stable Diffusion 3.5 Large",
+      "prompt": "A vibrant digital illustration of a tropical beach scene, featuring a bright blue sky with fluffy white clouds and a radiant sun in the upper left corner. The sandy beach in the foreground is adorned with a colorful rainbow umbrella, a pair of black sunglasses, a starfish, and a pink seashell. Palm fronds frame the top of the image, adding a lush, tropical touch. The ocean in the background is a serene blue, with gentle waves and a sparkling effect, creating a peaceful and inviting atmosphere. The overall style is whimsical and playful, with a focus on bright, cheerful colors and a sense of relaxation.",
+      "author": {
+        "name": "41cf90b03c4",
+        "handle": "41cf90b03c4",
+        "profile_url": "https://prompthero.com/user/41cf90b03c4"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/8a32da83584-stable-diffusion-35-large-a-vibrant-digital-illustration-of-a-tropical-beach-scene-featuring-a-bright-blue-sky-with-fluffy-white-clouds-and-a",
+      "image": "examples/illustration-3d/x-02651.webp"
+    },
+    {
+      "id": "x-02652",
+      "category": "Illustration & 3D",
+      "title": "A Red Panda Raids a Beehive on Mars",
+      "model": "DreamShaper 7",
+      "prompt": "Red panda on Mars eating honey from bee hive",
+      "author": {
+        "name": "JustTryingStuff",
+        "handle": "JustTryingStuff",
+        "profile_url": "https://prompthero.com/user/JustTryingStuff"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2d469d5dca3-dreamshaper-7-red-panda-on-mars-eating-honey-from-bee-hive",
+      "image": "examples/illustration-3d/x-02652.webp"
+    },
+    {
+      "id": "x-02653",
+      "category": "Illustration & 3D",
+      "title": "An Iridescent Mechanical Butterfly above Glowing Flowers",
+      "model": "ChatGPT Image v1",
+      "prompt": "A sleek, futuristic metallic mechanical butterfly gliding through the air, its wings crafted from layered alloy panels that shimmer with shifting iridescent colors. Soft ambient light reflects off its polished surfaces, creating a holographic glow around its delicate wing edges. The butterfly hovers gracefully above a field of vibrant, bioluminescent flowers, scanning for blossoms to pollinate as tiny mechanical sensors flicker with gentle pulses of light. The atmosphere feels serene and otherworldly, blending advanced technology with the softness of nature.",
+      "author": {
+        "name": "8ab53dd69c2",
+        "handle": "8ab53dd69c2",
+        "profile_url": "https://prompthero.com/user/8ab53dd69c2"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a844c948924-chatgpt-image-v1-a-sleek-futuristic-metallic-mechanical-butterfly-gliding-through-the-air-its-wings-crafted-from-layered-alloy-panels-that-shimmer-with",
+      "image": "examples/illustration-3d/x-02653.webp"
+    },
+    {
+      "id": "x-02654",
+      "category": "Illustration & 3D",
+      "title": "A Forest Dragon with Butterfly Wings",
+      "model": "Hero 1.0",
+      "prompt": "Create a forest green fey dragon with blue and yellow butterfly type wings wings flying through massive tree forest",
+      "author": {
+        "name": "SIN522",
+        "handle": "SIN522",
+        "profile_url": "https://prompthero.com/user/SIN522"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3e4e663d91f-hero-10-create-a-forest-green-fey-dragon-with-blue-and-yellow-butterfly-type-wings-wings-flying-through-massive-tree-forest",
+      "image": "examples/illustration-3d/x-02654.webp"
+    },
+    {
+      "id": "x-02655",
+      "category": "Product & Brand",
+      "title": "Blue Gemstone Butterfly Earrings",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "full display of baroque style jewelry design, a pair of earrings, blue gemstones with different saturation winged butterflies and four-leaf clover shaped diamonds, roses sharp, highly detailed vray render, flash, high quality, 10 k",
+      "author": {
+        "name": "1a84e4b21bc",
+        "handle": "1a84e4b21bc",
+        "profile_url": "https://prompthero.com/user/1a84e4b21bc"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/416b89fb93d-stable-diffusion-15-full-display-of-baroque-style-jewelry-design-a-pair-of-earrings-blue-gemstones-with-different-saturation-winged-butterflies-and-four",
+      "image": "examples/product-brand/x-02655.webp"
+    },
+    {
+      "id": "x-02656",
+      "category": "Illustration & 3D",
+      "title": "A Golden Moon above a Winding Canyon River",
+      "model": "flux-1.1-pro",
+      "prompt": "A surreal night scene of a massive glowing golden full moon nestled between dark, towering canyon walls. A winding river reflecting the moonlight runs through the canyon, creating a luminous path. The rugged canyon walls are intricately detailed, with a sense of depth and scale. The starry night sky adds an ethereal touch, while the moonlight illuminates the scene with dramatic contrast. Ultra-detailed, photorealistic, atmospheric lighting, cinematic mood, 8k resolution.",
+      "author": {
+        "name": "Pulsar212121",
+        "handle": "Pulsar212121",
+        "profile_url": "https://prompthero.com/user/Pulsar212121"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/306d94a86fd-flux-flux-11-pro-a-surreal-night-scene-of-a-massive-glowing-golden-full-moon-nestled-between-dark-towering-canyon-walls-a-winding-river",
+      "image": "examples/illustration-3d/x-02656.webp"
+    },
+    {
+      "id": "x-02657",
+      "category": "Illustration & 3D",
+      "title": "Trees Form a Cathedral Vault",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "an image of many trees, its gnarled branches reaching out to embrace the cathedral ceiling, while beneath it lies a bed of fallen leaves, decaying and returning to the earth, inside a dim candle lit cathedral, highly detailed, 8k, reflections from a small pond",
+      "author": {
+        "name": "Atheist",
+        "handle": "Atheist",
+        "profile_url": "https://prompthero.com/user/Atheist"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e62d5f6caa6-stable-diffusion-xl-base-09-cathedral-interior-image",
+      "image": "examples/illustration-3d/x-02657.webp"
+    },
+    {
+      "id": "x-02658",
+      "category": "Illustration & 3D",
+      "title": "A Ruby Cherry Lit from Within",
+      "model": "flux-1.1-pro",
+      "prompt": "((a delicate big cherry)), made of a deep red ruby, hangs from a tree in an enchanted garden at dusk. (Dew drops) cling to the surface, reflecting a divine iridescent glowing light. The cherry has opalescent textures, volumetric light, and a bioluminescence that seems to come from within. This is intended as a studio photo in 8k with high detail, sharp focus, and photorealism for best quality and ultra detail:1.5 with hyper detail, hdr, and ((a miniature scene of fireflies dancing inside the cherry)).",
+      "author": {
+        "name": "Sombrero",
+        "handle": "Sombrero",
+        "profile_url": "https://prompthero.com/user/Sombrero"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/657126fa230-flux-flux-11-pro-a-delicate-big-cherry-made-of-a-deep-red-ruby-hangs-from-a-tree-in-an-enchanted-garden-at-dusk",
+      "image": "examples/illustration-3d/x-02658.webp"
+    },
+    {
+      "id": "x-02659",
+      "category": "Photography",
+      "title": "A Cat beneath Suspended Clouds of Light",
+      "model": "Midjourney 6.1",
+      "prompt": "surreal fine art photography, art installation multicolored clouds suspended from the ceiling, cloud softly textured and illuminated with warm, diffused light in a modern minimalist gallery with a highly reflective floor, one cat stands below, gazing upward in awe as the clouds glow gently from within, shot on a Canon EOS 5D Mark IV with a Canon EF 24mm f/1.4L II USM lens at f/2.8 for shallow depth of field and hyperrealistic detail --ar 9:16 --quality 2 --style raw --stylize 200",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/0b36fdf6ff5-midjourney-61-surreal-fine-art-photography-art-installation-multicolored-clouds-suspended-from-the-ceiling-cloud-softly-textured-and-illuminated-with-warm-diffused",
+      "image": "examples/photography/x-02659.webp"
+    },
+    {
+      "id": "x-02660",
+      "category": "Illustration & 3D",
+      "title": "A Tiny Rain Cloud over a Dinner Plate",
+      "model": "FLUX Dev",
+      "prompt": "a cloud on a plate, misty rainy cloud levitates above over the plate in the mid air, in a restaurant",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/47eed29caca-flux-dev-a-cloud-on-a-plate-misty-rainy-cloud-levitates-above-over-the-plate-in-the-mid-air-in-a-restaurant",
+      "image": "examples/illustration-3d/x-02660.webp"
+    },
+    {
+      "id": "x-02661",
+      "category": "Illustration & 3D",
+      "title": "Two Galaxies in Collision",
+      "model": "flux-1.1-pro",
+      "prompt": "A view of a galaxy collision. The style is reminiscent of a Hubble Space Telescope image, with a focus on the vibrant colors and the chaotic movement of the galaxies. The lighting is natural, highlighting the galaxies and the surrounding space.realistic picture",
+      "author": {
+        "name": "ffff343640c",
+        "handle": "ffff343640c",
+        "profile_url": "https://prompthero.com/user/ffff343640c"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/2aa78fb369b-flux-flux-11-pro-a-view-of-a-galaxy-collision-the-style-is-reminiscent-of-a-hubble-space-telescope-image-with-a-focus-on",
+      "image": "examples/illustration-3d/x-02661.webp"
+    },
+    {
+      "id": "x-02662",
+      "category": "Illustration & 3D",
+      "title": "A Koala in a Space Suit",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "a detailed realistic photo of a koala in a space suit, helmet and visor",
+      "author": {
+        "name": "gAInOfPHunction",
+        "handle": "gAInOfPHunction",
+        "profile_url": "https://prompthero.com/user/gAInOfPHunction"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c3f9a8ce4f2-stable-diffusion-15-koala-in-a-space-suit",
+      "image": "examples/illustration-3d/x-02662.webp"
+    },
+    {
+      "id": "x-02663",
+      "category": "Photography",
+      "title": "A Wooden Boat on a Still Alpine Lake",
+      "model": "Midjourney 6",
+      "prompt": "A small wooden boat is floating on the lake, reflecting the mountains in the clear blue sky, distant snow-capped mountain peak adds depth to the scene, soft ripples on the lake, natural beauty and tranquility --ar 71:128 --stylize 750 --v 6.1",
+      "author": {
+        "name": "NorthmoorAI",
+        "handle": "NorthmoorAI",
+        "profile_url": "https://prompthero.com/user/NorthmoorAI"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3295ecc1687-midjourney-6-a-small-wooden-boat-is-floating-on-the-lake-reflecting-the-mountains-in-the-clear-blue-sky-distant-snow-capped",
+      "image": "examples/photography/x-02663.webp"
+    },
+    {
+      "id": "x-02664",
+      "category": "Photography",
+      "title": "A Macaw in Caribbean Sunlight",
+      "model": "DreamShaper 7",
+      "prompt": "macaw in the carribean, natural light, post processing, color grading, wildlife photography, hd, photorealistic, 8k, dof, s 750 --uplight --ar 9:16 --v 4",
+      "author": {
+        "name": "a1bc23c1853",
+        "handle": "a1bc23c1853",
+        "profile_url": "https://prompthero.com/user/a1bc23c1853"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c4f985836c8-dreamshaper-7-macaw-in-the-carribean-natural-light-post-processing-color-grading-wildlife-photography-hd-photorealistic-8k-dof-s-750-uplight-ar",
+      "image": "examples/photography/x-02664.webp"
+    },
+    {
+      "id": "x-02665",
+      "category": "Illustration & 3D",
+      "title": "A Crescent Moon with Waterfalls",
+      "model": "FLUX Pro 1.1 Ultra",
+      "prompt": "A breathtaking and surreal digital painting of a colossal crescent moon suspended in a vibrant, nebula-filled night sky, its vast form doubling as a fantastical landscape. The moon curves gracefully, glowing softly, and is dotted with lush greenery, dense trees, and cascading waterfalls that spill down its inner arc into a serene, reflective body of water below. Swirling white clouds wrap around the moon’s base and drift gently over the water’s surface, adding a sense of soft motion and mysticism.",
+      "author": {
+        "name": "Pulsar212121",
+        "handle": "Pulsar212121",
+        "profile_url": "https://prompthero.com/user/Pulsar212121"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/21f68f841a8-flux-pro-11-ultra-a-breathtaking-and-surreal-digital-painting-of-a-colossal-crescent-moon-suspended-in-a-vibrant-nebula-filled-night-sky-its",
+      "image": "examples/illustration-3d/x-02665.webp"
+    },
+    {
+      "id": "x-02666",
+      "category": "Illustration & 3D",
+      "title": "A Gnarled Tree beneath a Red Moon",
+      "model": "seedream-3",
+      "prompt": "A 45-megapixel, high-resolution image of a mystical landscape under a red moon. The scene is illuminated by the eerie glow of the large, radiant moon, casting shadows and highlighting the twisted, yet majestic tree with blossoms that seem to sparkle in the night. The tree's roots are deeply embedded into rocky terrain, representing its ancient existence. The background features towering mountains looming in the distance, their peaks veiled in mist. A serene lake at the foot of the mountains reflects the moon's luminescence. The atmosphere of the scene is magical and mysterious, with a touch of surrealism.",
+      "author": {
+        "name": "1160943d356",
+        "handle": "1160943d356",
+        "profile_url": "https://prompthero.com/user/1160943d356"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/67907b4649d-seedream-3-seedream-3-a-45-megapixel-high-resolution-image-of-a-mystical-landscape-under-a-red-moon-the-scene-is-illuminated-by-the",
+      "image": "examples/illustration-3d/x-02666.webp"
+    },
+    {
+      "id": "x-02667",
+      "category": "Illustration & 3D",
+      "title": "A Parrot Sculpted from Green Foliage",
+      "model": "DALL·E 3",
+      "prompt": "abstract 3D shape flying parot, foliage and flowers incorporated, light emitting, green background",
+      "author": {
+        "name": "HHT",
+        "handle": "HHT",
+        "profile_url": "https://prompthero.com/user/HHT"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/3e21bd9bb8e-dalle-3-abstract-3d-shape-flying-parot-foliage-and-flowers-incorporated-light-emitting-green-background",
+      "image": "examples/illustration-3d/x-02667.webp"
+    },
+    {
+      "id": "x-02668",
+      "category": "Food & Drink",
+      "title": "Peaches and Bananas on a White Plate",
+      "model": "DreamShaper 7",
+      "prompt": "generate a high quality photo of several peaches, bananas",
+      "author": {
+        "name": "77d4be00556",
+        "handle": "77d4be00556",
+        "profile_url": "https://prompthero.com/user/77d4be00556"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/cbfe504cc16-dreamshaper-7-generate-a-high-quality-photo-of-several-peaches-bananas",
+      "image": "examples/food-drink/x-02668.webp"
+    },
+    {
+      "id": "x-02669",
+      "category": "Illustration & 3D",
+      "title": "A Tiny Ramen Shop with a Red Awning",
+      "model": "flux-1.1-pro",
+      "prompt": "A manga anima cartoon, of a small Japanese Koya ramen shop, it is a small little self contained hut, it is all alone. The sign above the door says \\\"RAMEN\\\". There are potted plants around the hut, one on the left and two on the right. A bench is in front of the hut just beside the door. in a cyberpunk era, in the style of Android Jones, comic book style, whole area view, High depth of field.",
+      "author": {
+        "name": "powlly",
+        "handle": "powlly",
+        "profile_url": "https://prompthero.com/user/powlly"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ec8c4e86c45-flux-flux-11-pro-a-manga-anima-cartoon-of-a-small-japanese-koya-ramen-shop-it-is-a-small-little-self-contained-hut-it",
+      "image": "examples/illustration-3d/x-02669.webp"
+    },
+    {
+      "id": "x-02670",
+      "category": "Illustration & 3D",
+      "title": "A Snail and a Worm on a Spring Bike Ride",
+      "model": "flux-1.1-pro",
+      "prompt": "Watercolor, wet on wet. Enchanting. Whimsical. Comical. Caricature of a happy snail with big eyes and a worm on a bicycle on a dirt path in a park with blooming flowers next to it. Blurred background",
+      "author": {
+        "name": "242b0a45b53",
+        "handle": "242b0a45b53",
+        "profile_url": "https://prompthero.com/user/242b0a45b53"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ebdcd13b8b9-flux-flux-11-pro-watercolor-wet-on-wet-enchanting-whimsical-comical-caricature-of-a-happy-snail-with-big-eyes-and-a-worm-on-a",
+      "image": "examples/illustration-3d/x-02670.webp"
+    },
+    {
+      "id": "x-02671",
+      "category": "Illustration & 3D",
+      "title": "Floating Cubes with Swirling Ink Patterns",
+      "model": "Midjourney 6.1",
+      "prompt": "surrealist abstract sculpture, floating cubic sculptures layered with elaborate swirling ink patterns, minimalist dreamlike horizon, ultra-high detail, realistic textures, fine art aesthetic, rich detailed --ar 9:16 --quality 2 --style raw --stylize 300",
+      "author": {
+        "name": "Grayve",
+        "handle": "Grayve",
+        "profile_url": "https://prompthero.com/user/Grayve"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5dd41c181f7-midjourney-61-surrealist-abstract-sculpture-floating-cubic-sculptures-layered-with-elaborate-swirling-ink-patterns-minimalist-dreamlike-horizon-ultra-high-detail-realistic-textures",
+      "image": "examples/illustration-3d/x-02671.webp"
+    },
+    {
+      "id": "x-02672",
+      "category": "Photography",
+      "title": "A Zebra Touches Noses with a Snail",
+      "model": "Midjourney 7",
+      "prompt": "close-up photograph showcasing an unexpected interaction between a zebra and a snail. The head and neck of a zebra dominate the right side of the frame, with its distinctive black and white striped pattern clearly visible. Its nose is gently touching the head of a snail, positioned on the left side",
+      "author": {
+        "name": "artai",
+        "handle": "artai",
+        "profile_url": "https://prompthero.com/user/artai"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/813e601fdeb-midjourney-7-close-up-photograph-showcasing-an-unexpected-interaction-between-a-zebra-and-a-snail-the-head-and-neck-of-a-zebra",
+      "image": "examples/photography/x-02672.webp"
+    },
+    {
+      "id": "x-02673",
+      "category": "Illustration & 3D",
+      "title": "A Spring Forest Spills from a Tin",
+      "model": "flux-1.1-pro",
+      "prompt": "A vibrant spring scene emerges from a tilted can, with blossoms and spring flowers, a serene stream and colorful trees. petals cascade down,into a lush forest of bluebells and daffodils'. blending nature and imagination in a captivating display.",
+      "author": {
+        "name": "Nednut4362",
+        "handle": "Nednut4362",
+        "profile_url": "https://prompthero.com/user/Nednut4362"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b0b644723f1-flux-flux-11-pro-a-vibrant-spring-scene-emerges-from-a-tilted-can-with-blossoms-and-spring-flowers-a-serene-stream-and-colorful-trees",
+      "image": "examples/illustration-3d/x-02673.webp"
+    },
+    {
+      "id": "x-02674",
+      "category": "Illustration & 3D",
+      "title": "A Wind Farm across Green Fields",
+      "model": "DreamShaper 7",
+      "prompt": "Illustration of a wind farm, including representation of the wind.",
+      "author": {
+        "name": "ceb4699053e",
+        "handle": "ceb4699053e",
+        "profile_url": "https://prompthero.com/user/ceb4699053e"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f6bd346f8b1-dreamshaper-7-illustration-of-a-wind-farm-including-representation-of-the-wind",
+      "image": "examples/illustration-3d/x-02674.webp"
+    },
+    {
+      "id": "x-02675",
+      "category": "Photography",
+      "title": "A White Tiger Approaches through Falling Snow",
+      "model": "FLUX Dev",
+      "prompt": "The image captures an intense close-up of a white tiger walking toward the viewer, with a direct gaze that dominates the frame. The tiger's blue eyes stand out against the stark white and black stripes of its fur, mist is rising from its jaws and there's an almost palpable sense of its graceful power. The muscles beneath the tiger's wet fur are subtly visible, adding to the impression of strength and movement. Its front paws are pressing against the ground, illustrating the controlled force of its approach. The ambient lighting casts a gentle glow on the scene, creating an atmosphere that is both mysterious and serene. The environment appears to be a cool, falling heavy snow, snow-covered forest, but it is blurred, keeping the focus firmly on the tiger itself. The overall effect is one of captivating beauty coupled with a latent ferocity.",
+      "author": {
+        "name": "GRadecky",
+        "handle": "GRadecky",
+        "profile_url": "https://prompthero.com/user/GRadecky"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/82829ff2c75-flux-dev-snow-tiger-the-image-captures-an-intense-close-up-of-a-white-tiger-walking-toward-the-viewer-with-a-direct-gaze-that",
+      "image": "examples/photography/x-02675.webp"
+    },
+    {
+      "id": "x-02676",
+      "category": "Illustration & 3D",
+      "title": "A Treehouse with Curving Twin Staircases",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "A fantasy treehouse designed by Gaudi and Hundertwasser, wide-angle view",
+      "author": {
+        "name": "MadScientist",
+        "handle": "MadScientist",
+        "profile_url": "https://prompthero.com/user/MadScientist"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/4f5c99270cf-stable-diffusion-xl-base-09-a-fantasy-treehouse",
+      "image": "examples/illustration-3d/x-02676.webp"
+    },
+    {
+      "id": "x-02677",
+      "category": "UI & Graphic",
+      "title": "A Wreath of Multicolored Tulips",
+      "model": "Ideogram 2",
+      "prompt": "The image is a circular arrangement of colorful tulips. The tulips are in various shades of pink, purple, yellow, and orange, with some green leaves and stems. The flowers are arranged in a way that they form the shape of a circle, with the center of the circle being the largest and the outermost. The background is white, making the colors of the tulips stand out. The overall effect is a vibrant and cheerful display of spring flowers.",
+      "author": {
+        "name": "Coryel",
+        "handle": "Coryel",
+        "profile_url": "https://prompthero.com/user/Coryel"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/378c1454892-ideogram-2-the-image-is-a-circular-arrangement-of-colorful-tulips-the-tulips-are-in-various-shades-of-pink-purple-yellow-and",
+      "image": "examples/ui-graphic/x-02677.webp"
+    },
+    {
+      "id": "x-02678",
+      "category": "Photography",
+      "title": "Yellow Tulips in a Black Window Recess",
+      "model": "DreamShaper XL v2.1 Turbo DPM++ SDE",
+      "prompt": "yellow tulips in a window box on a black wall",
+      "author": {
+        "name": "EsneraCarb",
+        "handle": "EsneraCarb",
+        "profile_url": "https://prompthero.com/user/EsneraCarb"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/1b3c777ce35-dreamshaper-xl-v21-turbo-dpm-sde-yellow-tulips-in-a-window-box-on-a-black-wall",
+      "image": "examples/photography/x-02678.webp"
+    },
+    {
+      "id": "x-02679",
+      "category": "Illustration & 3D",
+      "title": "A Winter Waterfall in Soft Watercolor",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "Airbrushed watercolor painting, serene winter landscape, majestic waterfall, delicate lace-like pine trees, translucent washes, fluid brushstrokes, soft feathery textures, subtle color gradations, misty tranquility, rugged moss-covered rockface, light beams through fog, motion blur. terry redlin style",
+      "author": {
+        "name": "91e1b4b2a90",
+        "handle": "91e1b4b2a90",
+        "profile_url": "https://prompthero.com/user/91e1b4b2a90"
+      },
+      "type": "image",
+      "added": "2026-12-31",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b81788e90c8-flux-flux-11-pro-ultra-airbrushed-watercolor-painting-serene-winter-landscape-majestic-waterfall-delicate-lace-like-pine-trees-translucent-washes-fluid-brushstrokes-soft-feathery-textures",
+      "image": "examples/illustration-3d/x-02679.webp"
+    },
+    {
+      "id": "x-02680",
+      "category": "Video",
+      "title": "A Koala Plays Piano in the Forest",
+      "model": "VideoPoet",
+      "prompt": "A koala playing piano in the forest, soft lighting.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20koala%20playing%20piano%20in%20the%20forest%2C%20soft%20lighting.",
+      "image": "examples/video/x-02680.webp"
+    },
+    {
+      "id": "x-02681",
+      "category": "Video",
+      "title": "Flying through a Neon City at Night",
+      "model": "VideoPoet",
+      "prompt": "FPV drone footage entering a cyberpunk city at night with many neon lights and reflective surfaces.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=FPV%20drone%20footage%20entering%20a%20cyberpunk%20city%20at%20night%20with%20many%20neon%20lights%20and%20reflective%20surfaces.",
+      "image": "examples/video/x-02681.webp"
+    },
+    {
+      "id": "x-02682",
+      "category": "Video",
+      "title": "Two Teddy Bears Walk Hand in Hand in the Rain",
+      "model": "VideoPoet",
+      "prompt": "Two teddy bears holding hands, walking down rainy 5th avenue.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=Two%20teddy%20bears%20holding%20hands%2C%20walking%20down%20rainy%205th%20avenue.",
+      "image": "examples/video/x-02682.webp"
+    },
+    {
+      "id": "x-02683",
+      "category": "Video",
+      "title": "A Drive through an Oil Painting",
+      "model": "VideoPoet",
+      "prompt": "An automobile driving through a fantasy landscape, animated oil on canvas.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=An%20automobile%20driving%20through%20a%20fantasy%20landscape%2C%20animated%20oil%20on%20canvas.",
+      "image": "examples/video/x-02683.webp"
+    },
+    {
+      "id": "x-02684",
+      "category": "Video",
+      "title": "A Squirrel Eats a Burger",
+      "model": "VideoPoet",
+      "prompt": "A squirrel eating a burger, digital art.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20squirrel%20eating%20a%20burger%2C%20digital%20art.",
+      "image": "examples/video/x-02684.webp"
+    },
+    {
+      "id": "x-02685",
+      "category": "Video",
+      "title": "A Panda Takes a Selfie",
+      "model": "VideoPoet",
+      "prompt": "A panda taking a selfie.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20panda%20taking%20a%20selfie.",
+      "image": "examples/video/x-02685.webp"
+    },
+    {
+      "id": "x-02686",
+      "category": "Video",
+      "title": "A Dinosaur Skeleton Walks through a Wheat Field",
+      "model": "VideoPoet",
+      "prompt": "A huge dinosaur skeleton is walking in a golden wheat field on a bright sunny day.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20huge%20dinosaur%20skeleton%20is%20walking%20in%20a%20golden%20wheat%20field%20on%20a%20bright%20sunny%20day.",
+      "image": "examples/video/x-02686.webp"
+    },
+    {
+      "id": "x-02687",
+      "category": "Video",
+      "title": "A Dragon Breathes Fire",
+      "model": "VideoPoet",
+      "prompt": "A large dragon breathing fire, 8k.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20large%20dragon%20breathing%20fire%2C%208k.",
+      "image": "examples/video/x-02687.webp"
+    },
+    {
+      "id": "x-02688",
+      "category": "Video",
+      "title": "A Wombat Surfs in Sunglasses",
+      "model": "VideoPoet",
+      "prompt": "A wombat in sunglasses surfing.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20wombat%20in%20sunglasses%20surfing.",
+      "image": "examples/video/x-02688.webp"
+    },
+    {
+      "id": "x-02689",
+      "category": "Video",
+      "title": "A Fox Dances among Tulips",
+      "model": "VideoPoet",
+      "prompt": "A slender fox dancing in a field of tulips.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20slender%20fox%20dancing%20in%20a%20field%20of%20tulips.",
+      "image": "examples/video/x-02689.webp"
+    },
+    {
+      "id": "x-02690",
+      "category": "Video",
+      "title": "A Bear Fishes at the Rapids",
+      "model": "VideoPoet",
+      "prompt": "A bear hunting for fish.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20bear%20hunting%20for%20fish.",
+      "image": "examples/video/x-02690.webp"
+    },
+    {
+      "id": "x-02691",
+      "category": "Video",
+      "title": "A Tiger Steps through a Television Screen",
+      "model": "VideoPoet",
+      "prompt": "A tiger comes out of the TV",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2026-12-31",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20tiger%20comes%20out%20of%20the%20TV",
+      "image": "examples/video/x-02691.webp"
     }
   ]
 }
