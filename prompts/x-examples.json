@@ -4,17 +4,17 @@
     "website": "https://vinano.ai",
     "source": "X and the web (community, credited)",
     "note": "Community prompts and their original results, kept as posted and credited to the original creators via tweet_url / source_url. Separate from our own collection in prompts.json. All rights remain with the original authors.",
-    "count": 2674,
+    "count": 2718,
     "by_category": {
-      "Photography": 822,
-      "Illustration & 3D": 760,
-      "Product & Brand": 245,
-      "Food & Drink": 197,
-      "Poster Design": 222,
-      "UI & Graphic": 67,
-      "Video": 361
+      "Photography": 830,
+      "Illustration & 3D": 779,
+      "Product & Brand": 246,
+      "Food & Drink": 199,
+      "Poster Design": 223,
+      "UI & Graphic": 68,
+      "Video": 373
     },
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   "examples": [
     {
@@ -40119,6 +40119,742 @@
       "platform": "Google Research",
       "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20tiger%20comes%20out%20of%20the%20TV",
       "image": "examples/video/x-02691.webp"
+    },
+    {
+      "id": "x-02692",
+      "category": "Illustration & 3D",
+      "title": "A Watercolor Robot with Balloons",
+      "model": "DreamShaper 7",
+      "prompt": "abstract pencil and watercolor art of a lonely robot holding a balloon",
+      "author": {
+        "name": "ChronicMage",
+        "handle": "ChronicMage",
+        "profile_url": "https://prompthero.com/user/ChronicMage"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ebefb5522e2-dreamshaper-7-abstract-pencil-and-watercolor-art-of-a-lonely-robot-holding-a-balloon",
+      "image": "examples/illustration-3d/x-02692.webp"
+    },
+    {
+      "id": "x-02693",
+      "category": "Product & Brand",
+      "title": "An Engraved Lowrider Bicycle",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "A full wide view of a lowrider bicycle with custom engraving, capturing the details of the patterns and their significance to the rider, realistic bicycle features, remove headlight, realistic pedals, colors chrome with green and orange, highly detailed, 8k",
+      "author": {
+        "name": "Atheist",
+        "handle": "Atheist",
+        "profile_url": "https://prompthero.com/user/Atheist"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/23c4c1d951a-stable-diffusion-xl-base-09-lowrider-bicycle-experimental-prompt",
+      "image": "examples/product-brand/x-02693.webp"
+    },
+    {
+      "id": "x-02694",
+      "category": "Illustration & 3D",
+      "title": "A Jellyfish Made of Fireworks",
+      "model": "Midjourney 5.2",
+      "prompt": "fireworks making Jelly Fish, hd, ultra detailed, realistic, masterpiece",
+      "author": {
+        "name": "Floress",
+        "handle": "Floress",
+        "profile_url": "https://prompthero.com/user/Floress"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/20a62d48eaa-midjourney-52-fireworks-making-jelly-fish-hd-ultra-detailed-realistic-masterpiece",
+      "image": "examples/illustration-3d/x-02694.webp"
+    },
+    {
+      "id": "x-02695",
+      "category": "Photography",
+      "title": "A Chameleon beneath a Full Moon",
+      "model": "FLUX Schnell",
+      "prompt": "RAW photo of a hyper realistic and detailed chameleon perched on a branch, watchig the full moon",
+      "author": {
+        "name": "ShurikShurik",
+        "handle": "ShurikShurik",
+        "profile_url": "https://prompthero.com/user/ShurikShurik"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f68f7cc459a-flux-schnell-raw-photo-of-a-hyper-realistic-and-detailed-chameleon-perched-on-a-branch-watchig-the-full-moon",
+      "image": "examples/photography/x-02695.webp"
+    },
+    {
+      "id": "x-02696",
+      "category": "Photography",
+      "title": "A Sweeping Staircase and Chandelier in a Marble Foyer",
+      "model": "Midjourney 6.1",
+      "prompt": "photography, a modern foyer featuring a statement chandelier, an elegant staircase, and a console table, with umbrella holder, wall mirror, decorative bowl, welcome sign, grand entrance modern, spiral staircase, marble floors, crystal chandelier, addition of fresh flowers for a welcoming touch, elegant color palette, chandelier warm lighting, late morning",
+      "author": {
+        "name": "ZZoZZo",
+        "handle": "ZZoZZo",
+        "profile_url": "https://prompthero.com/user/ZZoZZo"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/43e12ca6916-midjourney-61-photography-a-modern-foyer-featuring-a-statement-chandelier-an-elegant-staircase-and-a-console-table-with-umbrella-holder-wall-mirror",
+      "image": "examples/photography/x-02696.webp"
+    },
+    {
+      "id": "x-02697",
+      "category": "UI & Graphic",
+      "title": "A Seamless Cherry Blossom Pattern",
+      "model": "DreamShaper 7",
+      "prompt": "a seamless floral pattern of cherry blossom",
+      "author": {
+        "name": "ddd6017e09c",
+        "handle": "ddd6017e09c",
+        "profile_url": "https://prompthero.com/user/ddd6017e09c"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/edd66ecc573-dreamshaper-7-a-seamless-floral-pattern-of-cherry-blossom",
+      "image": "examples/ui-graphic/x-02697.webp"
+    },
+    {
+      "id": "x-02698",
+      "category": "Photography",
+      "title": "Golden Chess Pieces on a Vintage World Map",
+      "model": "flux-1.1-pro",
+      "prompt": "a cinematic photograph of intricately designed golden chess pieces strategically positioned on a richly textured board composed of vintage world maps, symbolizing global influence, strategic planning, and intellectual mastery, with carefully crafted shadows, subtle reflections, and a sense of depth, set against a sleek, dark-gray background that subtly gradates to a soft, creamy white towards the horizon, evoking a sense of sophisticated luxury and refinement, with the maps' worn, earthy tones and the chess pieces' metallic sheen juxtaposing beautifully, and the overall composition exuding a sense of elegance, precision, and high-stakes intellectual combat.--ar 1:1 --stylize 750 --v 7",
+      "author": {
+        "name": "Sxylla",
+        "handle": "Sxylla",
+        "profile_url": "https://prompthero.com/user/Sxylla"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a28c54d1312-flux-flux-11-pro-a-cinematic-photograph-of-intricately-designed-golden-chess-pieces-strategically-positioned-on-a-richly-textured-board-composed-of-vintage-world",
+      "image": "examples/photography/x-02698.webp"
+    },
+    {
+      "id": "x-02699",
+      "category": "Illustration & 3D",
+      "title": "Waterfalls above a Meadow of Wildflowers",
+      "model": "flux-1.1-pro",
+      "prompt": "Digital artwork depicting a breathtaking landscape with a vibrant and colorful style. The scene features a series of majestic waterfalls cascading down steep, rocky cliffs covered in lush greenery. The foreground is adorned with a vivid array of wildflowers, including purple, yellow, and orange blooms, creating a striking contrast against the verdant backdrop. The cliffs are intricately detailed, with textures that suggest a rugged, natural formation. The sky is a clear blue, adding to the serene and idyllic atmosphere of the scene. The composition is balanced, with the waterfalls and cliffs drawing the eye towards the center, while the colorful flowers provide a lively foreground. The overall effect is one of tranquility and natural beauty, capturing the essence of an untouched paradise.",
+      "author": {
+        "name": "91e1b4b2a90",
+        "handle": "91e1b4b2a90",
+        "profile_url": "https://prompthero.com/user/91e1b4b2a90"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/ef4d40130ad-flux-flux-11-pro-digital-artwork-depicting-a-breathtaking-landscape-with-a-vibrant-and-colorful-style-the-scene-features-a-series-of-majestic-waterfalls",
+      "image": "examples/illustration-3d/x-02699.webp"
+    },
+    {
+      "id": "x-02700",
+      "category": "Photography",
+      "title": "Limestone Cliffs above a Turquoise Bay",
+      "model": "flux-1.1-pro",
+      "prompt": "A breathtaking aerial view of the Crimean coastline: towering limestone cliffs rising dramatically above the turquoise sea, with waves gently lapping at the base of the rocks. The landscape transitions into rolling green hills dotted with wildflowers and shrubs. The scene is illuminated by soft golden sunlight, casting long shadows over the cliffs and highlighting the textures of the rocky surfaces. The horizon fades into a hazy blue, blending the sky and sea seamlessly.",
+      "author": {
+        "name": "REDOS",
+        "handle": "REDOS",
+        "profile_url": "https://prompthero.com/user/REDOS"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/37878061e88-flux-flux-11-pro-a-breathtaking-aerial-view-of-the-crimean-coastline-towering-limestone-cliffs-rising-dramatically-above-the-turquoise-sea-with-waves-gently",
+      "image": "examples/photography/x-02700.webp"
+    },
+    {
+      "id": "x-02701",
+      "category": "Illustration & 3D",
+      "title": "Northern Lights over a Norwegian Fjord",
+      "model": "flux-1.1-pro",
+      "prompt": "encaustic painting, norwegian fjords landscape with northern lights in the sky putting on a spectacular display, reflections",
+      "author": {
+        "name": "Nednut4362",
+        "handle": "Nednut4362",
+        "profile_url": "https://prompthero.com/user/Nednut4362"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/f91db2d0b2a-flux-flux-11-pro-encaustic-painting-norwegian-fjords-landscape-with-northern-lights-in-the-sky-putting-on-a-spectacular-display-reflections",
+      "image": "examples/illustration-3d/x-02701.webp"
+    },
+    {
+      "id": "x-02702",
+      "category": "Photography",
+      "title": "A Vase of Bright Flowers against Charcoal",
+      "model": "Stable Diffusion 2.1 768",
+      "prompt": "flowers in a vase, multicolor, ultra realistic",
+      "author": {
+        "name": "Shad0ws",
+        "handle": "Shad0ws",
+        "profile_url": "https://prompthero.com/user/Shad0ws"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/45ff8c2a3aa-stable-diffusion-21-768-flowers-in-a-vase-multicolor-ultra-realistic",
+      "image": "examples/photography/x-02702.webp"
+    },
+    {
+      "id": "x-02703",
+      "category": "Illustration & 3D",
+      "title": "A Vase of Clouds and Sky",
+      "model": "Stable Diffusion 3.5 Large",
+      "prompt": "A surreal painting inspired by René Magritte. The composition features a reversed still life: the centerpiece is a sky-shaped vase and flowers. The \"vase\" and \"flowers\" are formed entirely of blue sky with white, fluffy clouds, set against a rich, dark interior background. The surrounding area includes realistic textures of a wooden table and subtle lighting, adding contrast between the surreal centerpiece and the grounded environment. The overall tone is mysterious and thought-provoking, blending realism with dreamlike elements in Magritte’s signature style.",
+      "author": {
+        "name": "fefe5e50b28",
+        "handle": "fefe5e50b28",
+        "profile_url": "https://prompthero.com/user/fefe5e50b28"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/82cc5313992-stable-diffusion-35-large-a-surreal-painting-inspired-by-ren-magritte-the-composition-features-a-reversed-still-life-the-centerpiece-is-a-sky-shaped",
+      "image": "examples/illustration-3d/x-02703.webp"
+    },
+    {
+      "id": "x-02704",
+      "category": "Illustration & 3D",
+      "title": "A Giant Hamburger in Stormy Seas",
+      "model": "Stable Diffusion 1.5",
+      "prompt": "a rough oil painting of ((a huge hamburger)) in the open sea, a storm and hamburger [by Aivazovsky]",
+      "author": {
+        "name": "iiibax",
+        "handle": "iiibax",
+        "profile_url": "https://prompthero.com/user/iiibax"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/536785b3182-stable-diffusion-15-a-rough-oil-painting-of-a-huge-hamburger-in-the-open-sea-a-storm-and-hamburger-by-aivazovsky",
+      "image": "examples/illustration-3d/x-02704.webp"
+    },
+    {
+      "id": "x-02705",
+      "category": "Illustration & 3D",
+      "title": "A Hedgehog Cottage in the Twilight Forest",
+      "model": "FLUX.1 [Dev]",
+      "prompt": "The image depicts a whimsical and enchanting scene set in a forest at dusk or nighttime. The primary focus is a hedgehog that has been creatively transformed into a house. The hedgehog is lying on its back on a grassy field, surrounded by small yellow flowers. The body of the hedgehog has been modified to resemble a cozy wooden cabin. The roof is covered with moss, and there is a chimney on top from which smoke is gently rising, suggesting that the house is warm and inhabited. The front of the hedgehog house features a small, inviting window that is illuminated from within, casting a warm, golden light. The door, also glowing with light, is slightly ajar, inviting one to enter. The light from the window and door contrasts beautifully with the dark, shadowy forest in the background, which is filled with tall, slender trees. Floating around the hedgehog house are numerous small, glowing yellow orbs, adding to the magical and fairy-tale atmosphere of the scene. The overall mood is serene and enchanting, evoking a sense of wonder and fantasy.",
+      "author": {
+        "name": "CondZero",
+        "handle": "CondZero",
+        "profile_url": "https://prompthero.com/user/CondZero"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/180e68cebf9-flux-flux1-dev-the-image-depicts-a-whimsical-and-enchanting-scene-set-in-a-forest-at-dusk-or-nighttime-the-primary-focus-is",
+      "image": "examples/illustration-3d/x-02705.webp"
+    },
+    {
+      "id": "x-02706",
+      "category": "Illustration & 3D",
+      "title": "Hot Chocolate beside a Rainy Window",
+      "model": "Hero 1.0",
+      "prompt": "Impasto oil painting, a steaming mug of hot chocolate on a windowsill, rain blurring the windowpane in the background, warm light from inside, palette knife texture, dramatic lighting, comforting and quiet, fantasy, 8k, masterpiece, award-winning style.",
+      "author": {
+        "name": "ImVlad55",
+        "handle": "ImVlad55",
+        "profile_url": "https://prompthero.com/user/ImVlad55"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/af71ca78099-hero-10-impasto-oil-painting-a-steaming-mug-of-hot-chocolate-on-a-windowsill-rain-blurring-the-windowpane-in-the-background-warm",
+      "image": "examples/illustration-3d/x-02706.webp"
+    },
+    {
+      "id": "x-02707",
+      "category": "Illustration & 3D",
+      "title": "Pink Hydrangeas in Watercolor",
+      "model": "Stable Diffusion XL Base 0.9",
+      "prompt": "watercolor ballet pink hydrangea bouquet",
+      "author": {
+        "name": "ef628fe9164",
+        "handle": "ef628fe9164",
+        "profile_url": "https://prompthero.com/user/ef628fe9164"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/32e9fa14faf-stable-diffusion-xl-base-09-watercolor-ballet-pink-hydrangea-bouquet",
+      "image": "examples/illustration-3d/x-02707.webp"
+    },
+    {
+      "id": "x-02708",
+      "category": "Food & Drink",
+      "title": "Vanilla Ice Cream in an Orange Bowl",
+      "model": "flux-1.1-pro-ultra",
+      "prompt": "The image prominently features a bowl of ice cream, vividly showcased on a plain, light blue background that enhances the visual appeal of the dessert. The bowl is filled with several scoops of creamy vanilla ice cream, generously drizzled with a glossy chocolate sauce. Interspersed within the scoops are crumbs of what appears to be a chocolate biscuit or cake, adding a textural contrast to the smooth ice cream. The color palette is primarily composed of the off-white of the ice cream, contrasted strikingly with the dark brown chocolate and the vibrant, matte orange of the ceramic bowl. The light casting on the ice cream is soft yet highlights the glossy chocolate, creamy texture of the ice cream, and the intricate details of the crumbled biscuit. The simplicity of the setup—focusing exclusively on the dessert without any distractions—evokes a sense of indulgence and purity in flavor.",
+      "author": {
+        "name": "ham5193",
+        "handle": "ham5193",
+        "profile_url": "https://prompthero.com/user/ham5193"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/01ca7e98ed9-flux-flux-11-pro-ultra-the-image-prominently-features-a-bowl-of-ice-cream-vividly-showcased-on-a-plain-light-blue-background-that-enhances-the",
+      "image": "examples/food-drink/x-02708.webp"
+    },
+    {
+      "id": "x-02709",
+      "category": "Illustration & 3D",
+      "title": "Origami Jellyfish above Paper Clouds",
+      "model": "Stable Diffusion 3.5 Large",
+      "prompt": "origami jellyfishes in the clouds, construction paper is the style",
+      "author": {
+        "name": "LOCALMADMAN",
+        "handle": "LOCALMADMAN",
+        "profile_url": "https://prompthero.com/user/LOCALMADMAN"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/21708b8f301-stable-diffusion-35-large-origami-jellyfishes-in-the-clouds-construction-paper-is-the-style",
+      "image": "examples/illustration-3d/x-02709.webp"
+    },
+    {
+      "id": "x-02710",
+      "category": "Photography",
+      "title": "A Tiny House in the High Desert",
+      "model": "DreamShaper 7",
+      "prompt": "High resolution photography landscaping, tiny home, desert, mountains,",
+      "author": {
+        "name": "nikridley",
+        "handle": "nikridley",
+        "profile_url": "https://prompthero.com/user/nikridley"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/679ce01eb79-dreamshaper-7-high-resolution-photography-landscaping-tiny-home-desert-mountains",
+      "image": "examples/photography/x-02710.webp"
+    },
+    {
+      "id": "x-02711",
+      "category": "Illustration & 3D",
+      "title": "A Metallic Crystal with Amber Veins",
+      "model": "Hero 1.0",
+      "prompt": "create a metallic bismuth crystal with amber veins running through it",
+      "author": {
+        "name": "SIN522",
+        "handle": "SIN522",
+        "profile_url": "https://prompthero.com/user/SIN522"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/b0e70399533-hero-10-create-a-metallic-bismuth-crystal-with-amber-veins-running-through-it",
+      "image": "examples/illustration-3d/x-02711.webp"
+    },
+    {
+      "id": "x-02712",
+      "category": "Illustration & 3D",
+      "title": "A Pine Tree Backlit in Gold",
+      "model": "DreamShaper 7",
+      "prompt": "pine tree with a golden and illuminated view",
+      "author": {
+        "name": "bc540b09ae6",
+        "handle": "bc540b09ae6",
+        "profile_url": "https://prompthero.com/user/bc540b09ae6"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/9e11ff52457-dreamshaper-7-pine-tree-with-a-golden-and-illuminated-view",
+      "image": "examples/illustration-3d/x-02712.webp"
+    },
+    {
+      "id": "x-02713",
+      "category": "Illustration & 3D",
+      "title": "One Tree between the Old Year and the New",
+      "model": "DALL·E 3",
+      "prompt": "Split image of a sunset on the old year and the dawn of a new year",
+      "author": {
+        "name": "MavChat",
+        "handle": "MavChat",
+        "profile_url": "https://prompthero.com/user/MavChat"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/fb39bb413fa-dalle-3-split-image-of-a-sunset-on-the-old-year-and-the-dawn-of-a-new-year",
+      "image": "examples/illustration-3d/x-02713.webp"
+    },
+    {
+      "id": "x-02714",
+      "category": "Poster Design",
+      "title": "Happy New Year in Golden Fireworks",
+      "model": "flux-1.1-pro",
+      "prompt": "Create a cartoon image with fireworks to celebrate the new year and add words \"Happy New Year\"",
+      "author": {
+        "name": "6203b727a7a",
+        "handle": "6203b727a7a",
+        "profile_url": "https://prompthero.com/user/6203b727a7a"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/d06fc92684d-flux-flux-11-pro-create-a-cartoon-image-with-fireworks-to-celebrate-the-new-year-and-add-words-happy-new-year",
+      "image": "examples/poster-design/x-02714.webp"
+    },
+    {
+      "id": "x-02715",
+      "category": "Illustration & 3D",
+      "title": "A Cartoon Octopus Rides a Shark",
+      "model": "flux-1.1-pro",
+      "prompt": "Illustration of a cartoon octopus riding a cartoon shark in the ocean. The octopus is orange with brown spots and has big, round eyes. The shark is gray with a white belly and has a toothy grin. The background is a light green color with bubbles and seaweed. The illustration is done in a cute, cartoon style with thick black outlines.",
+      "author": {
+        "name": "Amon",
+        "handle": "Amon",
+        "profile_url": "https://prompthero.com/user/Amon"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/5901df56486-flux-flux-11-pro-illustration-of-a-cartoon-octopus-riding-a-cartoon-shark-in-the-ocean-the-octopus-is-orange-with-brown-spots-and",
+      "image": "examples/illustration-3d/x-02715.webp"
+    },
+    {
+      "id": "x-02716",
+      "category": "Photography",
+      "title": "A Lantern-Lit Palm Treehouse by the Sea",
+      "model": "Midjourney 6",
+      "prompt": "a hyper-realistic palm treehouse on top of a palm tree, lanterns, Hawaiian flowers, beach, sunset, high resolution, high detail, --ar 4:5 --style raw --stylize 250 --v 6.1",
+      "author": {
+        "name": "BB_Cooper78",
+        "handle": "BB_Cooper78",
+        "profile_url": "https://prompthero.com/user/BB_Cooper78"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/6d4ff57e677-midjourney-6-a-hyper-realistic-palm-treehouse-on-top-of-a-palm-tree-lanterns-hawaiian-flowers-beach-sunset-high-resolution-high-detail",
+      "image": "examples/photography/x-02716.webp"
+    },
+    {
+      "id": "x-02717",
+      "category": "Illustration & 3D",
+      "title": "A Peacock beneath a Fiery Sky",
+      "model": "DALL·E 3",
+      "prompt": "A stylized and epic portrayal of a peacock displaying its feathers, emphasized in a 16:9 format. The peacock's feathers are more exaggerated and artistically rendered, with even more vibrant and ethereal colors. They radiate an otherworldly glow, creating a sense of grandeur. The background is a dramatic sky, filled with sunbeams piercing through an array of fluffy clouds, enhancing the mythical and majestic atmosphere of the scene.",
+      "author": {
+        "name": "ElectricL",
+        "handle": "ElectricL",
+        "profile_url": "https://prompthero.com/user/ElectricL"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/c3e358b43ed-dalle-3-divine-a-stylized-and-epic-portrayal-of-a-peacock-displaying-its-feathers-emphasized-in-a-169-format-the-peacocks-feathers-are",
+      "image": "examples/illustration-3d/x-02717.webp"
+    },
+    {
+      "id": "x-02718",
+      "category": "Illustration & 3D",
+      "title": "A Single Peony on White",
+      "model": "Midjourney 6",
+      "prompt": "Illustration of Peony, minimalism, vivid colors, white background --ar 4:7 --v 6",
+      "author": {
+        "name": "illustroby",
+        "handle": "illustroby",
+        "profile_url": "https://prompthero.com/user/illustroby"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/4c3c0168b3a-midjourney-6-illustration-of-peony-minimalism-vivid-colors-white-background-ar-47-v-6",
+      "image": "examples/illustration-3d/x-02718.webp"
+    },
+    {
+      "id": "x-02719",
+      "category": "Food & Drink",
+      "title": "A Slice of Pepperoni Pizza on a Steel Plate",
+      "model": "flux-1.1-pro",
+      "prompt": "hyper-realistic slice of pepperoni pizza on a steel plate at a pizza restaurant",
+      "author": {
+        "name": "8ab53dd69c2",
+        "handle": "8ab53dd69c2",
+        "profile_url": "https://prompthero.com/user/8ab53dd69c2"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/0523e49222f-flux-flux-11-pro-hyper-realistic-slice-of-pepperoni-pizza-on-a-steel-plate-at-a-pizza-restaurant",
+      "image": "examples/food-drink/x-02719.webp"
+    },
+    {
+      "id": "x-02720",
+      "category": "Illustration & 3D",
+      "title": "Red Poppies in Silver Light",
+      "model": "DreamShaper 7",
+      "prompt": "Poppy flowers, oil painting, wet on wet, shiny silver metallics, colorful, abstract impressionism, painting",
+      "author": {
+        "name": "WGF",
+        "handle": "WGF",
+        "profile_url": "https://prompthero.com/user/WGF"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/dc6c7f30c19-dreamshaper-7-poppy-flowers-oil-painting-wet-on-wet-shiny-silver-metallics-colorful-abstract-impressionism-painting",
+      "image": "examples/illustration-3d/x-02720.webp"
+    },
+    {
+      "id": "x-02721",
+      "category": "Illustration & 3D",
+      "title": "Snowfall on a Blue Mountain Ridge",
+      "model": "Midjourney 5.2",
+      "prompt": "Illustration of Winter snowfall in a mountainous landscape. Foreground interest, Twisted background, Rebirth and renewal theme, Ink, Focus stacking, Advanced lighting, UHD",
+      "author": {
+        "name": "illustroby",
+        "handle": "illustroby",
+        "profile_url": "https://prompthero.com/user/illustroby"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/e2d3d25a732-midjourney-52-illustration-of-winter-snowfall-in-a-mountainous-landscape-foreground-interest-twisted-background-rebirth-and-renewal-theme-ink-focus-stacking-advanced",
+      "image": "examples/illustration-3d/x-02721.webp"
+    },
+    {
+      "id": "x-02722",
+      "category": "Photography",
+      "title": "A Tree Reflected at an African Sunrise",
+      "model": "Openjourney 4",
+      "prompt": "Produce a mesmerizing and authentic photograph featuring an African landscape at sunrise. Highlight the unique silhouettes of indigenous trees against the colorful dawn sky, casting reflections on a stunning lake. Capture the essence of Africa's diverse beauty and the magic of a sunrise in this breathtaking scene.",
+      "author": {
+        "name": "str_floripa",
+        "handle": "str_floripa",
+        "profile_url": "https://prompthero.com/user/str_floripa"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/a14bd7ae72e-openjourney-4-produce-a-mesmerizing-and-authentic-photograph-featuring-an-african-landscape-at-sunrise-highlight-the-unique-silhouettes-of-indigenous-trees-against",
+      "image": "examples/photography/x-02722.webp"
+    },
+    {
+      "id": "x-02723",
+      "category": "Illustration & 3D",
+      "title": "A Mouse Family Picnic outside a Teapot House",
+      "model": "Hero 1.0",
+      "prompt": "Highly detailed realistic teapot house with a mouse family having a picnic",
+      "author": {
+        "name": "8ab53dd69c2",
+        "handle": "8ab53dd69c2",
+        "profile_url": "https://prompthero.com/user/8ab53dd69c2"
+      },
+      "type": "image",
+      "added": "2027-01-01",
+      "platform": "PromptHero",
+      "source_url": "https://prompthero.com/prompt/acc37009439-hero-10-highly-detailed-realistic-teapot-house-with-a-mouse-family-having-a-picnic",
+      "image": "examples/illustration-3d/x-02723.webp"
+    },
+    {
+      "id": "x-02724",
+      "category": "Video",
+      "title": "A Neon Dog in Miami",
+      "model": "VideoPoet",
+      "prompt": "A vaporwave fashion dog in Miami looks around and barks, digital art.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20vaporwave%20fashion%20dog%20in%20Miami%20looks%20around%20and%20barks%2C%20digital%20art.",
+      "image": "examples/video/x-02724.webp"
+    },
+    {
+      "id": "x-02725",
+      "category": "Video",
+      "title": "Rolling Brushes inside a Car Wash",
+      "model": "VideoPoet",
+      "prompt": "Inside a car wash.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=Inside%20a%20car%20wash.",
+      "image": "examples/video/x-02725.webp"
+    },
+    {
+      "id": "x-02726",
+      "category": "Video",
+      "title": "A T-Rex Leaps over a Cactus",
+      "model": "VideoPoet",
+      "prompt": "A t-rex jumping over a cactus, with water gushing after the t-rex falls.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20t%2Drex%20jumping%20over%20a%20cactus%2C%20with%20water%20gushing%20after%20the%20t%2Drex%20falls.",
+      "image": "examples/video/x-02726.webp"
+    },
+    {
+      "id": "x-02727",
+      "category": "Video",
+      "title": "A Golden Retriever in VR Goggles Eats Pizza",
+      "model": "VideoPoet",
+      "prompt": "A golden retriever wearing VR goggles and eating pizza in Paris.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20golden%20retriever%20wearing%20VR%20goggles%20and%20eating%20pizza%20in%20Paris.",
+      "image": "examples/video/x-02727.webp"
+    },
+    {
+      "id": "x-02728",
+      "category": "Video",
+      "title": "A Giant Octopus over New York",
+      "model": "VideoPoet",
+      "prompt": "An octopus attacks New York.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=An%20octopus%20attacks%20New%20York.",
+      "image": "examples/video/x-02728.webp"
+    },
+    {
+      "id": "x-02729",
+      "category": "Video",
+      "title": "An Alien Tastes Dinner",
+      "model": "VideoPoet",
+      "prompt": "An alien enjoys food, 8k.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=An%20alien%20enjoys%20food%2C%208k.",
+      "image": "examples/video/x-02729.webp"
+    },
+    {
+      "id": "x-02730",
+      "category": "Video",
+      "title": "A Shark Fires a Laser from Its Mouth",
+      "model": "VideoPoet",
+      "prompt": "A shark with a laser beam coming out of its mouth.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20shark%20with%20a%20laser%20beam%20coming%20out%20of%20its%20mouth.",
+      "image": "examples/video/x-02730.webp"
+    },
+    {
+      "id": "x-02731",
+      "category": "Video",
+      "title": "A Raccoon Plays Piano Underwater",
+      "model": "VideoPoet",
+      "prompt": "Raccoon playing piano underwater.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=Raccoon%20playing%20piano%20underwater.",
+      "image": "examples/video/x-02731.webp"
+    },
+    {
+      "id": "x-02732",
+      "category": "Video",
+      "title": "Rats in a Steaming Boiler Room",
+      "model": "VideoPoet",
+      "prompt": "A dirty steam boiler room emitting lots of steam with rats running across the ground, muted colors, cinematic lighting.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20dirty%20steam%20boiler%20room%20emitting%20lots%20of%20steam%20with%20rats%20running%20across%20the%20ground%2C%20muted%20colors%2C%20cinematic%20lighting.",
+      "image": "examples/video/x-02732.webp"
+    },
+    {
+      "id": "x-02733",
+      "category": "Video",
+      "title": "A Seahorse with a Horse's Head",
+      "model": "VideoPoet",
+      "prompt": "A seahorse with the head of a horse.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20seahorse%20with%20the%20head%20of%20a%20horse.",
+      "image": "examples/video/x-02733.webp"
+    },
+    {
+      "id": "x-02734",
+      "category": "Video",
+      "title": "A Teddy Bear Skateboards through Times Square",
+      "model": "VideoPoet",
+      "prompt": "A teddy bear riding a skateboard in Times Square.",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=A%20teddy%20bear%20riding%20a%20skateboard%20in%20Times%20Square.",
+      "image": "examples/video/x-02734.webp"
+    },
+    {
+      "id": "x-02735",
+      "category": "Video",
+      "title": "A Flight through a Cliffside Elven City",
+      "model": "VideoPoet",
+      "prompt": "fpv footage of a very sharp elven city of stone in the jungle with a brilliant blue river, waterfall, and large steep vertical cliff faces",
+      "author": {
+        "name": "VideoPoet team (Dan Kondratyuk et al.)",
+        "profile_url": "https://sites.research.google/videopoet/"
+      },
+      "type": "video",
+      "added": "2027-01-01",
+      "platform": "Google Research",
+      "source_url": "https://sites.research.google/videopoet/text-to-video/#:~:text=fpv%20footage%20of%20a%20very%20sharp%20elven%20city%20of%20stone%20in%20the%20jungle%20with%20a%20brilliant%20blue%20river%2C%20waterfall%2C%20and%20large%20steep%20vertical%20cliff%20faces",
+      "image": "examples/video/x-02735.webp"
     }
   ]
 }
